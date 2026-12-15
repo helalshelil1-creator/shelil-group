@@ -65,7 +65,7 @@ export default function Header() {
       <header
         className={`${isHome ? 'fixed inset-x-0' : 'sticky'} top-0 z-50 w-full transition-all duration-300 ${
           scrolled
-            ? 'bg-navy-950/92 shadow-[0_6px_24px_-12px_rgba(0,0,0,0.6)] backdrop-blur-xl'
+            ? 'bg-navy-950/95 shadow-[0_6px_24px_-12px_rgba(0,0,0,0.6)] backdrop-blur-xl'
             : 'bg-transparent'
         }`}
       >
