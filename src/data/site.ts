@@ -54,7 +54,7 @@ export const company = {
     name: { en: 'Eng. Helal Shelil', ar: 'المهندس / هلال شليل' },
     role: { en: 'Chairman of the Board of Directors', ar: 'رئيس مجلس الإدارة' },
   },
-  logo: '/img/logo.webp',
+  logo: '/img/logo-shlil-v3.webp',
   // Figures confirmed by the owner (Eng. Helal Shelil), Dec 2 2026.
   statsVerified: true,
   stats: [

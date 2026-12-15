@@ -53,7 +53,7 @@ export default function InstallPrompt() {
         <X size={18} />
       </button>
       <div className="flex items-start gap-3 pe-6">
-        <img src="/img/app-icon-192.png" alt="" width={48} height={48} className="h-12 w-12 shrink-0 rounded-xl" />
+        <img src="/img/app-icon-192-v3.png" alt="" width={48} height={48} className="h-12 w-12 shrink-0 rounded-xl" />
         <div>
           <p className="font-extrabold text-navy">{t('install.title')}</p>
           <p className="mt-0.5 text-sm text-muted">{t('install.text')}</p>
