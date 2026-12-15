@@ -83,8 +83,8 @@ export default function Header() {
               src={company.logo}
               alt={`${company.name} — ${company.nameAr}`}
               className={`h-12 w-auto object-contain transition-all duration-300 sm:h-[68px] ${scrolled ? 'sm:h-16' : ''}`}
-              width={178}
-              height={68}
+              width={569}
+              height={700}
             />
           </Link>
 
