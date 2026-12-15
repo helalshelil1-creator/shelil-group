@@ -78,9 +78,9 @@ export default function Header() {
         />
         <div className="container-x flex items-center justify-between gap-4 py-1.5">
           {/* Logo */}
-          <Link to="/" className="flex shrink-0 items-center" aria-label={company.name}>
+          <Link to="/" className={`flex shrink-0 items-center ${over ? 'rounded-xl bg-white/85 px-2 py-1 shadow-sm' : ''}`} aria-label={company.name}>
             <img
-              src={over ? '/img/logo-light.webp' : company.logo}
+              src={company.logo}
               alt={`${company.name} — ${company.nameAr}`}
               className={`h-12 w-auto object-contain transition-all duration-300 sm:h-[68px] ${scrolled ? 'sm:h-16' : ''}`}
               width={178}
