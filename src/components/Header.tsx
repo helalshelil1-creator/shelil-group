@@ -80,7 +80,7 @@ export default function Header() {
           {/* Logo */}
           <Link to="/" className="flex shrink-0 items-center" aria-label={company.name}>
             <img
-              src="/img/logo-light.webp"
+              src={over ? '/img/logo-light.webp' : company.logo}
               alt={`${company.name} — ${company.nameAr}`}
               className={`h-12 w-auto object-contain transition-all duration-300 sm:h-[68px] ${scrolled ? 'sm:h-16' : ''}`}
               width={178}
