@@ -61,7 +61,9 @@ export function buildPdfPayload(type: FormType, data: Record<string, unknown>, l
   const l = lang === 'ar' ? 'ar' : 'en'
   const title = type === 'quote'
     ? (l === 'ar' ? 'طلب عرض سعر - شليل جروب' : 'Quotation request - SHELIL GROUP')
-    : (l === 'ar' ? 'رسالة تواصل - شليل جروب' : 'Contact message - SHELIL GROUP')
+    : type === 'application'
+      ? (l === 'ar' ? 'طلب توظيف - شليل جروب' : 'Job application - SHELIL GROUP')
+      : (l === 'ar' ? 'رسالة تواصل - شليل جروب' : 'Contact message - SHELIL GROUP')
   const rows = Object.entries(data)
     .filter(([, v]) => typeof v === 'string' && v.trim())
     .map(([k, v]) => [LABELS[k]?.[l] ?? k, String(v).trim()] as [string, string])
@@ -72,7 +74,9 @@ export function buildWhatsAppUrl(type: FormType, data: Record<string, unknown>, 
   const l = lang === 'ar' ? 'ar' : 'en'
   const head = type === 'quote'
     ? (l === 'ar' ? 'طلب عرض سعر - شليل جروب' : 'Quotation request - SHELIL GROUP')
-    : (l === 'ar' ? 'رسالة تواصل - شليل جروب' : 'Contact message - SHELIL GROUP')
+    : type === 'application'
+      ? (l === 'ar' ? 'طلب توظيف - شليل جروب' : 'Job application - SHELIL GROUP')
+      : (l === 'ar' ? 'رسالة تواصل - شليل جروب' : 'Contact message - SHELIL GROUP')
   const lines = Object.entries(data)
     .filter(([, v]) => typeof v === 'string' && v.trim())
     .map(([k, v]) => `${LABELS[k]?.[l] ?? k}: ${String(v).trim()}`)
@@ -90,7 +94,7 @@ export async function submitForm(
 
   const endpoint = getEndpoint()
 
-  if (!endpoint && (type === 'contact' || type === 'quote')) {
+  if (!endpoint && (type === 'contact' || type === 'quote' || type === 'application')) {
     const url = buildWhatsAppUrl(type, display ?? data, lang)
     try { window.open(url, '_blank', 'noopener') } catch { /* link shown in the status box */ }
     return { ok: false, mode: 'whatsapp', url, pdf: buildPdfPayload(type, display ?? data, lang) }
