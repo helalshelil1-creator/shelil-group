@@ -363,7 +363,7 @@ img { image-rendering: auto; }
 .hero-fill { --hh: 0px; --ih: min(56.25vw, 52vh); height: 100vh; height: 100svh; min-height: 600px; }
 @supports (height: 1svh) { .hero-fill { --ih: min(56.25vw, 52svh); } }
 /* Phones and tablets: the hero fills the first screen; photo, logo, headline and buttons are spread evenly below the photo */
-@media (max-width: 1023px) { .hero-fill { height: 100svh; min-height: 560px; --lh: clamp(84px, 14svh, 118px); --ih: min(56.25vw, 46svh); --hh: max(calc(62px + var(--lh) + 8px), calc(50svh - 48px - var(--ih) / 2)); } }
+@media (max-width: 1023px) { .hero-fill { height: 100svh; min-height: 560px; --lh: clamp(84px, 14svh, 118px); --ih: min(56.25vw, 46svh); --hh: max(calc(56px + var(--lh) + 4px), calc(38svh - 40px - var(--ih) / 2)); } }
 /* Desktop: the photo is full-bleed behind the header and text */
 @media (min-width: 1024px) { .hero-fill { --hh: 0px; --ih: 100vh; } }
 @supports (height: 1svh) { @media (min-width: 1024px) { .hero-fill { --ih: 100svh; } } }
@@ -380,7 +380,8 @@ html[lang='en'] main p { line-height: 1.75; }
 html[lang='en'] h2, html[lang='en'] h3 { font-weight: 700; line-height: 1.2; }
 
 /* Hero logo: slow pulse + a gleam that sweeps across the logo shape only */
-.logo-pulse { animation: logoPulse 3s ease-in-out infinite; filter: drop-shadow(0 4px 16px rgba(4,14,28,0.9)) drop-shadow(0 0 16px rgba(255,255,255,0.9)); }
+.logo-pulse { filter: drop-shadow(0 6px 16px rgba(4,14,28,0.55)); }
+.logo-shine { display: none; }
 .logo-shine {
   background: linear-gradient(105deg, transparent 38%, rgba(255,255,255,0.95) 50%, transparent 62%) no-repeat;
   background-size: 200% 100%;
