@@ -78,7 +78,7 @@ export default function Header() {
         />
         <div className="container-x flex items-center justify-between gap-4 py-1.5">
           {/* Logo */}
-          <Link to="/" className={`flex shrink-0 items-center ${over ? 'rounded-xl bg-cream/95 px-2 py-1 shadow-sm' : ''}`} aria-label={company.name}>
+          <Link to="/" className="flex shrink-0 items-center rounded-xl bg-cream/95 px-2 py-1 shadow-sm" aria-label={company.name}>
             <img
               src={company.logo}
               alt={`${company.name} — ${company.nameAr}`}
