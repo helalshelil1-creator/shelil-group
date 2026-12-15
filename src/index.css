@@ -395,12 +395,13 @@ html[lang='en'] h2, html[lang='en'] h3 { font-weight: 700; line-height: 1.2; }
 
 @media (max-width: 1023px) {
   .hero-sky {
-    background: radial-gradient(110% 50% at 50% 38%, rgba(242,250,255,0.6), transparent 72%), linear-gradient(180deg, #a3c9e0 0%, #d0e6f2 38%, #aacfe6 70%, #8cb6d1 100%);
+    background: linear-gradient(180deg, #0A1524 0%, #101D30 42%, #0A1524 100%);
   }
-  .hero-sky .bg-grid-dark { opacity: 0.05; }
-  .hero-sky .btn-outline { color: #0b2545; border-color: rgba(11,37,69,0.55); background: rgba(255,255,255,0.35); }
-  .hero-sky .hero-h1 { color: #0b2545; text-shadow: 0 1px 0 rgba(255,255,255,0.6); }
-  .hero-sky .hero-h1 .text-gradient-gold { background: linear-gradient(120deg, #8a5a00 0%, #b07a06 50%, #8a5a00 100%); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; }
+  .hero-sky .bg-grid-dark { opacity: 0.06; }
+  .hero-sky .btn-outline { color: #fff; border-color: rgba(201,162,79,0.7); background: transparent; }
+  .hero-sky .btn-outline:hover { background: #C9A24F; color: #0A1524; }
+  .hero-sky .hero-h1 { color: #fff; text-shadow: 0 2px 12px rgba(4,14,28,0.55); }
+  .hero-sky .hero-h1 .text-gradient-gold { background: linear-gradient(120deg, #E2C27E 0%, #C9A24F 50%, #E2C27E 100%); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; }
 }
 
 /* ===================== BRAND DARK THEME =====================
