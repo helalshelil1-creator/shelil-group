@@ -16,14 +16,14 @@
 @tailwind utilities;
 
 :root {
-  --navy: #062b52;
-  --navy-800: #0a3765;
-  --gold: #dca52e;
-  --gold-400: #e7bb55;
-  --gold-600: #c8921f;
-  --ink: #172b45;
-  --muted: #667085;
-  --surface: #f4f6f9;
+  --navy: #16233c;
+  --navy-800: #16263e;
+  --gold: #c9a24f;
+  --gold-400: #e2c27e;
+  --gold-600: #a9853a;
+  --ink: #e7eef6;
+  --muted: #a7b6c8;
+  --surface: #0c1a2b;
 }
 
 html {
@@ -35,7 +35,7 @@ body {
   margin: 0;
   font-family: 'Inter', system-ui, sans-serif;
   color: var(--ink);
-  background: #ffffff;
+  background: #0a1524;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
@@ -402,3 +402,27 @@ html[lang='en'] h2, html[lang='en'] h3 { font-weight: 700; line-height: 1.2; }
   .hero-sky .hero-h1 { color: #0b2545; text-shadow: 0 1px 0 rgba(255,255,255,0.6); }
   .hero-sky .hero-h1 .text-gradient-gold { background: linear-gradient(120deg, #8a5a00 0%, #b07a06 50%, #8a5a00 100%); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; }
 }
+
+/* ===================== BRAND DARK THEME =====================
+   Palette sampled from the client's own logo: navy #16233C, gold #C9A24F.
+   The site runs on deep navy surfaces with gold accents; light surfaces are gone
+   except the small cream badges that hold the logo, so the artwork stays legible. */
+.bg-white { background-color: #12243a !important; }
+.bg-surface { background-color: #0c1a2b !important; }
+.text-navy { color: #f2f6fa !important; }
+.text-ink { color: #e7eef6 !important; }
+.text-ink\/80 { color: rgba(231, 238, 246, 0.82) !important; }
+.text-muted { color: #a7b6c8 !important; }
+.bg-navy\/5 { background-color: rgba(201, 162, 79, 0.12) !important; }
+.border-slate-200 { border-color: rgba(255, 255, 255, 0.13) !important; }
+.border-slate-100 { border-color: rgba(255, 255, 255, 0.09) !important; }
+.card-surface { background-color: #12243a !important; }
+.card-surface:hover { box-shadow: 0 22px 45px -20px rgba(0, 0, 0, 0.55); }
+.field { background-color: #0f2035 !important; color: #e7eef6 !important; border-color: rgba(255, 255, 255, 0.15) !important; }
+.field::placeholder { color: rgba(167, 182, 200, 0.75) !important; }
+/* dark text on the gold buttons stays dark */
+.btn-gold, .btn-gold:hover { color: #101f35 !important; }
+.btn-outline { color: #f2f6fa; }
+.btn-outline:hover { background-color: #f7f3ea !important; color: #101f35 !important; }
+/* cream badges keep the logo readable on dark surfaces */
+.bg-cream { background-color: #f7f3ea !important; }

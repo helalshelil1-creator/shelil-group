@@ -179,7 +179,7 @@ export default function HeroSlider() {
       <div className="pointer-events-none absolute inset-x-6 bottom-[88px] top-[calc(var(--hh)+var(--ih)+2px)] z-[1] overflow-hidden rounded-3xl border border-white/80 bg-gradient-to-b from-white/40 to-white/12 shadow-[inset_0_1px_0_rgba(255,255,255,0.9),0_8px_32px_rgba(60,80,110,0.18)] backdrop-blur-xl lg:hidden" aria-hidden="true" />
 
       {/* Content */}
-      <div className="container-x hero-fill relative z-[2] flex items-stretch lg:items-center pt-[calc(var(--hh)+var(--ih))] lg:pt-[82px]">
+      <div className="container-x hero-fill relative z-[2] flex items-stretch lg:items-center pt-[calc(var(--hh)+var(--ih)-14px)] lg:pt-[72px]">
         <div className="pointer-events-none absolute inset-y-0 start-0 w-6 bg-gradient-to-r from-navy/40 to-transparent hidden" aria-hidden="true" />
         <div className="mx-auto flex w-full max-w-3xl flex-col pb-[84px] pt-2 text-center lg:block lg:pt-4 sm:px-14 lg:max-w-5xl lg:pb-10 xl:px-0">
           {/* Phones: the logo (smaller on short screens) pulses with a moving shine above the headline */}
@@ -203,7 +203,7 @@ export default function HeroSlider() {
               variants={{ show: { transition: { staggerChildren: 0.09 } } }}
             >
               <motion.div
-                className="eyebrow hidden sm:inline-flex"
+                className="eyebrow inline-flex"
                 variants={{ hidden: { opacity: 0, y: 22 }, show: { opacity: 1, y: 0 } }}
                 transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
               >

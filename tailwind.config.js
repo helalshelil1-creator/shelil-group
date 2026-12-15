@@ -5,20 +5,22 @@ export default {
     extend: {
       colors: {
         navy: {
-          DEFAULT: '#062B52',
-          800: '#0A3765',
-          700: '#124576',
-          600: '#1B5288',
-          900: '#041F3B',
+          DEFAULT: '#16233C',
+          950: '#0A1524',
+          900: '#101D30',
+          800: '#16263E',
+          700: '#1D3350',
+          600: '#264266',
         },
         gold: {
-          DEFAULT: '#DCA52E',
-          600: '#C8921F',
-          400: '#E7BB55',
+          DEFAULT: '#C9A24F',
+          600: '#A9853A',
+          400: '#E2C27E',
         },
-        ink: '#172B45',
-        muted: '#667085',
-        surface: '#F4F6F9',
+        ink: '#E7EEF6',
+        muted: '#A7B6C8',
+        surface: '#0C1A2B',
+        cream: '#F7F3EA',
       },
       fontFamily: {
         sans: ['Inter', 'Cairo', 'system-ui', 'sans-serif'],

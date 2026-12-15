@@ -44,7 +44,7 @@ export default function Footer() {
         <div className="grid gap-12 lg:grid-cols-12">
           {/* Brand */}
           <div className="lg:col-span-4">
-            <div className="inline-flex rounded-2xl bg-white p-3 shadow-lift">
+            <div className="inline-flex rounded-2xl bg-cream p-3 shadow-lift">
               <img src={company.logo} alt={company.name} className="h-12 w-auto" />
             </div>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-white/70">

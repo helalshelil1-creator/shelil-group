@@ -78,7 +78,7 @@ export default function Header() {
         />
         <div className="container-x flex items-center justify-between gap-4 py-1.5">
           {/* Logo */}
-          <Link to="/" className={`flex shrink-0 items-center ${over ? 'rounded-xl bg-white/85 px-2 py-1 shadow-sm' : ''}`} aria-label={company.name}>
+          <Link to="/" className={`flex shrink-0 items-center ${over ? 'rounded-xl bg-cream/95 px-2 py-1 shadow-sm' : ''}`} aria-label={company.name}>
             <img
               src={company.logo}
               alt={`${company.name} — ${company.nameAr}`}
@@ -192,7 +192,7 @@ export default function Header() {
               <div className="relative overflow-hidden bg-navy px-5 py-5">
                 <div className="bg-grid-dark absolute inset-0 opacity-30" aria-hidden="true" />
                 <div className="relative flex items-center justify-between">
-                  <img src={company.logo} alt={company.name} className="h-10 w-auto rounded-lg bg-white px-2 py-1" />
+                  <img src={company.logo} alt={company.name} className="h-10 w-auto rounded-lg bg-cream px-2 py-1" />
                   <button className="grid h-10 w-10 place-items-center rounded-lg bg-white/10 text-white transition-colors hover:bg-gold hover:text-navy"
                     onClick={() => setMobileOpen(false)} aria-label="Close menu">
                     <X size={20} />
