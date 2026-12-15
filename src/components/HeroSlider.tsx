@@ -170,7 +170,7 @@ export default function HeroSlider() {
       {/* Phones: logo on top (above the photo) */}
       <div className="absolute inset-x-0 top-0 z-[6] flex h-[var(--hh)] items-end justify-center pb-5 lg:hidden" aria-hidden="true">
         <span className="logo-pulse relative block h-[calc(var(--lh)-14px)] w-[calc((var(--lh)-14px)*1.5)]" style={{ ['--logo' as string]: `url(/img/logo-hero.webp)` }}>
-          <img src="/img/logo-hero.webp" alt="" width={612} height={407} className="h-full w-full object-contain" />
+          <img src="/img/logo-hero.webp" alt="" width={900} height={600} className="h-full w-full object-contain" />
           <span className="logo-shine absolute inset-0" />
         </span>
       </div>
@@ -188,7 +188,7 @@ export default function HeroSlider() {
               className="logo-pulse relative mx-auto block h-[52px] w-[78px] [@media(min-height:740px)]:h-[clamp(88px,15svh,140px)] [@media(min-width:1024px)]:!h-[64px] [@media(min-height:740px)]:w-[calc(clamp(88px,15svh,140px)*1.5)] [@media(min-width:1024px)]:!w-[96px]"
               style={{ ['--logo' as string]: `url(/img/logo-hero.webp)` }}
             >
-              <img src="/img/logo-hero.webp" alt="" width={612} height={407} className="h-full w-full object-contain" />
+              <img src="/img/logo-hero.webp" alt="" width={900} height={600} className="h-full w-full object-contain" />
               <span className="logo-shine absolute inset-0" />
             </span>
           </div>
