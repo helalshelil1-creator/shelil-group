@@ -187,13 +187,19 @@ export default function HeroSlider() {
         <div className="mx-auto flex w-full max-w-3xl flex-col pb-[84px] pt-2 text-center lg:block lg:pt-4 sm:px-14 lg:max-w-5xl lg:pb-10 xl:px-0">
           {/* Phones: the logo (smaller on short screens) pulses with a moving shine above the headline */}
           <div className="hidden lg:mb-4 lg:block" aria-hidden="true">
-            <img
-              src="/img/logo-shlil-light-v3.webp"
-              alt=""
-              width={569}
-              height={700}
-              className="mx-auto h-[150px] w-auto object-contain [@media(min-height:900px)]:h-[184px]"
-            />
+            <span className="relative mx-auto block w-fit">
+              <span
+                className="pointer-events-none absolute -inset-x-16 -inset-y-10 bg-[radial-gradient(closest-side,rgba(3,16,31,0.62),rgba(3,16,31,0.28)_58%,transparent_78%)]"
+                aria-hidden="true"
+              />
+              <img
+                src="/img/logo-shlil-light-v3.webp"
+                alt=""
+                width={569}
+                height={700}
+                className="relative mx-auto h-[150px] w-auto object-contain [@media(min-height:900px)]:h-[184px]"
+              />
+            </span>
           </div>
 
           <AnimatePresence mode="wait">
