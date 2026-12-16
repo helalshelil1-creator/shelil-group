@@ -168,13 +168,14 @@ export default function HeroSlider() {
       <div className="bg-grid-dark absolute inset-0 opacity-30" aria-hidden="true" />
 
       {/* Phones: logo on top (above the photo) */}
-      <div className="absolute inset-x-0 top-0 z-[6] flex h-[var(--hh)] items-end justify-center pb-3 bg-[radial-gradient(ellipse_at_top,rgba(3,14,28,0.94),rgba(3,14,28,0.5)_50%,rgba(3,14,28,0)_75%)] lg:hidden" aria-hidden="true">
+      <div className="absolute inset-x-0 top-0 z-[6] flex h-[var(--hh)] items-end justify-center pb-3 lg:hidden" aria-hidden="true">
+        <span className="pointer-events-none absolute inset-x-[-3rem] inset-y-[-2rem] bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.45)_45%,rgba(3,14,28,0)_76%)]" />
         <img
           src="/img/logo-shlil-v3.webp"
           alt=""
           width={569}
           height={700}
-          className="h-[calc(var(--lh)+18px)] w-auto object-contain"
+          className="relative h-[calc(var(--lh)+18px)] w-auto object-contain"
         />
       </div>
 
@@ -183,13 +184,14 @@ export default function HeroSlider() {
         <div className="pointer-events-none absolute inset-y-0 start-0 w-6 bg-gradient-to-r from-navy/40 to-transparent hidden" aria-hidden="true" />
         <div className="mx-auto mb-24 flex w-full max-w-[21rem] flex-col items-center rounded-2xl border border-gold/25 bg-navy-950 px-5 py-6 text-center shadow-[0_10px_30px_-12px_rgba(0,0,0,0.65)] sm:max-w-md sm:px-7 lg:mb-0 lg:max-w-5xl lg:items-stretch lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:pb-10 lg:pt-4 lg:shadow-none xl:px-0">
           {/* Phones: the logo (smaller on short screens) pulses with a moving shine above the headline */}
-          <div className="hidden lg:mb-4 lg:block bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.55)_45%,rgba(3,14,28,0)_72%)] py-3" aria-hidden="true">
+          <div className="relative hidden lg:mb-4 lg:block" aria-hidden="true">
+            <span className="pointer-events-none absolute inset-x-[-6rem] inset-y-[-2.5rem] bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.45)_45%,rgba(3,14,28,0)_76%)]" />
             <img
               src="/img/logo-shlil-v3.webp"
               alt=""
               width={569}
               height={700}
-              className="mx-auto h-[168px] w-auto object-contain [filter:drop-shadow(0_3px_10px_rgba(3,14,28,0.6))] [@media(min-height:900px)]:h-[196px]"
+              className="relative mx-auto h-[168px] w-auto object-contain [filter:drop-shadow(0_3px_10px_rgba(3,14,28,0.6))] [@media(min-height:900px)]:h-[196px]"
             />
           </div>
 
