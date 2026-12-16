@@ -162,7 +162,7 @@ export default function Footer() {
           <ul className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm">
             {[
               { href: 'https://hiilal.vercel.app', label: 'هلال شليل | Hiilal' },
-              { href: siteOrigin, label: 'شليل جروب | Shelil Group' },
+              { href: siteOrigin, label: 'شليل جروب | SHLIL GROUP' },
               { href: 'https://application-helal.vercel.app/', label: 'تطبيق هلال | Hilal Application' },
               { href: 'https://control-circuit-sim.vercel.app/', label: 'محاكي دوائر الكنترول | Control Circuit Simulator' },
               { href: 'https://nafezly.com/u/helalshelil', label: 'هلال شليل | Nafezly' },

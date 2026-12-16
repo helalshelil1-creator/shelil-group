@@ -109,7 +109,7 @@ export default function Planner() {
     [ar ? 'المدينة / الموقع' : 'Location', city.trim()],
   ], [sector, picked, stage, size, timeline, city, lang]) // eslint-disable-line react-hooks/exhaustive-deps
 
-  const text = `${ar ? 'ملخص مشروع من موقع شليل جروب' : 'Project brief from the SHELIL GROUP website'}\n` + rows.filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join('\n')
+  const text = `${ar ? 'ملخص مشروع من موقع شليل جروب' : 'Project brief from the SHLIL GROUP website'}\n` + rows.filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join('\n')
 
   const toQuote = () => {
     const [first, ...others] = picked
@@ -125,7 +125,7 @@ export default function Planner() {
   const pdf = async () => {
     setBusy(true); setMsg('')
     try {
-      const blob = await buildRequestPdf({ title: ar ? 'ملخص المشروع | شليل جروب' : 'Project Brief | SHELIL GROUP', rows, lang, footer: company.name })
+      const blob = await buildRequestPdf({ title: ar ? 'ملخص المشروع | شليل جروب' : 'Project Brief | SHLIL GROUP', rows, lang, footer: company.name })
       await shareOrDownload(blob, 'shelil-project-brief.pdf', text)
     } catch { setMsg(ar ? 'تعذّر إنشاء الملف. استخدم واتساب أو طلب عرض السعر.' : 'Could not create the PDF. Use WhatsApp or the quote form instead.') }
     setBusy(false)

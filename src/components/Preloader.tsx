@@ -33,10 +33,10 @@ export default function Preloader() {
 
         <div className="text-center">
           <p className="text-lg font-extrabold uppercase tracking-[0.32em] text-white">
-            Shelil
+            SHLIL
           </p>
           <p className="mt-1 text-[11px] font-bold uppercase tracking-[0.42em] text-gold">
-            Group
+            GROUP
           </p>
         </div>
 

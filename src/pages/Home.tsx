@@ -51,8 +51,8 @@ export default function Home() {
   ]
 
   const hqImages = [
-    { src: '/img/hq-office.webp', alt: 'Executive office and design studio at SHELIL GROUP headquarters' },
-    { src: '/img/about.webp', alt: 'SHELIL GROUP headquarters exterior with corporate branding' },
+    { src: '/img/hq-office.webp', alt: 'Executive office and design studio at SHLIL GROUP headquarters' },
+    { src: '/img/about.webp', alt: 'SHLIL GROUP headquarters exterior with corporate branding' },
     { src: '/img/office-design.webp', alt: 'Design and technical office with modern workstations' },
   ]
 
@@ -193,7 +193,7 @@ export default function Home() {
       {/* MMT teaser band */}
       <section className="relative overflow-hidden bg-navy-800 py-20 lg:py-24">
         <div className="absolute inset-0 opacity-25">
-          <img src="/img/mmt-vehicle.webp" alt="SHELIL GROUP MMT mobile maintenance vehicle on construction site" className="h-full w-full object-cover" loading="lazy" />
+          <img src="/img/mmt-vehicle.webp" alt="SHLIL GROUP MMT mobile maintenance vehicle on construction site" className="h-full w-full object-cover" loading="lazy" />
         </div>
         <div className="container-x relative">
           <div className="grid items-center gap-12 lg:grid-cols-2">
@@ -413,7 +413,7 @@ export default function Home() {
               </Link>
             </div>
             <div className="relative mt-10 overflow-hidden rounded-2xl shadow-lift">
-              <img loading="lazy" src="/img/we.webp" alt="SHELIL GROUP" className="h-auto w-full object-cover" />
+              <img loading="lazy" src="/img/we.webp" alt="SHLIL GROUP" className="h-auto w-full object-cover" />
             </div>
           </Reveal>
         </div>

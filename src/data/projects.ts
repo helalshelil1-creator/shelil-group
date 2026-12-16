@@ -268,7 +268,7 @@ export const projects: Project[] = [
     title: { en: 'Fire Fighting & Alarm System', ar: 'نظام مكافحة حريق وإنذار' },
     category: 'fire',
     image: '/img/fire-system.webp',
-    imageAlt: 'SHELIL GROUP fire fighting and alarm system installation with red piping and control panels',
+    imageAlt: 'SHLIL GROUP fire fighting and alarm system installation with red piping and control panels',
     imageCaption: 'Fire Fighting & Alarm System',
     location: { en: '6th of October City', ar: 'مدينة 6 أكتوبر' },
     sector: { en: 'Industrial Facility', ar: 'منشأة صناعية' },

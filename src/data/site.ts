@@ -47,7 +47,7 @@ export const contact = {
 }
 
 export const company = {
-  name: 'SHELIL GROUP',
+  name: 'SHLIL GROUP',
   nameAr: 'شليل جروب',
   tagline: { en: 'Engineering Excellence & Contracting', ar: 'التميز الهندسي والمقاولات' },
   chairman: {

@@ -8,8 +8,8 @@ const SLIDES = [
   { image: '/img/hero.webp', alt: 'Construction site with tower crane and city skyline at dusk' },
   { image: '/img/hero2.webp', alt: 'Modern highway interchange with traffic and road signs' },
   { image: '/img/hero3.webp', alt: 'Engineers in safety helmets reviewing construction plans at site' },
-  { image: '/img/hero4.webp', alt: 'SHELIL GROUP promotional banner — Building a Greater Tomorrow' },
-  { image: '/img/mmt-vehicle.webp', alt: 'SHELIL GROUP MMT mobile maintenance vehicle on site' },
+  { image: '/img/hero4.webp', alt: 'SHLIL GROUP promotional banner — Building a Greater Tomorrow' },
+  { image: '/img/mmt-vehicle.webp', alt: 'SHLIL GROUP MMT mobile maintenance vehicle on site' },
   { image: '/img/execution-site.webp', alt: 'Construction site operations with equipment and crews' },
   { image: '/img/ind-infrastructure.webp', alt: 'Infrastructure and highway interchange works' },
 ]

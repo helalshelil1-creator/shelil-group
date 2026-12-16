@@ -1,9 +1,9 @@
 import { useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 
-const BASE = 'SHELIL GROUP'
+const BASE = 'SHLIL GROUP'
 const BASE_AR = 'شليل جروب للمقاولات الهندسية'
-const SITE_NAME = 'SHELIL GROUP | شليل جروب'
+const SITE_NAME = 'SHLIL GROUP | شليل جروب'
 const DEFAULT_IMAGE = '/img/favicon-v3.png'
 
 function setMeta(attr: 'name' | 'property', key: string, content: string) {
@@ -55,8 +55,8 @@ export default function usePageMeta(title: string, description: string) {
     const alreadyBranded = title.includes(BASE) || title.includes(BASE_AR)
     const full = alreadyBranded ? title : (isAr ? `${title} | ${BASE_AR}` : `${title} | ${BASE}`)
     const siteDesc = isAr
-      ? 'شليل جروب (SHELIL GROUP) — شليل للمقاولات: شركة مقاولات في مدينة السادس من أكتوبر. المهندس هلال شليل — أعمال كهربائية، أعمال ميكانيكا، تكييف، مكافحة حريق وإنذار، لوحات تحكم، أنظمة ذكية وصيانة.'
-      : 'SHELIL GROUP (شليل جروب / شليل للمقاولات) — Shelil for Contracting: engineering & contracting company in 6th of October City, Egypt. Chairman: Eng. Helal Shelil. Electrical works, mechanical works, HVAC, fire fighting & fire alarm, control panels, ELV & smart systems, maintenance.'
+      ? 'شليل جروب (SHLIL GROUP) — شليل للمقاولات: شركة مقاولات في مدينة السادس من أكتوبر. المهندس هلال شليل — أعمال كهربائية، أعمال ميكانيكا، تكييف، مكافحة حريق وإنذار، لوحات تحكم، أنظمة ذكية وصيانة.'
+      : 'SHLIL GROUP (شليل جروب / شليل للمقاولات) — SHLIL GROUP for Contracting: engineering & contracting company in 6th of October City, Egypt. Chairman: Eng. Helal Shelil. Electrical works, mechanical works, HVAC, fire fighting & fire alarm, control panels, ELV & smart systems, maintenance.'
 
     const desc = description && description.trim().length > 0 ? description : siteDesc
     const img = origin + DEFAULT_IMAGE
@@ -69,7 +69,7 @@ export default function usePageMeta(title: string, description: string) {
     setMeta('name', 'twitter:description', desc)
     setMeta('name', 'twitter:card', 'summary_large_image')
     setMeta('name', 'twitter:image', img)
-    setMeta('name', 'twitter:image:alt', 'SHELIL GROUP — contracting')
+    setMeta('name', 'twitter:image:alt', 'SHLIL GROUP — contracting')
 
     /* --- open graph --- */
     setMeta('property', 'og:site_name', SITE_NAME)
@@ -80,7 +80,7 @@ export default function usePageMeta(title: string, description: string) {
     setMeta('property', 'og:image', img)
     setMeta('property', 'og:image:width', '1280')
     setMeta('property', 'og:image:height', '720')
-    setMeta('property', 'og:image:alt', 'SHELIL GROUP — contracting')
+    setMeta('property', 'og:image:alt', 'SHLIL GROUP — contracting')
     setMeta('property', 'og:locale', isAr ? 'ar_AR' : 'en_US')
     setMeta('property', 'og:locale:alternate', isAr ? 'en_US' : 'ar_AR')
 

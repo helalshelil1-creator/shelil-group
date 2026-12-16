@@ -60,10 +60,10 @@ const LABELS: Record<string, { en: string; ar: string }> = {
 export function buildPdfPayload(type: FormType, data: Record<string, unknown>, lang: string) {
   const l = lang === 'ar' ? 'ar' : 'en'
   const title = type === 'quote'
-    ? (l === 'ar' ? 'طلب عرض سعر - شليل جروب' : 'Quotation request - SHELIL GROUP')
+    ? (l === 'ar' ? 'طلب عرض سعر - شليل جروب' : 'Quotation request - SHLIL GROUP')
     : type === 'application'
-      ? (l === 'ar' ? 'طلب توظيف - شليل جروب' : 'Job application - SHELIL GROUP')
-      : (l === 'ar' ? 'رسالة تواصل - شليل جروب' : 'Contact message - SHELIL GROUP')
+      ? (l === 'ar' ? 'طلب توظيف - شليل جروب' : 'Job application - SHLIL GROUP')
+      : (l === 'ar' ? 'رسالة تواصل - شليل جروب' : 'Contact message - SHLIL GROUP')
   const rows = Object.entries(data)
     .filter(([, v]) => typeof v === 'string' && v.trim())
     .map(([k, v]) => [LABELS[k]?.[l] ?? k, String(v).trim()] as [string, string])
@@ -73,10 +73,10 @@ export function buildPdfPayload(type: FormType, data: Record<string, unknown>, l
 export function buildWhatsAppUrl(type: FormType, data: Record<string, unknown>, lang: string): string {
   const l = lang === 'ar' ? 'ar' : 'en'
   const head = type === 'quote'
-    ? (l === 'ar' ? 'طلب عرض سعر - شليل جروب' : 'Quotation request - SHELIL GROUP')
+    ? (l === 'ar' ? 'طلب عرض سعر - شليل جروب' : 'Quotation request - SHLIL GROUP')
     : type === 'application'
-      ? (l === 'ar' ? 'طلب توظيف - شليل جروب' : 'Job application - SHELIL GROUP')
-      : (l === 'ar' ? 'رسالة تواصل - شليل جروب' : 'Contact message - SHELIL GROUP')
+      ? (l === 'ar' ? 'طلب توظيف - شليل جروب' : 'Job application - SHLIL GROUP')
+      : (l === 'ar' ? 'رسالة تواصل - شليل جروب' : 'Contact message - SHLIL GROUP')
   const lines = Object.entries(data)
     .filter(([, v]) => typeof v === 'string' && v.trim())
     .map(([k, v]) => `${LABELS[k]?.[l] ?? k}: ${String(v).trim()}`)

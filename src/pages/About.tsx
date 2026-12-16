@@ -34,7 +34,7 @@ export default function About() {
         <div className="container-x grid items-center gap-12 lg:grid-cols-2">
           <Reveal>
             <div className="overflow-hidden rounded-3xl shadow-lift">
-              <img src="/img/hero3.webp" alt="SHELIL engineers" loading="lazy" className="h-[420px] w-full object-cover" />
+              <img src="/img/hero3.webp" alt="SHLIL GROUP engineers" loading="lazy" className="h-[420px] w-full object-cover" />
             </div>
           </Reveal>
           <div>
@@ -101,7 +101,7 @@ export default function About() {
                 className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-gold underline-offset-4 transition-colors hover:text-white hover:underline"
               >
                 <ExternalLink size={15} />
-                {lang === 'ar' ? 'موقع شليل جروب (SHELIL GROUP)' : 'SHELIL GROUP website'}
+                {lang === 'ar' ? 'موقع شليل جروب (SHLIL GROUP)' : 'SHLIL GROUP website'}
               </a>
               <a
                 href="https://hiilal.vercel.app/"

@@ -11,7 +11,7 @@ export default function NotFound() {
     const prev = el?.getAttribute('content') ?? null
     el?.setAttribute('content', 'noindex, follow')
     const prevTitle = document.title
-    document.title = '404 | SHELIL GROUP'
+    document.title = '404 | SHLIL GROUP'
     return () => { if (el && prev !== null) el.setAttribute('content', prev); document.title = prevTitle }
   }, [])
   return (

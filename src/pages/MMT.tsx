@@ -66,7 +66,7 @@ export default function MMT() {
         <div className="container-x grid items-center gap-12 lg:grid-cols-2">
           <Reveal>
             <div className="overflow-hidden rounded-3xl shadow-lift">
-              <img src="/img/mmt-vehicle.webp" alt="SHELIL GROUP MMT mobile maintenance vehicle" loading="lazy" className="h-[420px] w-full object-cover" />
+              <img src="/img/mmt-vehicle.webp" alt="SHLIL GROUP MMT mobile maintenance vehicle" loading="lazy" className="h-[420px] w-full object-cover" />
             </div>
           </Reveal>
           <div>
