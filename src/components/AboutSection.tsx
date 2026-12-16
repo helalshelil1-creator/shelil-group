@@ -17,7 +17,7 @@ export default function AboutSection() {
           <div className="overflow-hidden rounded-3xl shadow-lift">
             <img
               src="/img/about.webp"
-              alt="SHLIL GROUP headquarters exterior with corporate branding"
+              alt="SHLIL GROUP engineers reviewing drawings on site at sunset"
               loading="lazy"
               className="h-[380px] w-full object-cover sm:h-[460px]"
             />
