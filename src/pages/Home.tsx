@@ -353,9 +353,6 @@ export default function Home() {
               </Reveal>
             ))}
           </div>
-          {!company.statsVerified && (
-            
-          )}
         </div>
       </section>
       )}
