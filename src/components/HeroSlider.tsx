@@ -169,10 +169,13 @@ export default function HeroSlider() {
 
       {/* Phones: logo on top (above the photo) */}
       <div className="absolute inset-x-0 top-0 z-[6] flex h-[var(--hh)] items-end justify-center pb-3 lg:hidden" aria-hidden="true">
-        <span className="logo-pulse relative block h-[calc(var(--lh)-14px)] w-[calc(var(--lh)-14px)]" style={{ ['--logo' as string]: `url(/img/logo-icon-shlil-v3.webp)` }}>
-          <img src="/img/logo-icon-shlil-v3.webp" alt="" width={256} height={258} className="h-full w-full object-contain" />
-          <span className="logo-shine absolute inset-0" />
-        </span>
+        <img
+          src="/img/logo-shlil-v3.webp"
+          alt=""
+          width={569}
+          height={700}
+          className="h-[calc(var(--lh)+18px)] w-auto object-contain"
+        />
       </div>
 
       {/* Phones: frosted-glass panel behind the text */}
@@ -184,13 +187,13 @@ export default function HeroSlider() {
         <div className="mx-auto flex w-full max-w-3xl flex-col pb-[84px] pt-2 text-center lg:block lg:pt-4 sm:px-14 lg:max-w-5xl lg:pb-10 xl:px-0">
           {/* Phones: the logo (smaller on short screens) pulses with a moving shine above the headline */}
           <div className="hidden lg:mb-4 lg:block" aria-hidden="true">
-            <span
-              className="logo-pulse relative mx-auto block h-[52px] w-[52px] [@media(min-height:740px)]:h-[clamp(88px,15svh,140px)] [@media(min-width:1024px)]:!h-[76px] [@media(min-height:740px)]:w-[clamp(88px,15svh,140px)] [@media(min-width:1024px)]:!w-[76px]"
-              style={{ ['--logo' as string]: `url(/img/logo-icon-shlil-v3.webp)` }}
-            >
-              <img src="/img/logo-icon-shlil-v3.webp" alt="" width={256} height={258} className="h-full w-full object-contain" />
-              <span className="logo-shine absolute inset-0" />
-            </span>
+            <img
+              src="/img/logo-shlil-v3.webp"
+              alt=""
+              width={569}
+              height={700}
+              className="mx-auto h-[124px] w-auto object-contain [@media(min-height:900px)]:h-[150px]"
+            />
           </div>
 
           <AnimatePresence mode="wait">
@@ -202,15 +205,6 @@ export default function HeroSlider() {
               exit={{ opacity: 0, y: -18, transition: { duration: 0.3 } }}
               variants={{ show: { transition: { staggerChildren: 0.09 } } }}
             >
-              <motion.div
-                className="eyebrow mx-auto mb-2 inline-flex w-fit justify-center"
-                variants={{ hidden: { opacity: 0, y: 22 }, show: { opacity: 1, y: 0 } }}
-                transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-              >
-                <span className="h-px w-8 bg-gold" />
-                {t('hero.eyebrow')}
-              </motion.div>
-
               <TypedH1 all={headings} active={i % headings.length} />
 
               <motion.div
