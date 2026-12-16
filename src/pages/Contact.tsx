@@ -86,11 +86,7 @@ export default function Contact() {
                 <div className="mt-4 overflow-hidden rounded-2xl">
                   <iframe title="map" src={contact.mapUrl} className="h-64 w-full border-0" loading="lazy" />
                 </div>
-              ) : (
-                <Note className="mt-4">
-                  {contact.verified ? t('footer.mapNote') : t('footer.placeholderNote')}
-                </Note>
-              )}
+              ) : null}
               <div className="mt-6 border-t border-slate-200 pt-5">
                 <p className="text-xs font-bold uppercase tracking-wide text-muted">{t('about.chairmanEyebrow')}</p>
                 <div className="mt-3 flex items-center gap-3">

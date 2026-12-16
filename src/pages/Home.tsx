@@ -354,7 +354,7 @@ export default function Home() {
             ))}
           </div>
           {!company.statsVerified && (
-            <Note className="mx-auto mt-8 max-w-2xl">{t('about.statsNote')}</Note>
+            
           )}
         </div>
       </section>

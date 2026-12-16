@@ -35,7 +35,7 @@ export default function Projects() {
             ))}
           </div>
 
-          <Note className="mt-6">{t('projects.note')}</Note>
+          
 
           <motion.div layout className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             <AnimatePresence mode="popLayout">

@@ -167,7 +167,7 @@ export default function About() {
         </div>
         {!company.statsVerified && (
           <div className="container-x mt-8">
-            <Note className="mx-auto max-w-2xl">{t('about.statsNote')}</Note>
+            
           </div>
         )}
       </section>
