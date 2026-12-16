@@ -178,13 +178,10 @@ export default function HeroSlider() {
         />
       </div>
 
-      {/* Phones: frosted-glass panel behind the text */}
-      <div className="pointer-events-none absolute inset-x-6 bottom-[88px] top-[calc(var(--hh)+var(--ih)+2px)] z-[1] overflow-hidden rounded-3xl border border-gold/25 bg-navy-950 shadow-[0_10px_30px_-12px_rgba(0,0,0,0.65)] lg:hidden" aria-hidden="true" />
-
       {/* Content */}
-      <div className="container-x hero-fill relative z-[2] flex items-stretch lg:items-center pt-[calc(var(--hh)+var(--ih)-14px)] lg:pt-[72px]">
+      <div className="container-x hero-fill relative z-[2] flex items-start justify-center lg:items-center pt-[calc(var(--hh)+var(--ih)+4px)] lg:pt-[72px]">
         <div className="pointer-events-none absolute inset-y-0 start-0 w-6 bg-gradient-to-r from-navy/40 to-transparent hidden" aria-hidden="true" />
-        <div className="mx-auto flex w-full max-w-3xl flex-col pb-[84px] pt-2 text-center lg:block lg:pt-4 sm:px-14 lg:max-w-5xl lg:pb-10 xl:px-0">
+        <div className="mx-auto mb-24 flex w-full max-w-[21rem] flex-col items-center rounded-2xl border border-gold/25 bg-navy-950 px-5 py-6 text-center shadow-[0_10px_30px_-12px_rgba(0,0,0,0.65)] sm:max-w-md sm:px-7 lg:mb-0 lg:max-w-5xl lg:items-stretch lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:pb-10 lg:pt-4 lg:shadow-none xl:px-0">
           {/* Phones: the logo (smaller on short screens) pulses with a moving shine above the headline */}
           <div className="hidden lg:mb-4 lg:block" aria-hidden="true">
             <img
