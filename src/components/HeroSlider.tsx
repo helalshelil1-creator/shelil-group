@@ -170,7 +170,7 @@ export default function HeroSlider() {
       {/* Phones: logo on top (above the photo) */}
       <div className="absolute inset-x-0 top-0 z-[6] flex h-[var(--hh)] items-end justify-center pb-3 lg:hidden" aria-hidden="true">
         <img
-          src="/img/logo-shlil-v3.webp"
+          src="/img/logo-shlil-light-v3.webp"
           alt=""
           width={569}
           height={700}
@@ -188,11 +188,11 @@ export default function HeroSlider() {
           {/* Phones: the logo (smaller on short screens) pulses with a moving shine above the headline */}
           <div className="hidden lg:mb-4 lg:block" aria-hidden="true">
             <img
-              src="/img/logo-shlil-v3.webp"
+              src="/img/logo-shlil-light-v3.webp"
               alt=""
               width={569}
               height={700}
-              className="mx-auto h-[124px] w-auto object-contain [@media(min-height:900px)]:h-[150px]"
+              className="mx-auto h-[150px] w-auto object-contain [@media(min-height:900px)]:h-[184px]"
             />
           </div>
 
