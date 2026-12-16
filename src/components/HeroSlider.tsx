@@ -192,14 +192,14 @@ export default function HeroSlider() {
               alt=""
               width={569}
               height={700}
-              className="mx-auto h-[168px] w-auto object-contain [@media(min-height:900px)]:h-[196px]"
+              className="mx-auto h-[168px] w-auto object-contain [filter:drop-shadow(0_3px_10px_rgba(3,14,28,0.6))] [@media(min-height:900px)]:h-[196px]"
             />
           </div>
 
           <AnimatePresence mode="wait">
             <motion.div
               key={i}
-              className="flex flex-[1.5] flex-col justify-evenly lg:block"
+              className="flex flex-col justify-start gap-5 lg:block lg:flex-none"
               initial="hidden"
               animate="show"
               exit={{ opacity: 0, y: -18, transition: { duration: 0.3 } }}
