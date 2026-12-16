@@ -164,7 +164,7 @@ export default function HeroSlider() {
       <div className="absolute inset-x-0 top-[calc(var(--hh)+var(--ih)-40px)] h-10 bg-gradient-to-b from-transparent to-navy max-lg:hidden" aria-hidden="true" />
       <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-24 bg-gradient-to-b from-[#0b2545]/45 to-transparent lg:hidden" aria-hidden="true" />
       {/* Desktop: the photo is full-bleed; dark gradients keep the header and headline readable on top of it */}
-      <div className="pointer-events-none absolute inset-0 hidden bg-[linear-gradient(180deg,rgba(4,31,59,0.72)_0%,rgba(4,31,59,0.38)_28%,rgba(4,31,59,0.5)_62%,rgba(4,31,59,0.88)_100%)] lg:block" aria-hidden="true" />
+      <div className="pointer-events-none absolute inset-0 hidden bg-[linear-gradient(180deg,rgba(4,31,59,0.82)_0%,rgba(4,31,59,0.62)_30%,rgba(4,31,59,0.58)_62%,rgba(4,31,59,0.9)_100%)] lg:block" aria-hidden="true" />
       <div className="bg-grid-dark absolute inset-0 opacity-30" aria-hidden="true" />
 
       {/* Phones: logo on top (above the photo) */}
@@ -187,19 +187,13 @@ export default function HeroSlider() {
         <div className="mx-auto flex w-full max-w-3xl flex-col pb-[84px] pt-2 text-center lg:block lg:pt-4 sm:px-14 lg:max-w-5xl lg:pb-10 xl:px-0">
           {/* Phones: the logo (smaller on short screens) pulses with a moving shine above the headline */}
           <div className="hidden lg:mb-4 lg:block" aria-hidden="true">
-            <span className="relative mx-auto block w-fit">
-              <span
-                className="pointer-events-none absolute -inset-x-16 -inset-y-10 bg-[radial-gradient(closest-side,rgba(3,16,31,0.62),rgba(3,16,31,0.28)_58%,transparent_78%)]"
-                aria-hidden="true"
-              />
-              <img
-                src="/img/logo-shlil-light-v3.webp"
-                alt=""
-                width={569}
-                height={700}
-                className="relative mx-auto h-[150px] w-auto object-contain [@media(min-height:900px)]:h-[184px]"
-              />
-            </span>
+            <img
+              src="/img/logo-shlil-light-v3.webp"
+              alt=""
+              width={569}
+              height={700}
+              className="mx-auto h-[168px] w-auto object-contain [@media(min-height:900px)]:h-[196px]"
+            />
           </div>
 
           <AnimatePresence mode="wait">
