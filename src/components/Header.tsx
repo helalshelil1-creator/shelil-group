@@ -63,10 +63,12 @@ export default function Header() {
   return (
     <>
       <header
-        className={`on-dark ${isHome ? 'fixed inset-x-0' : 'sticky'} top-0 z-50 w-full transition-all duration-300 ${
+        className={`${over || scrolled ? 'on-dark' : ''} ${isHome ? 'fixed inset-x-0' : 'sticky'} top-0 z-50 w-full transition-all duration-300 ${
           scrolled
             ? 'bg-navy-950/95 shadow-[0_6px_24px_-12px_rgba(0,0,0,0.6)] backdrop-blur-xl'
-            : 'bg-transparent'
+            : over
+              ? 'bg-transparent'
+              : 'border-b border-navy/10 bg-cream/95 backdrop-blur-xl'
         }`}
       >
         {/* gold accent line that appears on scroll */}

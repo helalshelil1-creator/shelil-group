@@ -138,8 +138,11 @@ html[lang='ar'] main p {
   .btn-outline:hover { background-color: #F6F2EA; color: #0A1A2F; border-color: #F6F2EA; }
 
   .nav-link {
-    @apply relative whitespace-nowrap text-sm font-medium text-white/80 transition-colors duration-200
-           hover:text-white 2xl:text-[15px];
+    @apply relative whitespace-nowrap text-sm font-medium text-navy/75 transition-colors duration-200
+           hover:text-navy 2xl:text-[15px];
+  }
+  :is(.on-dark) .nav-link {
+    @apply text-white/80 hover:text-white;
   }
   .nav-link::after {
     content: '';
@@ -151,6 +154,9 @@ html[lang='ar'] main p {
     @apply w-full;
   }
   .nav-link.active {
+    @apply text-navy;
+  }
+  :is(.on-dark) .nav-link.active {
     @apply text-white;
   }
 
