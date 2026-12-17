@@ -147,9 +147,9 @@ export default function Planner() {
       <PageHero eyebrow={ar ? 'أداة ذكية' : 'Smart tool'} title={ar ? 'المخطط الذكي للمشروع' : 'Smart Project Planner'}
         description={ar ? 'أربع خطوات قصيرة تنتهي بملخص جاهز لمشروعك. أرسله كطلب عرض سعر أو على واتساب أو نزّله PDF.' : 'Four short steps give you a ready project brief. Send it as a quote request, on WhatsApp, or download it as a PDF.'}
         crumb="Home" image="/img/hero3.webp" />
-      <section className="bg-surface py-12 sm:py-16">
+      <section className="bg-cream py-12 sm:py-16">
         <div className="container-x">
-          <div className="mx-auto max-w-4xl rounded-3xl bg-white p-5 shadow-lift sm:p-9">
+          <div className="mx-auto max-w-4xl rounded-2xl bg-white p-5 shadow-lift sm:p-9">
             {/* progress */}
             <ol className="mb-8 flex items-center gap-2" aria-label="Progress">
               {titles.map((_, i) => (
@@ -237,7 +237,7 @@ export default function Planner() {
                   <h3 className="flex items-center gap-2 font-bold text-navy"><ClipboardCheck size={18} className="text-gold" />{ar ? 'مسار التنفيذ المقترح' : 'Suggested delivery path'}</h3>
                   <ol className="mt-3 space-y-2">
                     {stageObj?.phases.map((p, i) => (
-                      <li key={i} className="flex items-center gap-3 rounded-xl bg-surface px-4 py-3 text-sm text-ink"><span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-navy text-xs font-bold text-gold">{i + 1}</span>{p[lang]}</li>
+                      <li key={i} className="flex items-center gap-3 rounded-xl bg-cream px-4 py-3 text-sm text-ink"><span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-navy text-xs font-bold text-gold">{i + 1}</span>{p[lang]}</li>
                     ))}
                   </ol>
                 </div>

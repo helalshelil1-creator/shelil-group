@@ -29,7 +29,7 @@ export default function ServiceDetail() {
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden bg-navy">
+      <section className="on-dark relative overflow-hidden bg-navy">
         <div className="absolute inset-0">
           <img src={service.image} alt="" className="h-full w-full object-cover opacity-40" loading="eager" />
           <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/90 to-navy/50" />
@@ -56,13 +56,13 @@ export default function ServiceDetail() {
       </section>
 
       {/* Scope + capabilities */}
-      <section className="bg-white py-20">
+      <section className="bg-cream section">
         <div className="container-x grid gap-12 lg:grid-cols-2">
           <div>
             <SectionHeading title={t('service.scopeTitle')} />
             <ul className="mt-6 space-y-3">
               {service.scope[lang].map((item, idx) => (
-                <Reveal as="li" key={idx} delay={idx} className="flex items-start gap-3 rounded-xl border border-slate-100 bg-surface p-4">
+                <Reveal as="li" key={idx} delay={idx} className="flex items-start gap-3 rounded-xl border border-slate-100 bg-sand p-4">
                   <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-navy text-white"><Check size={14} /></span>
                   <span className="font-medium text-ink">{item}</span>
                 </Reveal>
@@ -73,7 +73,7 @@ export default function ServiceDetail() {
             <SectionHeading title={t('service.capabilitiesTitle')} />
             <ul className="mt-6 space-y-3">
               {service.capabilities[lang].map((item, idx) => (
-                <Reveal as="li" key={idx} delay={idx} className="flex items-start gap-3 rounded-xl border border-slate-100 bg-surface p-4">
+                <Reveal as="li" key={idx} delay={idx} className="flex items-start gap-3 rounded-xl border border-slate-100 bg-sand p-4">
                   <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold text-navy"><Check size={14} /></span>
                   <span className="font-medium text-ink">{item}</span>
                 </Reveal>
@@ -84,7 +84,7 @@ export default function ServiceDetail() {
       </section>
 
       {/* Gallery: three photographs for this discipline */}
-      <section className="bg-white pb-16 sm:pb-20">
+      <section className="bg-cream pb-16 sm:pb-20">
         <div className="container-x">
           <ul className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0 sm:pb-0">
             {[1, 2, 3].map((n) => (
@@ -104,7 +104,7 @@ export default function ServiceDetail() {
 
       {/* Related projects */}
       {relatedProjects.length > 0 && (
-        <section className="bg-surface py-20">
+        <section className="bg-cream section">
           <div className="container-x">
             <SectionHeading title={t('page.projectsTitle')} />
             <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -127,7 +127,7 @@ export default function ServiceDetail() {
       )}
 
       {/* Related services */}
-      <section className="bg-white py-20">
+      <section className="bg-cream section">
         <div className="container-x-wide">
           <SectionHeading title={t('service.related')} />
           <ul className="mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 lg:grid lg:snap-none lg:grid-cols-3 lg:overflow-visible lg:pb-0">

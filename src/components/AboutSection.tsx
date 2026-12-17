@@ -10,11 +10,11 @@ export default function AboutSection() {
   const lang = i18n.language === 'ar' ? 'ar' : 'en'
 
   return (
-    <section className="bg-white py-20 lg:py-28">
+    <section className="bg-cream section">
       <div className="container-x grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
         {/* Image */}
         <Reveal className="relative">
-          <div className="overflow-hidden rounded-3xl shadow-lift">
+          <div className="overflow-hidden rounded-2xl shadow-lift">
             <img
               src="/img/about.webp"
               alt="SHLIL GROUP engineers reviewing drawings on site at sunset"

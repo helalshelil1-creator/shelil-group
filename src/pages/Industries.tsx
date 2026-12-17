@@ -17,7 +17,7 @@ export default function Industries() {
       <PageHero eyebrow={t('page.industriesEyebrow')} title={t('page.industriesTitle')}
         description={t('page.industriesDesc')} crumb="Home" image="/img/hero2.webp" />
 
-      <section className="bg-surface py-20">
+      <section className="bg-cream section">
         <div className="container-x">
           <h2 className="sr-only">{t('page.industriesTitle')}</h2>
         </div>
@@ -39,7 +39,7 @@ export default function Industries() {
                     <p className="text-xs font-bold uppercase tracking-wide text-muted">{t('industries.solutionsTitle')}</p>
                     <div className="mt-2 flex flex-wrap gap-2">
                       {ind.solutions[lang].map((s, i) => (
-                        <span key={i} className="rounded-full bg-surface px-3 py-1 text-xs font-medium text-navy">{s}</span>
+                        <span key={i} className="rounded-full bg-cream px-3 py-1 text-xs font-medium text-navy">{s}</span>
                       ))}
                     </div>
                   </div>

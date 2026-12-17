@@ -86,7 +86,7 @@ export default function SearchPalette() {
   return (
     <div className="fixed inset-0 z-[80] flex items-start justify-center px-4 pt-[10vh]" role="dialog" aria-modal="true" aria-label={lang === 'ar' ? 'بحث في الموقع' : 'Search the site'}>
       <div className="absolute inset-0 bg-navy/70 backdrop-blur-sm" onClick={() => setOpen(false)} />
-      <div className="relative w-full max-w-xl overflow-hidden rounded-3xl bg-white shadow-2xl">
+      <div className="relative w-full max-w-xl overflow-hidden rounded-2xl bg-white shadow-2xl">
         <div className="flex items-center gap-3 border-b border-slate-100 px-5 py-4">
           <Search size={20} className="text-gold" />
           <input
@@ -100,7 +100,7 @@ export default function SearchPalette() {
             className="min-w-0 flex-1 bg-transparent text-base text-ink outline-none placeholder:text-muted"
             aria-label={lang === 'ar' ? 'بحث' : 'Search'}
           />
-          <button onClick={() => setOpen(false)} aria-label={lang === 'ar' ? 'إغلاق' : 'Close'} className="grid h-8 w-8 place-items-center rounded-lg text-muted hover:bg-surface"><X size={18} /></button>
+          <button onClick={() => setOpen(false)} aria-label={lang === 'ar' ? 'إغلاق' : 'Close'} className="grid h-8 w-8 place-items-center rounded-lg text-muted hover:bg-sand"><X size={18} /></button>
         </div>
         <ul className="max-h-[55vh] overflow-y-auto p-2" data-testid="search-results">
           {results.length === 0 && (
@@ -114,7 +114,7 @@ export default function SearchPalette() {
             return (
               <li key={e.to + e.en}>
                 <button onClick={() => go(e)} onMouseEnter={() => setActive(i)}
-                  className={`flex w-full items-center gap-3 rounded-2xl px-3 py-3 text-start transition-colors ${i === active ? 'bg-surface' : ''}`}>
+                  className={`flex w-full items-center gap-3 rounded-2xl px-3 py-3 text-start transition-colors ${i === active ? 'bg-cream' : ''}`}>
                   <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-navy text-gold">{e.to === '/planner' ? <Sparkles size={18} /> : <I size={18} />}</span>
                   <span className="min-w-0 flex-1">
                     <span className="block truncate text-sm font-bold text-ink">{e[lang]}</span>

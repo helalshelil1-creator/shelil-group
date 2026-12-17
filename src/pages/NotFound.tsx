@@ -15,7 +15,7 @@ export default function NotFound() {
     return () => { if (el && prev !== null) el.setAttribute('content', prev); document.title = prevTitle }
   }, [])
   return (
-    <section className="relative overflow-hidden bg-navy">
+    <section className="on-dark relative overflow-hidden bg-navy">
       <div className="absolute inset-0">
         <img src="/img/hero2.webp" alt="" className="h-full w-full object-cover opacity-20" />
         <div className="absolute inset-0 bg-gradient-to-br from-navy via-navy/95 to-navy-800" />

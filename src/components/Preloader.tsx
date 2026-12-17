@@ -26,8 +26,8 @@ export default function Preloader() {
     <div className={`preloader ${hidden ? 'is-done' : ''}`} aria-hidden={hidden} role="status" aria-label="Loading">
       <div className="flex flex-col items-center gap-7">
         <div className="relative grid h-24 w-24 place-items-center">
-          <span className="animate-pulse-ring absolute inset-0 rounded-3xl bg-gold/25" />
-          <span className="absolute inset-0 rounded-3xl border border-gold/40" />
+          <span className="animate-pulse-ring absolute inset-0 rounded-2xl bg-gold/25" />
+          <span className="absolute inset-0 rounded-2xl border border-gold/40" />
           <img src="/img/logo-icon-shlil-v3.webp" alt="" className="h-16 w-auto object-contain" />
         </div>
 

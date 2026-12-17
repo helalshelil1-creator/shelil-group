@@ -35,7 +35,7 @@ export default function TechnicalOffice() {
       />
 
       {/* Technical services */}
-      <section className="bg-surface py-20 lg:py-24">
+      <section className="bg-cream section">
         <div className="container-x">
           <SectionHeading center title={t('office.itemsTitle')} subtitle={t('home.officeDesc')} />
           <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -60,13 +60,13 @@ export default function TechnicalOffice() {
       </section>
 
       {/* Gallery */}
-      <section className="bg-white py-20 lg:py-24">
+      <section className="bg-cream section">
         <div className="container-x">
           <SectionHeading center title={t('office.galleryTitle')} />
           <div className="mt-12 grid gap-6 lg:grid-cols-3">
             {gallery.map((g, idx) => (
               <Reveal key={g.src} delay={idx}>
-                <figure className="group overflow-hidden rounded-3xl shadow-card transition-shadow hover:shadow-lift">
+                <figure className="group overflow-hidden rounded-2xl shadow-card transition-shadow hover:shadow-lift">
                   <div className="overflow-hidden">
                     <img src={g.src} alt={g.caption} loading="lazy"
                       className="aspect-[16/9] w-full object-cover transition-transform duration-700 group-hover:scale-105" />

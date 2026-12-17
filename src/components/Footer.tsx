@@ -33,7 +33,7 @@ export default function Footer() {
   ].filter((s) => s.url)
 
   return (
-    <footer className="relative overflow-hidden bg-navy text-white">
+    <footer className="on-dark relative overflow-hidden bg-navy text-white">
       {/* decorative gradients */}
       <div className="pointer-events-none absolute inset-0 opacity-50" aria-hidden="true">
         <div className="absolute -top-24 end-0 h-72 w-72 rounded-full bg-navy-800 blur-3xl" />

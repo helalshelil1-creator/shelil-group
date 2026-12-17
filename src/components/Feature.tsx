@@ -19,10 +19,10 @@ export default function Feature({
   eyebrow, title, desc, image, alt, items, reverse, dark, linkTo, linkLabel,
 }: FeatureProps) {
   return (
-    <section className={dark ? 'bg-navy py-20 lg:py-24' : 'bg-white py-20 lg:py-24'}>
+    <section className={dark ? 'on-dark bg-navy section' : 'bg-cream section'}>
       <div className="container-x grid items-center gap-12 lg:grid-cols-2">
         <Reveal className={reverse ? 'lg:order-2' : ''}>
-          <div className="relative overflow-hidden rounded-3xl shadow-lift">
+          <div className="relative overflow-hidden rounded-2xl shadow-lift">
             <img src={image} alt={alt} loading="lazy" className="aspect-[16/9] w-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-navy/40 via-transparent to-transparent" />
           </div>

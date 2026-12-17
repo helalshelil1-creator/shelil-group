@@ -18,7 +18,7 @@ export default function PageHero({
 }) {
   const { t } = useTranslation()
   return (
-    <section className="relative overflow-hidden bg-navy">
+    <section className="on-dark relative overflow-hidden bg-navy">
       <div className="absolute inset-0">
         <img src={image} alt="" className="h-full w-full object-cover opacity-35" loading="eager" />
         <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/85 to-navy/55 rtl:bg-gradient-to-l" />

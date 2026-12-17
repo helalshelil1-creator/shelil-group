@@ -43,20 +43,20 @@ export default function Careers() {
       <PageHero eyebrow={t('page.careersEyebrow')} title={t('page.careersTitle')}
         description={t('page.careersDesc')} crumb="Home" image="/img/hero3.webp" />
 
-      <section className="bg-white py-16">
+      <section className="bg-cream section">
         <div className="container-x grid items-center gap-10 lg:grid-cols-2">
           <Reveal>
             <SectionHeading title={t('careers.introTitle')} />
             <p className="mt-4 text-lg leading-relaxed text-muted">{t('careers.introBody')}</p>
           </Reveal>
-          <Reveal delay={1} className="overflow-hidden rounded-3xl shadow-lift">
+          <Reveal delay={1} className="overflow-hidden rounded-2xl shadow-lift">
             <img src="/img/careers.webp" alt="Construction workers and engineers in safety helmets" loading="lazy" className="h-[320px] w-full object-cover" />
           </Reveal>
         </div>
       </section>
 
       {/* Openings */}
-      <section className="bg-surface py-16">
+      <section className="bg-cream section">
         <div className="container-x">
           <SectionHeading title={t('careers.openingsTitle')} />
           <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
@@ -84,9 +84,9 @@ export default function Careers() {
       </section>
 
       {/* Application form */}
-      <section id="apply" className="bg-white py-16">
+      <section id="apply" className="bg-cream py-16">
         <div className="container-x">
-          <div className="mx-auto max-w-3xl rounded-3xl border border-slate-100 bg-surface p-8 shadow-card sm:p-10">
+          <div className="mx-auto max-w-3xl rounded-2xl border border-slate-100 bg-sand p-8 shadow-card sm:p-10">
             <SectionHeading title={t('careers.applyTitle')} subtitle={t('careers.applyDesc')} />
             {isPersonal && <Note tone="amber" className="mb-5">{t('forms.demoBefore')}</Note>}
             <form onSubmit={form.onSubmit} className="mt-8 grid gap-5 sm:grid-cols-2" noValidate>

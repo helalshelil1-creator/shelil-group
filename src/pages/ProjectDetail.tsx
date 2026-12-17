@@ -31,7 +31,7 @@ export default function ProjectDetail() {
 
   return (
     <>
-      <section className="relative overflow-hidden bg-navy">
+      <section className="on-dark relative overflow-hidden bg-navy">
         <div className="absolute inset-0">
           <img src={project.image} alt="" className="h-full w-full object-cover opacity-40" />
           <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/70 to-navy/40" />
@@ -49,7 +49,7 @@ export default function ProjectDetail() {
       </section>
 
       {/* Meta bar */}
-      <section className="border-b border-slate-100 bg-white">
+      <section className="border-b border-navy/10 bg-cream">
         <div className="container-x grid grid-cols-2 gap-6 py-8 lg:grid-cols-4">
           {meta.map((m, i) => (
             <div key={i} className="flex items-center gap-3">
@@ -63,7 +63,7 @@ export default function ProjectDetail() {
         </div>
       </section>
 
-      <section className="bg-surface py-16">
+      <section className="bg-cream section">
         <div className="container-x grid gap-10 lg:grid-cols-3">
           <div className="space-y-8 lg:col-span-2">
             <Reveal className="rounded-2xl bg-white p-8 shadow-card">
@@ -78,7 +78,7 @@ export default function ProjectDetail() {
               <h2 className="text-2xl font-bold text-navy">{t('projects.results')}</h2>
               <ul className="mt-4 grid gap-3 sm:grid-cols-3">
                 {project.results[lang].map((r, i) => (
-                  <li key={i} className="flex items-start gap-2 rounded-xl bg-surface p-4">
+                  <li key={i} className="flex items-start gap-2 rounded-xl bg-cream p-4">
                     <CheckCircle2 size={18} className="mt-0.5 shrink-0 text-gold" />
                     <span className="text-sm font-medium text-ink">{r}</span>
                   </li>
@@ -105,7 +105,7 @@ export default function ProjectDetail() {
       </section>
 
       {/* Prev / Next */}
-      <section className="bg-white py-12">
+      <section className="bg-cream py-12">
         <div className="container-x grid gap-4 sm:grid-cols-2">
           <Link to={`/projects/${prev.slug}`} className="group flex items-center gap-4 rounded-2xl border border-slate-100 p-5 transition-colors hover:border-navy">
             <ArrowLeft size={22} className="text-navy rtl:rotate-180" />

@@ -39,14 +39,14 @@ export default function MMT() {
       />
 
       {/* Services */}
-      <section className="bg-white py-20">
+      <section className="bg-cream section">
         <div className="container-x">
           <SectionHeading center title={t('mmt.servicesTitle')} subtitle={t('mmt.desc')} />
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {services.map((s, idx) => {
               const IconCmp = SERVICE_ICONS[idx] ?? Wrench
               return (
-                <Reveal key={s} delay={idx % 3} className="flex h-full items-start gap-4 rounded-2xl border border-slate-100 bg-surface p-6 transition-shadow hover:shadow-card">
+                <Reveal key={s} delay={idx % 3} className="flex h-full items-start gap-4 rounded-2xl border border-slate-100 bg-sand p-6 transition-shadow hover:shadow-card">
                   <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-navy/5 text-gold">
                     <IconCmp size={22} />
                   </span>
@@ -62,10 +62,10 @@ export default function MMT() {
       </section>
 
       {/* Vehicle */}
-      <section className="bg-surface py-20">
+      <section className="bg-cream section">
         <div className="container-x grid items-center gap-12 lg:grid-cols-2">
           <Reveal>
-            <div className="overflow-hidden rounded-3xl shadow-lift">
+            <div className="overflow-hidden rounded-2xl shadow-lift">
               <img src="/img/mmt-vehicle.webp" alt="SHLIL GROUP MMT mobile maintenance vehicle" loading="lazy" className="h-[420px] w-full object-cover" />
             </div>
           </Reveal>
@@ -80,7 +80,7 @@ export default function MMT() {
       </section>
 
       {/* Team */}
-      <section className="bg-white py-20">
+      <section className="bg-cream section">
         <div className="container-x grid items-center gap-12 lg:grid-cols-2">
           <div className="order-2 lg:order-1">
             <SectionHeading title={t('mmt.teamTitle')} />
@@ -92,7 +92,7 @@ export default function MMT() {
             </div>
           </div>
           <Reveal className="order-1 lg:order-2">
-            <div className="overflow-hidden rounded-3xl shadow-lift">
+            <div className="overflow-hidden rounded-2xl shadow-lift">
               <img src="/img/mmt-team.webp" alt="MMT certified technicians on site" loading="lazy" className="h-[420px] w-full object-cover" />
             </div>
           </Reveal>

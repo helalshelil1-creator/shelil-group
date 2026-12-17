@@ -40,14 +40,14 @@ export default function Quality() {
       />
 
       {/* Pillars */}
-      <section className="bg-white py-20">
+      <section className="bg-cream section">
         <div className="container-x">
           <SectionHeading center title={t('quality.pillarsTitle')} subtitle={t('page.qualityDesc')} />
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {Object.values(pillars).map((p, idx) => {
               const IconCmp = PILLAR_ICONS[idx] ?? ShieldCheck
               return (
-                <Reveal key={p.t} delay={idx} className="rounded-2xl border border-slate-100 bg-surface p-6 transition-shadow hover:shadow-card">
+                <Reveal key={p.t} delay={idx} className="rounded-2xl border border-slate-100 bg-sand p-6 transition-shadow hover:shadow-card">
                   <span className="grid h-14 w-14 place-items-center rounded-2xl bg-navy text-gold">
                     <IconCmp size={26} />
                   </span>
@@ -61,7 +61,7 @@ export default function Quality() {
       </section>
 
       {/* Practices */}
-      <section className="bg-surface py-20">
+      <section className="bg-cream section">
         <div className="container-x">
           <SectionHeading center title={t('quality.practicesTitle')} />
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -84,7 +84,7 @@ export default function Quality() {
       </section>
 
       {/* Safety banner */}
-      <section className="relative overflow-hidden bg-navy py-20">
+      <section className="on-dark relative overflow-hidden bg-navy py-20">
         <div className="container-x text-center">
           <Reveal>
             <h2 className="text-3xl font-extrabold uppercase tracking-wide text-white sm:text-4xl">

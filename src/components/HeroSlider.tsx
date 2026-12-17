@@ -124,12 +124,12 @@ export default function HeroSlider() {
   const headings: Heading[] = Array.isArray(hs) && hs.length ? (hs as Heading[]) : [{ title1: t('hero.title1'), title2: t('hero.title2') }]
 
   return (
-    <section className="relative overflow-hidden bg-navy hero-fill hero-sky">
+    <section className="on-dark relative overflow-hidden bg-navy hero-fill hero-sky">
       {/* Background image with slow Ken-Burns drift */}
       <AnimatePresence initial={false}>
         <motion.div
           key={i}
-          className="absolute inset-x-0 top-[var(--hh)] h-[var(--ih)] lg:top-0 lg:h-full max-lg:inset-x-3 max-lg:overflow-hidden max-lg:rounded-3xl max-lg:border max-lg:border-gold/25 max-lg:shadow-[0_12px_32px_-14px_rgba(0,0,0,0.7)]"
+          className="absolute inset-x-0 top-[var(--hh)] h-[var(--ih)] lg:top-0 lg:h-full max-lg:inset-x-3 max-lg:overflow-hidden max-lg:rounded-2xl max-lg:border max-lg:border-gold/25 max-lg:shadow-[0_12px_32px_-14px_rgba(0,0,0,0.7)]"
           initial={{ opacity: 0, x: dir > 0 ? 72 : -72 }}
           animate={{ opacity: 1, x: 0 }}
           exit={{ opacity: 0, x: dir > 0 ? -72 : 72 }}

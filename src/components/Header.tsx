@@ -63,7 +63,7 @@ export default function Header() {
   return (
     <>
       <header
-        className={`${isHome ? 'fixed inset-x-0' : 'sticky'} top-0 z-50 w-full transition-all duration-300 ${
+        className={`on-dark ${isHome ? 'fixed inset-x-0' : 'sticky'} top-0 z-50 w-full transition-all duration-300 ${
           scrolled
             ? 'bg-navy-950/95 shadow-[0_6px_24px_-12px_rgba(0,0,0,0.6)] backdrop-blur-xl'
             : 'bg-transparent'
@@ -116,7 +116,7 @@ export default function Header() {
                           <Link
                             key={s.slug}
                             to={`/services/${s.slug}`}
-                            className="group flex items-center gap-3 rounded-xl px-3 py-2.5 transition-colors hover:bg-surface"
+                            className="group flex items-center gap-3 rounded-xl px-3 py-2.5 transition-colors hover:bg-sand"
                           >
                             <span className="grid h-8 w-8 place-items-center rounded-lg bg-navy/5 text-gold transition-colors group-hover:bg-navy">
                               <ArrowRight size={15} />
@@ -144,7 +144,7 @@ export default function Header() {
           <div className="flex items-center gap-2 sm:gap-3">
             <button
               onClick={() => window.dispatchEvent(new Event(OPEN_SEARCH_EVENT))}
-              className={`grid h-10 w-10 place-items-center rounded-full border transition-colors ${over ? 'border-white/70 text-white hover:bg-white/15' : 'border-slate-200 text-navy hover:border-navy hover:bg-surface'}`}
+              className={`grid h-10 w-10 place-items-center rounded-full border transition-colors ${over ? 'border-white/70 text-white hover:bg-white/15' : 'border-slate-200 text-navy hover:border-navy hover:bg-sand'}`}
               aria-label={lang === 'ar' ? 'بحث' : 'Search'}
               data-testid="open-search"
             >
@@ -152,7 +152,7 @@ export default function Header() {
             </button>
             <button
               onClick={toggleLang}
-              className={`hidden items-center gap-1.5 rounded-full border px-3 py-2 text-sm font-semibold transition-colors sm:inline-flex ${over ? 'border-white/70 text-white [text-shadow:0_1px_6px_rgba(0,0,0,0.5)] hover:bg-white/15' : 'border-slate-200 text-navy hover:border-navy hover:bg-surface'}`}
+              className={`hidden items-center gap-1.5 rounded-full border px-3 py-2 text-sm font-semibold transition-colors sm:inline-flex ${over ? 'border-white/70 text-white [text-shadow:0_1px_6px_rgba(0,0,0,0.5)] hover:bg-white/15' : 'border-slate-200 text-navy hover:border-navy hover:bg-sand'}`}
               aria-label="Switch language"
             >
               <Globe size={16} />
@@ -223,7 +223,7 @@ export default function Header() {
                           >
                             {services.map((s) => (
                               <Link key={s.slug} to={`/services/${s.slug}`}
-                                className="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-surface hover:text-navy">
+                                className="block rounded-lg px-3 py-2 text-sm text-muted hover:bg-sand hover:text-navy">
                                 {pickLoc(s.title, lang)}
                               </Link>
                             ))}

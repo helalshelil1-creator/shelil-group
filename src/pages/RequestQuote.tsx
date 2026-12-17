@@ -68,10 +68,10 @@ export default function RequestQuote() {
         description={t('page.quoteDesc')} crumb="Home" image="/img/hero.webp" />
 
       {/* How it works */}
-      <section className="bg-white py-14">
+      <section className="bg-cream py-14">
         <div className="container-x grid gap-6 sm:grid-cols-3">
           {steps.map((s, idx) => (
-            <Reveal key={idx} delay={idx} className="flex items-center gap-4 rounded-2xl border border-slate-100 bg-surface p-5">
+            <Reveal key={idx} delay={idx} className="flex items-center gap-4 rounded-2xl border border-slate-100 bg-sand p-5">
               <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-navy text-gold">
                 <s.icon size={22} />
               </span>
@@ -84,9 +84,9 @@ export default function RequestQuote() {
         </div>
       </section>
 
-      <section className="bg-surface py-16">
+      <section className="bg-cream section">
         <div className="container-x">
-          <div className="mx-auto max-w-4xl rounded-3xl bg-white p-8 shadow-lift sm:p-10">
+          <div className="mx-auto max-w-4xl rounded-2xl bg-white p-8 shadow-lift sm:p-10">
             {isPersonal && <Note tone="amber" className="mb-5">{t('forms.demoBefore')}</Note>}
             <form onSubmit={form.onSubmit} className="grid gap-5 sm:grid-cols-2" noValidate>
               <Field label={t('forms.fullName')} name="fullName" required value={form.values.fullName} onChange={(v) => form.setField('fullName', v)} error={form.errors.fullName} />

@@ -30,10 +30,10 @@ export default function About() {
         description={t('page.aboutDesc')} crumb="Home" image="/img/about.webp" />
 
       {/* Intro */}
-      <section className="bg-white py-20">
+      <section className="bg-cream section">
         <div className="container-x grid items-center gap-12 lg:grid-cols-2">
           <Reveal>
-            <div className="overflow-hidden rounded-3xl shadow-lift">
+            <div className="overflow-hidden rounded-2xl shadow-lift">
               <img src="/img/hero3.webp" alt="SHLIL GROUP engineers" loading="lazy" className="h-[420px] w-full object-cover" />
             </div>
           </Reveal>
@@ -48,7 +48,7 @@ export default function About() {
       </section>
 
       {/* Vision / Mission */}
-      <section className="bg-surface py-20">
+      <section className="bg-cream section">
         <div className="container-x grid gap-6 md:grid-cols-2">
           <Reveal className="card-surface p-8">
             <span className="grid h-14 w-14 place-items-center rounded-2xl bg-navy text-gold"><Eye size={26} /></span>
@@ -64,12 +64,12 @@ export default function About() {
       </section>
 
       {/* Chairman */}
-      <section className="bg-navy py-16 lg:py-20">
+      <section className="on-dark bg-navy py-16 lg:py-20">
         <div className="container-x">
           <Reveal className="mx-auto flex max-w-4xl flex-col items-center gap-8 sm:flex-row sm:items-center sm:gap-12">
             <div className="relative shrink-0">
               <div className="absolute -inset-3 rounded-[2rem] bg-gold/25 blur-2xl" aria-hidden="true" />
-              <div className="relative rounded-3xl bg-white p-2 shadow-lift">
+              <div className="relative rounded-2xl bg-white p-2 shadow-lift">
                 <img
                   src="/img/chairman.jpg"
                   alt={company.chairman.name[lang]}
@@ -118,12 +118,12 @@ export default function About() {
       </section>
 
       {/* Core values */}
-      <section className="bg-white py-20">
+      <section className="bg-cream section">
         <div className="container-x">
           <SectionHeading center title={t('about.valuesTitle')} />
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {values.map((v, idx) => (
-              <Reveal key={v.title.en} delay={idx} className="rounded-2xl border border-slate-100 bg-surface p-6 text-center transition-shadow hover:shadow-card">
+              <Reveal key={v.title.en} delay={idx} className="rounded-2xl border border-slate-100 bg-sand p-6 text-center transition-shadow hover:shadow-card">
                 <span className="mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-navy text-gold">
                   <Icon name={v.icon} size={30} />
                 </span>
@@ -136,7 +136,7 @@ export default function About() {
       </section>
 
       {/* Capabilities / expertise */}
-      <section className="bg-surface py-20">
+      <section className="bg-cream section">
         <div className="container-x">
           <SectionHeading center title={t('about.capabilitiesTitle')} subtitle={t('about.expertiseDesc')} />
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -156,7 +156,7 @@ export default function About() {
 
       {/* Stats */}
       {company.statsVerified && (
-      <section className="bg-navy py-16">
+      <section className="on-dark bg-navy py-16">
         <div className="container-x grid grid-cols-2 gap-8 lg:grid-cols-4">
           {company.stats.map((s, idx) => (
             <Reveal key={s.label.en} delay={idx} className="text-center">
@@ -174,12 +174,12 @@ export default function About() {
       )}
 
       {/* Why choose us */}
-      <section className="bg-white py-20">
+      <section className="bg-cream section">
         <div className="container-x">
           <SectionHeading center title={t('about.whyTitle')} subtitle={t('about.whyDesc')} />
           <div className="mx-auto mt-12 grid max-w-4xl gap-4 sm:grid-cols-2">
             {why.map((w, idx) => (
-              <Reveal key={idx} delay={idx % 2} className="flex items-start gap-3 rounded-xl border border-slate-100 bg-surface p-5">
+              <Reveal key={idx} delay={idx % 2} className="flex items-start gap-3 rounded-xl border border-slate-100 bg-sand p-5">
                 <CheckCircle2 className="mt-0.5 shrink-0 text-gold" size={22} />
                 <span className="font-medium text-ink">{w[lang]}</span>
               </Reveal>

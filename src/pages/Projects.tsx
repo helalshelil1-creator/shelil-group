@@ -24,7 +24,7 @@ export default function Projects() {
       <PageHero eyebrow={t('page.projectsEyebrow')} title={t('page.projectsTitle')}
         description={t('page.projectsDesc')} crumb="Home" image="/img/about.webp" />
 
-      <section className="bg-surface py-16">
+      <section className="bg-cream section">
         <div className="container-x">
           <h2 className="sr-only">{t('page.projectsTitle')}</h2>
           <p className="mb-6 text-sm font-semibold text-muted">{t('projects.filterTitle')}</p>

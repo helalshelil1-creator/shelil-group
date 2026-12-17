@@ -61,7 +61,7 @@ export default function Home() {
       <HeroSlider />
 
       {/* Disciplines ticker */}
-      <div className="border-y border-navy/5 bg-white py-5">
+      <div className="border-y border-navy/10 bg-cream py-5">
         <Marquee>
           {services.map((s) => (
             <span
@@ -76,7 +76,7 @@ export default function Home() {
       </div>
 
       {/* Services */}
-      <section className="bg-surface py-20 lg:py-24">
+      <section className="on-dark bg-navy section">
         <div className="container-x-wide">
           <SectionHeading
             center
@@ -105,7 +105,7 @@ export default function Home() {
       <AboutSection />
 
       {/* Smart planner teaser */}
-      <section className="bg-navy py-14">
+      <section className="on-dark bg-navy py-14">
         <div className="container-x flex flex-col items-center justify-between gap-6 text-center lg:flex-row lg:text-start">
           <div className="max-w-2xl">
             <p className="eyebrow justify-center text-gold lg:justify-start"><span className="h-px w-8 bg-gold" />{lang === 'ar' ? 'أداة ذكية' : 'Smart tool'}</p>
@@ -117,7 +117,7 @@ export default function Home() {
       </section>
 
       {/* Delivery process */}
-      <section className="bg-surface py-20 lg:py-24">
+      <section className="bg-cream section">
         <div className="container-x">
           <SectionHeading
             center
@@ -129,7 +129,7 @@ export default function Home() {
               <Reveal
                 key={step.title}
                 delay={idx}
-                className="group relative h-full rounded-3xl border border-slate-100 bg-white p-7 shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:border-gold/40 hover:shadow-lift"
+                className="group relative h-full rounded-2xl border border-slate-100 bg-white p-7 shadow-card transition-all duration-300 hover:-translate-y-1.5 hover:border-gold/40 hover:shadow-lift"
               >
                 <span className="absolute end-6 top-5 text-5xl font-extrabold tabular-nums text-navy/5 transition-colors duration-300 group-hover:text-gold/30">
                   {String(idx + 1).padStart(2, '0')}
@@ -147,7 +147,7 @@ export default function Home() {
       </section>
 
       {/* Capabilities & Business Scale */}
-      <section className="bg-surface py-20 lg:py-24">
+      <section className="on-dark bg-navy section">
         <div className="container-x grid items-center gap-12 lg:grid-cols-2">
           <Reveal>
             <div className="eyebrow">
@@ -170,7 +170,7 @@ export default function Home() {
             </ul>
           </Reveal>
           <Reveal delay={1}>
-            <div className="relative overflow-hidden rounded-3xl shadow-lift">
+            <div className="relative overflow-hidden rounded-2xl shadow-lift">
               <img src="/img/capabilities.webp" alt={t('home.capabilitiesTitle')} loading="lazy" className="aspect-[16/9] w-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-navy/40 via-transparent to-transparent" />
             </div>
@@ -191,7 +191,7 @@ export default function Home() {
       />
 
       {/* MMT teaser band */}
-      <section className="relative overflow-hidden bg-navy-800 py-20 lg:py-24">
+      <section className="on-dark relative overflow-hidden bg-navy section">
         <div className="absolute inset-0 opacity-25">
           <img src="/img/mmt-vehicle.webp" alt="SHLIL GROUP MMT mobile maintenance vehicle on construction site" className="h-full w-full object-cover" loading="lazy" />
         </div>
@@ -220,7 +220,7 @@ export default function Home() {
               </Link>
             </Reveal>
             <Reveal delay={1}>
-              <div className="overflow-hidden rounded-3xl shadow-lift ring-1 ring-white/10">
+              <div className="overflow-hidden rounded-2xl shadow-lift ring-1 ring-white/10">
                 <img src="/img/mmt-team.webp" alt={t('home.mmtTitle')} loading="lazy" className="aspect-[16/9] w-full object-cover" />
               </div>
             </Reveal>
@@ -238,7 +238,7 @@ export default function Home() {
         items={execItems}
         reverse
       />
-      <section className="bg-white pb-20 lg:pb-24">
+      <section className="bg-cream pb-20 lg:pb-24">
         <div className="container-x">
           <div className="grid gap-5 sm:grid-cols-2">
             {[
@@ -282,7 +282,7 @@ export default function Home() {
       />
 
       {/* Quality. Safety. Trust band */}
-      <section className="relative overflow-hidden py-24 lg:py-32">
+      <section className="on-dark relative overflow-hidden section">
         <div className="absolute inset-0">
           <img src="/img/safety.webp" alt="" className="h-full w-full object-cover" loading="lazy" />
           <div className="absolute inset-0 bg-navy/85" />
@@ -308,7 +308,7 @@ export default function Home() {
       </section>
 
       {/* HQ & Executive Office gallery */}
-      <section className="bg-surface py-20 lg:py-24">
+      <section className="bg-cream section">
         <div className="container-x">
           <SectionHeading
             center
@@ -334,7 +334,7 @@ export default function Home() {
 
       {/* Stats strip */}
       {company.statsVerified && (
-      <section className="relative overflow-hidden bg-navy py-16">
+      <section className="on-dark relative overflow-hidden bg-navy py-16">
         <div className="absolute inset-0 opacity-20">
           <img src="/img/hero2.webp" alt="" className="h-full w-full object-cover" loading="lazy" />
         </div>
@@ -358,7 +358,7 @@ export default function Home() {
       )}
 
       {/* FAQ */}
-      <section className="bg-surface py-20 lg:py-24">
+      <section className="bg-cream section">
         <div className="container-x grid gap-12 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
           <Reveal className="lg:self-center">
             <div className="eyebrow">
@@ -376,7 +376,7 @@ export default function Home() {
                 href={`https://wa.me/${contact.whatsapp.replace(/\D/g, '')}`}
                 target="_blank"
                 rel="noreferrer"
-                className="group flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold text-navy transition-colors hover:bg-surface"
+                className="group flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold text-navy transition-colors hover:bg-sand"
               >
                 <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-[#25D366]/10 text-[#25D366] transition-colors group-hover:bg-[#25D366] group-hover:text-white">
                   <MessageCircle size={17} />
@@ -393,9 +393,9 @@ export default function Home() {
       </section>
 
       {/* CTA band */}
-      <section className="bg-white py-20">
+      <section className="bg-cream section">
         <div className="container-x">
-          <Reveal className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-navy to-navy-800 px-8 py-14 text-center shadow-lift sm:px-16">
+          <Reveal className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-navy to-navy-800 px-8 py-14 text-center shadow-lift sm:px-16">
             <div className="absolute -end-10 -top-10 h-40 w-40 rounded-full bg-gold/20 blur-2xl" />
             <div className="absolute -start-10 -bottom-10 h-40 w-40 rounded-full bg-gold/10 blur-2xl" />
             <h2 className="relative text-3xl font-extrabold text-white sm:text-4xl">{t('home.ctaTitle')}</h2>

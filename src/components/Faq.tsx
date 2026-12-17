@@ -11,7 +11,7 @@ export default function Faq({ items }: { items: FaqItem[] }) {
   const [open, setOpen] = useState<number>(0)
 
   return (
-    <div className="overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-card">
+    <div className="overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-card">
       {items.map((item, i) => {
         const isOpen = open === i
         return (
@@ -21,7 +21,7 @@ export default function Faq({ items }: { items: FaqItem[] }) {
               onClick={() => setOpen(isOpen ? -1 : i)}
               aria-expanded={isOpen}
               aria-controls={`faq-panel-${i}`}
-              className="flex w-full items-center justify-between gap-4 px-6 py-5 text-start transition-colors hover:bg-surface"
+              className="flex w-full items-center justify-between gap-4 px-6 py-5 text-start transition-colors hover:bg-sand"
             >
               <span className="text-base font-bold text-navy sm:text-lg">{item.q}</span>
               <span
