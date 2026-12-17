@@ -1,4 +1,4 @@
-/* SHELIL GROUP service worker.
+/* SHLIL GROUP service worker.
  * Purpose: make every browser pick up a new deploy the moment it opens the site.
  * Strategy: network-first with forced revalidation. The cache is only an offline fallback,
  * so a stale file can never be served while the network is available.

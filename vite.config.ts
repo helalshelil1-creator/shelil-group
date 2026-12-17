@@ -37,7 +37,7 @@ function siteOrigin(): Plugin {
       const human = (s: string) => s.split('/').pop()!.split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ')
       for (const r of routes.filter(Boolean)) {
         const u = `${SITE_ORIGIN}/${r}`
-        const title = `${human(r)} | SHELIL GROUP | شليل جروب`
+        const title = `${human(r)} | SHLIL GROUP | شليل جروب`
         let h = base
           .replace(/<title>[^<]*<\/title>/, `<title>${title}</title>`)
           .replace(/(<link rel="canonical" href=")[^"]*(")/, `$1${u}$2`)
