@@ -158,13 +158,13 @@ export default function HeroSlider() {
         <span className="pointer-events-none absolute inset-x-[-3rem] inset-y-[-2rem] bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.45)_45%,rgba(3,14,28,0)_76%)]" />
         <span
           className="logo-shimmer hero-logo relative inline-flex items-center"
-          style={{ ['--logo-mask' as string]: 'url(/img/logo-shlil-v3.webp)' } as CSSProperties}
+          style={{ ['--logo-mask' as string]: 'url(/img/logo-shlil-wide-light.webp)' } as CSSProperties}
         >
           <img
-            src="/img/logo-shlil-v3.webp"
+            src="/img/logo-shlil-wide-light.webp"
             alt=""
-            width={569}
-            height={700}
+            width={256}
+            height={128}
             className="relative h-[calc(var(--lh)+18px)] w-auto object-contain"
           />
         </span>
@@ -179,13 +179,13 @@ export default function HeroSlider() {
             <span className="pointer-events-none absolute inset-x-[-6rem] inset-y-[-2.5rem] bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.45)_45%,rgba(3,14,28,0)_76%)]" />
             <span
               className="logo-shimmer hero-logo relative mx-auto block w-fit"
-              style={{ ['--logo-mask' as string]: 'url(/img/logo-shlil-v3.webp)' } as CSSProperties}
+              style={{ ['--logo-mask' as string]: 'url(/img/logo-shlil-wide-light.webp)' } as CSSProperties}
             >
               <img
-                src="/img/logo-shlil-v3.webp"
+                src="/img/logo-shlil-wide-light.webp"
                 alt=""
-                width={569}
-                height={700}
+                width={256}
+                height={128}
                 className="relative mx-auto h-[168px] w-auto object-contain [@media(min-height:900px)]:h-[196px]"
               />
             </span>

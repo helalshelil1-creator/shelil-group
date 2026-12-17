@@ -90,8 +90,8 @@ export default function Header() {
                 src={over || scrolled ? company.logoHeaderLight : company.logoHeader}
                 alt={`${company.name} — ${company.nameAr}`}
                 className={`relative h-12 w-auto object-contain transition-all duration-300 sm:h-16 ${scrolled ? 'sm:h-14' : ''}`}
-                width={296}
-                height={320}
+                width={256}
+                height={128}
               />
             </span>
           </Link>

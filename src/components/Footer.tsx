@@ -50,7 +50,7 @@ export default function Footer() {
                 className="logo-shimmer relative inline-flex items-center"
                 style={{ ['--logo-mask' as string]: `url(${company.logoHeaderLight})` } as CSSProperties}
               >
-                <img src={company.logoHeaderLight} alt={company.name} className="relative h-12 w-auto" width={296} height={320} />
+                <img src={company.logoHeaderLight} alt={company.name} className="relative h-12 w-auto" width={256} height={128} />
               </span>
             </div>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-white/70">
