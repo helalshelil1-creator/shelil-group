@@ -34,7 +34,12 @@ function siteOrigin(): Plugin {
       writeFileSync(`${outDir}/sitemap.xml`, xml)
       // Per-route static HTML so crawlers see the right canonical/title before JS runs (Vercel serves real files before the SPA rewrite)
       const base = readFileSync(`${outDir}/index.html`, 'utf8')
-      const human = (s: string) => s.split('/').pop()!.split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ')
+      const LABELS: Record<string, string> = { mmt: 'MMT', quote: 'Request a Quote', 'technical-office': 'Technical Office', 'smart-planner': 'Smart Planner' }
+      const human = (s: string) => {
+        const slug = s.split('/').pop()!
+        if (LABELS[slug]) return LABELS[slug]
+        return slug.split('-').map((w) => (w === 'mmt' || w === 'hvac' || w === 'elv' ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1))).join(' ')
+      }
       for (const r of routes.filter(Boolean)) {
         const u = `${SITE_ORIGIN}/${r}`
         const title = `${human(r)} | SHLIL GROUP | شليل جروب`
