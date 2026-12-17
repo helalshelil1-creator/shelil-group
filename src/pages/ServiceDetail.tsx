@@ -128,7 +128,7 @@ export default function ServiceDetail() {
 
       {/* Related services */}
       <section className="bg-cream section">
-        <div className="container-x-wide">
+        <div className="container-x">
           <SectionHeading title={t('service.related')} />
           <ul className="mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 lg:grid lg:snap-none lg:grid-cols-3 lg:overflow-visible lg:pb-0">
             {related.map((s, idx) => s && <ServiceCard key={s.slug} service={s} index={idx} />)}

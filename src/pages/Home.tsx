@@ -77,7 +77,7 @@ export default function Home() {
 
       {/* Services */}
       <section className="on-dark bg-navy section">
-        <div className="container-x-wide">
+        <div className="container-x">
           <SectionHeading
             center
             rule
@@ -105,7 +105,7 @@ export default function Home() {
       <AboutSection />
 
       {/* Smart planner teaser */}
-      <section className="on-dark bg-navy py-14">
+      <section className="on-dark bg-navy py-16 lg:py-20">
         <div className="container-x flex flex-col items-center justify-between gap-6 text-center lg:flex-row lg:text-start">
           <div className="max-w-2xl">
             <p className="eyebrow justify-center text-gold lg:justify-start"><span className="h-px w-8 bg-gold" />{lang === 'ar' ? 'أداة ذكية' : 'Smart tool'}</p>
@@ -334,7 +334,7 @@ export default function Home() {
 
       {/* Stats strip */}
       {company.statsVerified && (
-      <section className="on-dark relative overflow-hidden bg-navy py-16">
+      <section className="on-dark relative overflow-hidden bg-navy section">
         <div className="absolute inset-0 opacity-20">
           <img src="/img/hero2.webp" alt="" className="h-full w-full object-cover" loading="lazy" />
         </div>

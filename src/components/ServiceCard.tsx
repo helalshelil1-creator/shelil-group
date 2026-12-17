@@ -16,11 +16,11 @@ export default function ServiceCard({ service, index = 0 }: { service: Service; 
     <Reveal
       delay={index}
       as="li"
-      className="w-[176px] shrink-0 snap-start sm:w-[186px] lg:w-full"
+      className="flex w-[176px] shrink-0 snap-start sm:w-[186px] lg:h-full lg:w-full"
     >
       <Link
         to={`/services/${service.slug}`}
-        className="group relative flex aspect-[3/5] w-full flex-col overflow-hidden rounded-2xl bg-navy shadow-card ring-1 ring-navy/5 transition-all duration-500 ease-smooth hover:-translate-y-2 hover:shadow-lift hover:ring-gold/60"
+        className="group relative flex aspect-[3/5] w-full flex-1 flex-col overflow-hidden rounded-2xl bg-navy shadow-card ring-1 ring-navy/5 transition-all duration-500 ease-smooth hover:-translate-y-2 hover:shadow-lift hover:ring-gold/60"
       >
         <img
           src={service.image}

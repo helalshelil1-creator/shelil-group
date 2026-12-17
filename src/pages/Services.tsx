@@ -18,7 +18,7 @@ export default function Services() {
         description={t('page.servicesDesc')} crumb="Home" image="/img/svc-electrical.webp" />
 
       <section className="bg-cream section">
-        <div className="container-x-wide">
+        <div className="container-x">
           <h2 className="sr-only">{t('page.servicesTitle')}</h2>
           <ul className="flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 lg:grid lg:snap-none lg:grid-cols-4 lg:overflow-visible lg:pb-0 xl:grid-cols-7">
             {services.map((s, idx) => (
