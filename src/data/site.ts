@@ -55,6 +55,8 @@ export const company = {
     role: { en: 'Chairman of the Board of Directors', ar: 'رئيس مجلس الإدارة' },
   },
   logo: '/img/logo-shlil-v3.webp',
+  // Header lockup: SHLIL + ENGINEERING CONTRACTING (no BUILD·PLAN·DELIVER line), transparent PNG.
+  logoHeader: '/img/logo-shlil-header.png',
   // Figures confirmed by the owner (Eng. Helal Shelil), Dec 2 2026.
   statsVerified: true,
   stats: [
