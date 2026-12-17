@@ -182,7 +182,7 @@ export default function HeroSlider() {
       {/* Content */}
       <div className="container-x hero-fill relative z-[2] flex items-start justify-center lg:items-center pt-[calc(var(--hh)+var(--ih)+4px)] lg:pt-[72px]">
         <div className="pointer-events-none absolute inset-y-0 start-0 w-6 bg-gradient-to-r from-navy/40 to-transparent hidden" aria-hidden="true" />
-        <div className="mx-auto mb-24 flex w-full max-w-[21rem] flex-col items-center rounded-2xl border border-gold/25 bg-navy-950 px-5 py-6 text-center shadow-[0_10px_30px_-12px_rgba(0,0,0,0.65)] sm:max-w-md sm:px-7 lg:mb-0 lg:max-w-5xl lg:items-stretch lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:pb-10 lg:pt-4 lg:shadow-none xl:px-0">
+        <div className="mx-auto mb-24 flex w-full max-w-[21rem] flex-col items-center px-5 py-6 text-center sm:max-w-md sm:px-7 lg:mb-0 lg:max-w-5xl lg:items-stretch lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:pb-10 lg:pt-4 lg:shadow-none xl:px-0">
           {/* Phones: the logo (smaller on short screens) pulses with a moving shine above the headline */}
           <div className="relative hidden lg:mb-4 lg:block" aria-hidden="true">
             <span className="pointer-events-none absolute inset-x-[-6rem] inset-y-[-2.5rem] bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.45)_45%,rgba(3,14,28,0)_76%)]" />
