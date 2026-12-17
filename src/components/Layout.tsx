@@ -5,7 +5,6 @@ import Header from './Header'
 import Footer from './Footer'
 import FloatingActions from './FloatingActions'
 import Preloader from './Preloader'
-import InstallPrompt from './InstallPrompt'
 import ScrollProgress from './ScrollProgress'
 import MobileCta from './MobileCta'
 import SearchPalette from './SearchPalette'
@@ -34,7 +33,6 @@ export default function Layout() {
       </main>
       <Footer />
       <FloatingActions />
-      <InstallPrompt />
       <MobileCta />
       <SearchPalette />
     </div>

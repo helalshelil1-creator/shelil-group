@@ -177,7 +177,7 @@ export default function Footer() {
         <div className="mt-8 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-7 text-sm text-white/60 sm:flex-row">
           <p>© {year} {company.name} — {company.nameAr}. {t('footer.rights')}</p>
           <div className="flex items-center gap-5">
-            <p className="text-white/40">{t('footer.built')}</p>
+            <p className="text-white/65">{t('footer.built')}</p>
           </div>
         </div>
       </div>

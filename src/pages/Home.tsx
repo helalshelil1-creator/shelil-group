@@ -66,7 +66,7 @@ export default function Home() {
           {services.map((s) => (
             <span
               key={s.slug}
-              className="mx-7 flex items-center gap-3 whitespace-nowrap text-xs font-bold uppercase tracking-[0.18em] text-navy/55"
+              className="mx-7 flex items-center gap-3 whitespace-nowrap text-xs font-bold uppercase tracking-[0.18em] text-navy/75"
             >
               <span className="h-1.5 w-1.5 rounded-full bg-gold" />
               {s.title[lang]}

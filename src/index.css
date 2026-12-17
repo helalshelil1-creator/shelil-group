@@ -449,6 +449,12 @@ html[lang='en'] h2, html[lang='en'] h3 { font-weight: 700; line-height: 1.2; }
 :is(.on-dark, .bg-navy, .bg-navy-800, .bg-navy-950) .btn-outline { border-color: rgba(255,255,255,0.75); color: #fff; }
 :is(.on-dark, .bg-navy, .bg-navy-800, .bg-navy-950) .btn-outline:hover { background-color: #F6F2EA; color: #0A1A2F; }
 
+/* a gold fill always carries dark text, whatever surface it sits on */
+:is(.on-dark, .bg-navy, .bg-navy-800, .bg-navy-950) .bg-gold,
+:is(.on-dark, .bg-navy, .bg-navy-800, .bg-navy-950) .bg-gold :is(.text-navy, .text-ink),
+:is(.on-dark, .bg-navy, .bg-navy-800, .bg-navy-950) .btn-gold,
+:is(.on-dark, .bg-navy, .bg-navy-800, .bg-navy-950) .btn-gold :is(.text-navy, .text-ink) { color: #0A1A2F; }
+
 /* ---------- Light surfaces ---------- */
 .eyebrow { color: var(--gold-700); }
 .bg-cream .card-surface, .bg-sand .card-surface { background-color: #FFFFFF; }

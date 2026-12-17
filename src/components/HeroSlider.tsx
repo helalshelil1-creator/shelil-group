@@ -31,25 +31,10 @@ function TypedH1({ all, active }: { all: Heading[]; active: number }) {
   const w1 = words(cur.title1)
   const w2 = words(cur.title2)
   const total = w1.length + w2.length
-  const [n, setN] = useState(0)
-  useEffect(() => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      setN(total)
-      return
-    }
-    let iv: number | undefined
-    const st = window.setTimeout(() => {
-      iv = window.setInterval(() => {
-        setN((v) => {
-          if (v + 1 >= total && iv) clearInterval(iv)
-          return Math.min(v + 1, total)
-        })
-      }, WORD_MS)
-    }, 500)
-    return () => { clearTimeout(st); if (iv) clearInterval(iv) }
-  }, [total])
+  // The headline is shown whole from the first frame: a visitor never catches it half-typed.
+  const n = total
   const word = (wd: string, k: number, gold: boolean) => (
-    <span key={k} className={`inline-block transition-opacity duration-300 ${gold ? 'text-gradient-gold' : ''}`} style={{ opacity: k < n ? 1 : 0 }}>
+    <span key={k} className={`inline-block ${gold ? 'text-gradient-gold' : ''}`}>
       {wd}
     </span>
   )
@@ -164,7 +149,8 @@ export default function HeroSlider() {
       <div className="absolute inset-x-0 top-[calc(var(--hh)+var(--ih)-40px)] h-10 bg-gradient-to-b from-transparent to-navy max-lg:hidden" aria-hidden="true" />
       <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-24 bg-gradient-to-b from-[#0b2545]/45 to-transparent lg:hidden" aria-hidden="true" />
       {/* Desktop: the photo is full-bleed; dark gradients keep the header and headline readable on top of it */}
-      <div className="pointer-events-none absolute inset-0 hidden bg-[linear-gradient(180deg,rgba(4,31,59,0.82)_0%,rgba(4,31,59,0.62)_30%,rgba(4,31,59,0.58)_62%,rgba(4,31,59,0.9)_100%)] lg:block" aria-hidden="true" />
+      <div className="pointer-events-none absolute inset-0 hidden bg-[linear-gradient(180deg,rgba(4,20,38,0.88)_0%,rgba(4,20,38,0.70)_30%,rgba(4,20,38,0.66)_62%,rgba(4,20,38,0.92)_100%)] lg:block" aria-hidden="true" />
+      <div className="pointer-events-none absolute inset-0 hidden bg-[radial-gradient(ellipse_at_50%_58%,rgba(3,14,28,0.66)_0%,rgba(3,14,28,0.34)_52%,rgba(3,14,28,0)_78%)] lg:block" aria-hidden="true" />
       <div className="bg-grid-dark absolute inset-0 opacity-30" aria-hidden="true" />
 
       {/* Phones: logo on top (above the photo) */}
@@ -244,7 +230,7 @@ export default function HeroSlider() {
           <span
             key={idx}
             className={`text-xs font-bold tabular-nums transition-colors ${
-              idx === i ? 'text-gold' : 'text-white/40'
+              idx === i ? 'text-gold' : 'text-white/70'
             }`}
           >
             {String(idx + 1).padStart(2, '0')}
