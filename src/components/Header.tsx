@@ -76,13 +76,13 @@ export default function Header() {
           }`}
           aria-hidden="true"
         />
-        <div className="container-x flex items-center justify-between gap-4 py-2.5">
+        <div className="container-x flex items-center justify-between gap-4 py-3">
           {/* Logo */}
           <Link to="/" className="flex shrink-0 items-center rounded-xl bg-cream px-2 py-1.5 shadow-sm" aria-label={company.name}>
             <img
               src={company.logoHeader}
               alt={`${company.name} — ${company.nameAr}`}
-              className={`h-[52px] w-auto object-contain transition-all duration-300 sm:h-16 ${scrolled ? 'sm:h-14' : ''}`}
+              className={`h-12 w-auto object-contain transition-all duration-300 sm:h-16 ${scrolled ? 'sm:h-14' : ''}`}
               width={296}
               height={320}
             />

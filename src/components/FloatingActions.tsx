@@ -8,7 +8,7 @@ export default function FloatingActions() {
   const [show, setShow] = useState(false)
 
   useEffect(() => {
-    const onScroll = () => setShow(window.scrollY > 500)
+    const onScroll = () => setShow(window.scrollY > 1600)
     window.addEventListener('scroll', onScroll, { passive: true })
     onScroll()
     return () => window.removeEventListener('scroll', onScroll)
@@ -37,7 +37,7 @@ export default function FloatingActions() {
             exit={{ opacity: 0, scale: 0.8 }}
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
             aria-label="Back to top"
-            className="fixed bottom-24 left-4 z-40 grid h-12 w-12 place-items-center rounded-full bg-navy text-white shadow-lift transition-colors hover:bg-gold hover:text-navy sm:bottom-6 sm:left-6"
+            className="fixed bottom-6 left-6 z-40 hidden h-12 w-12 place-items-center rounded-full bg-navy text-white shadow-lift transition-colors hover:bg-gold hover:text-navy sm:grid"
           >
             <ArrowUp size={22} />
           </motion.button>
