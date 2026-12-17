@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState, type CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { AnimatePresence, motion } from 'framer-motion'
@@ -114,7 +114,7 @@ export default function HeroSlider() {
       <AnimatePresence initial={false}>
         <motion.div
           key={i}
-          className="absolute inset-x-0 top-[var(--hh)] h-[var(--ih)] lg:top-0 lg:h-full max-lg:inset-x-3 max-lg:overflow-hidden max-lg:rounded-2xl max-lg:border max-lg:border-gold/25 max-lg:shadow-[0_12px_32px_-14px_rgba(0,0,0,0.7)]"
+          className="absolute inset-x-0 top-[var(--hh)] h-[var(--ih)] lg:top-[30px] lg:h-[calc(100%+30px)] max-lg:inset-x-3 max-lg:overflow-hidden max-lg:rounded-2xl max-lg:border max-lg:border-gold/25 max-lg:shadow-[0_12px_32px_-14px_rgba(0,0,0,0.7)]"
           initial={{ opacity: 0, x: dir > 0 ? 72 : -72 }}
           animate={{ opacity: 1, x: 0 }}
           exit={{ opacity: 0, x: dir > 0 ? -72 : 72 }}
@@ -156,29 +156,39 @@ export default function HeroSlider() {
       {/* Phones: logo on top (above the photo) */}
       <div className="absolute inset-x-0 top-0 z-[6] flex h-[var(--hh)] items-end justify-center pb-3 lg:hidden" aria-hidden="true">
         <span className="pointer-events-none absolute inset-x-[-3rem] inset-y-[-2rem] bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.45)_45%,rgba(3,14,28,0)_76%)]" />
-        <img
-          src="/img/logo-shlil-v3.webp"
-          alt=""
-          width={569}
-          height={700}
-          className="relative h-[calc(var(--lh)+18px)] w-auto object-contain"
-        />
+        <span
+          className="logo-shimmer hero-logo relative inline-flex items-center"
+          style={{ ['--logo-mask' as string]: 'url(/img/logo-shlil-v3.webp)' } as CSSProperties}
+        >
+          <img
+            src="/img/logo-shlil-v3.webp"
+            alt=""
+            width={569}
+            height={700}
+            className="relative h-[calc(var(--lh)+18px)] w-auto object-contain"
+          />
+        </span>
       </div>
 
       {/* Content */}
-      <div className="container-x hero-fill relative z-[2] flex items-start justify-center lg:items-center pt-[calc(var(--hh)+var(--ih)+4px)] lg:pt-[72px]">
+      <div className="container-x hero-fill relative z-[2] flex items-start justify-center lg:items-center pt-[calc(var(--hh)+var(--ih)+16px)] lg:pt-[72px]">
         <div className="pointer-events-none absolute inset-y-0 start-0 w-6 bg-gradient-to-r from-navy/40 to-transparent hidden" aria-hidden="true" />
-        <div className="mx-auto mb-24 flex w-full max-w-[21rem] flex-col items-center px-5 py-6 text-center sm:max-w-md sm:px-7 lg:mb-0 lg:max-w-5xl lg:items-stretch lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:pb-10 lg:pt-4 lg:shadow-none xl:px-0">
+        <div className="mx-auto mb-24 flex w-full max-w-[21rem] flex-col items-center px-5 py-6 text-center sm:max-w-md sm:px-7 lg:mb-0 lg:max-w-5xl lg:translate-y-[36px] lg:items-stretch lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:pb-10 lg:pt-4 lg:shadow-none xl:px-0">
           {/* Phones: the logo (smaller on short screens) pulses with a moving shine above the headline */}
           <div className="relative hidden lg:mb-4 lg:block" aria-hidden="true">
             <span className="pointer-events-none absolute inset-x-[-6rem] inset-y-[-2.5rem] bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.45)_45%,rgba(3,14,28,0)_76%)]" />
-            <img
-              src="/img/logo-shlil-v3.webp"
-              alt=""
-              width={569}
-              height={700}
-              className="relative mx-auto h-[168px] w-auto object-contain [filter:drop-shadow(0_3px_10px_rgba(3,14,28,0.6))] [@media(min-height:900px)]:h-[196px]"
-            />
+            <span
+              className="logo-shimmer hero-logo relative mx-auto block w-fit"
+              style={{ ['--logo-mask' as string]: 'url(/img/logo-shlil-v3.webp)' } as CSSProperties}
+            >
+              <img
+                src="/img/logo-shlil-v3.webp"
+                alt=""
+                width={569}
+                height={700}
+                className="relative mx-auto h-[168px] w-auto object-contain [@media(min-height:900px)]:h-[196px]"
+              />
+            </span>
           </div>
 
           <AnimatePresence mode="wait">
