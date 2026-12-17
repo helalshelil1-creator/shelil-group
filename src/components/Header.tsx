@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { AnimatePresence, motion } from 'framer-motion'
@@ -80,14 +80,20 @@ export default function Header() {
         />
         <div className="container-x flex items-center justify-between gap-4 py-3">
           {/* Logo */}
-          <Link to="/" className="flex shrink-0 items-center rounded-xl bg-cream px-2 py-1.5 shadow-sm" aria-label={company.name}>
-            <img
-              src={company.logoHeader}
-              alt={`${company.name} — ${company.nameAr}`}
-              className={`h-12 w-auto object-contain transition-all duration-300 sm:h-16 ${scrolled ? 'sm:h-14' : ''}`}
-              width={296}
-              height={320}
-            />
+          <Link to="/" className="flex shrink-0 items-center" aria-label={company.name}>
+            {/* No plate behind the lockup: the PNG's own transparency sits on whatever the header is. */}
+            <span
+              className="logo-shimmer relative inline-flex items-center"
+              style={{ ['--logo-mask' as string]: `url(${over || scrolled ? company.logoHeaderLight : company.logoHeader})` } as CSSProperties}
+            >
+              <img
+                src={over || scrolled ? company.logoHeaderLight : company.logoHeader}
+                alt={`${company.name} — ${company.nameAr}`}
+                className={`relative h-12 w-auto object-contain transition-all duration-300 sm:h-16 ${scrolled ? 'sm:h-14' : ''}`}
+                width={296}
+                height={320}
+              />
+            </span>
           </Link>
 
           {/* Desktop nav */}

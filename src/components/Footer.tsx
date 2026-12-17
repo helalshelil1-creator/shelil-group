@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import {
@@ -44,8 +45,13 @@ export default function Footer() {
         <div className="grid gap-12 lg:grid-cols-12">
           {/* Brand */}
           <div className="lg:col-span-4">
-            <div className="inline-flex rounded-2xl bg-cream p-3 shadow-lift">
-              <img src={company.logo} alt={company.name} className="h-12 w-auto" />
+            <div className="inline-flex">
+              <span
+                className="logo-shimmer relative inline-flex items-center"
+                style={{ ['--logo-mask' as string]: `url(${company.logoHeaderLight})` } as CSSProperties}
+              >
+                <img src={company.logoHeaderLight} alt={company.name} className="relative h-12 w-auto" width={296} height={320} />
+              </span>
             </div>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-white/70">
               {t('footer.about')}
