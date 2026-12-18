@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next'
 const BASE = 'SHLIL GROUP'
 const BASE_AR = 'شليل جروب للمقاولات الهندسية'
 const SITE_NAME = 'SHLIL GROUP | شليل جروب'
-const DEFAULT_IMAGE = '/img/favicon-v3.png'
+const DEFAULT_IMAGE = '/img/favicon-v4.png'
 
 function setMeta(attr: 'name' | 'property', key: string, content: string) {
   let el = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`)
