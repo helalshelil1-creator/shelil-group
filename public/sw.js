@@ -4,7 +4,7 @@
  * so a stale file can never be served while the network is available.
  * Bump CACHE_VERSION on every deploy that changes cached files.
  */
-const CACHE_VERSION = 'shelil-v3-2026-12-16'
+const CACHE_VERSION = 'shelil-v4-2026-12-19'
 const PRECACHE = ['/', '/manifest.webmanifest']
 
 self.addEventListener('install', (event) => {
