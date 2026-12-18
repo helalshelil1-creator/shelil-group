@@ -78,7 +78,7 @@ export default function Header() {
           }`}
           aria-hidden="true"
         />
-        <div className="container-x flex items-center justify-between gap-4 py-3">
+        <div className="container-x flex items-center justify-between gap-4 py-2 sm:py-3">
           {/* Logo */}
           <Link to="/" className="flex shrink-0 items-center" aria-label={company.name}>
             {/* No plate behind the lockup: the PNG's own transparency sits on whatever the header is. */}
@@ -89,7 +89,7 @@ export default function Header() {
               <img
                 src={over || scrolled ? company.logoHeaderLight : company.logoHeader}
                 alt={`${company.name} — ${company.nameAr}`}
-                className={`relative h-12 w-auto object-contain transition-all duration-300 sm:h-16 ${scrolled ? 'sm:h-14' : ''}`}
+                className="relative h-10 w-auto object-contain transition-all duration-300 sm:h-12 lg:h-16"
                 width={256}
                 height={128}
               />
@@ -200,7 +200,7 @@ export default function Header() {
               <div className="relative overflow-hidden bg-navy px-5 py-5">
                 <div className="bg-grid-dark absolute inset-0 opacity-30" aria-hidden="true" />
                 <div className="relative flex items-center justify-between">
-                  <img src={company.logoHeader} alt={company.name} className="h-11 w-auto rounded-lg bg-cream px-2 py-1" />
+                  <img src={company.logoHeader} alt={company.name} className="h-10 w-auto rounded-lg bg-cream px-2 py-1" />
                   <button className="grid h-10 w-10 place-items-center rounded-lg bg-white/10 text-white transition-colors hover:bg-gold hover:text-navy"
                     onClick={() => setMobileOpen(false)} aria-label="Close menu">
                     <X size={20} />

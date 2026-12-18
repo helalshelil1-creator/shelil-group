@@ -386,7 +386,7 @@ img { image-rendering: auto; }
 .hero-fill { --hh: 0px; --ih: min(56.25vw, 52vh); height: 100vh; height: 100svh; min-height: 600px; }
 @supports (height: 1svh) { .hero-fill { --ih: min(56.25vw, 52svh); } }
 /* Phones and tablets: the hero fills the first screen; photo, logo, headline and buttons are spread evenly below the photo */
-@media (max-width: 1023px) { .hero-fill { height: 100svh; min-height: 560px; --lh: clamp(84px, 14svh, 118px); --ih: min(56.25vw, 46svh); --hh: max(calc(56px + var(--lh) + 4px), calc(38svh - 40px - var(--ih) / 2)); } }
+@media (max-width: 1023px) { .hero-fill { height: 100svh; min-height: 560px; --hd: 64px; --lh: clamp(64px, 9.5svh, 88px); --ih: min(56.25vw, 44svh); --hh: max(calc(var(--hd) + var(--lh) + 12px), calc(38svh - 40px - var(--ih) / 2)); } }
 /* Desktop: the photo is full-bleed behind the header and text */
 @media (min-width: 1024px) { .hero-fill { --hh: 0px; --ih: 100vh; } }
 @supports (height: 1svh) { @media (min-width: 1024px) { .hero-fill { --ih: 100svh; } } }
@@ -521,4 +521,12 @@ html[lang='en'] h2, html[lang='en'] h3 { font-weight: 700; line-height: 1.2; }
 }
 @media (prefers-reduced-motion: reduce) {
   .hero-logo img { animation: none; }
+}
+
+/* ---------- Phones: comfortable touch targets (44px) ---------- */
+@media (max-width: 1023px) {
+  .btn, a.btn, button.btn { min-height: 44px; }
+  footer a, footer button { min-height: 40px; display: inline-flex; align-items: center; }
+  nav a { min-height: 44px; display: inline-flex; align-items: center; }
+  .chip, .filter-chip { min-height: 40px; }
 }

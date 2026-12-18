@@ -154,14 +154,14 @@ export default function HeroSlider() {
       <div className="bg-grid-dark absolute inset-0 opacity-30" aria-hidden="true" />
 
       {/* Phones: logo on top (above the photo) */}
-      <div className="absolute inset-x-0 top-0 z-[6] flex h-[var(--hh)] items-end justify-center pb-3 lg:hidden" aria-hidden="true">
+      <div className="absolute inset-x-0 top-[var(--hd)] z-[6] flex h-[calc(var(--lh)+12px)] items-end justify-center pb-1 lg:hidden" aria-hidden="true">
         <span className="pointer-events-none absolute inset-x-[-3rem] inset-y-[-2rem] bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.45)_45%,rgba(3,14,28,0)_76%)]" />
         <span
           className="logo-shimmer hero-logo relative inline-flex items-center"
-          style={{ ['--logo-mask' as string]: 'url(/img/logo-shlil-wide-light.webp)' } as CSSProperties}
+          style={{ ['--logo-mask' as string]: 'url(/img/logo-shlil-mark-light.webp)' } as CSSProperties}
         >
           <img
-            src="/img/logo-shlil-wide-light.webp"
+            src="/img/logo-shlil-mark-light.webp"
             alt=""
             width={256}
             height={128}
@@ -179,10 +179,10 @@ export default function HeroSlider() {
             <span className="pointer-events-none absolute inset-x-[-6rem] inset-y-[-2.5rem] bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.45)_45%,rgba(3,14,28,0)_76%)]" />
             <span
               className="logo-shimmer hero-logo relative mx-auto block w-fit"
-              style={{ ['--logo-mask' as string]: 'url(/img/logo-shlil-wide-light.webp)' } as CSSProperties}
+              style={{ ['--logo-mask' as string]: 'url(/img/logo-shlil-mark-light.webp)' } as CSSProperties}
             >
               <img
-                src="/img/logo-shlil-wide-light.webp"
+                src="/img/logo-shlil-mark-light.webp"
                 alt=""
                 width={256}
                 height={128}
