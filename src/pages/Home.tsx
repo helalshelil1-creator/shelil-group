@@ -51,7 +51,7 @@ export default function Home() {
   ]
 
   const hqImages = [
-    { src: '/img/hq-headquarters.webp', alt: 'SHLIL GROUP headquarters building at sunset' },
+    { src: '/img/hq-office.webp', alt: 'Executive office and design studio at SHLIL GROUP headquarters' },
     { src: '/img/about.webp', alt: 'SHLIL GROUP engineers reviewing drawings on site at sunset' },
     { src: '/img/office-design.webp', alt: 'Design and technical office with modern workstations' },
   ]

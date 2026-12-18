@@ -5,13 +5,13 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { ChevronLeft, ChevronRight, ArrowRight, Mouse } from 'lucide-react'
 
 const SLIDES = [
-  { image: '/img/hero.webp', alt: 'SHLIL GROUP head office — blue glass building with the company sign' },
-  { image: '/img/hero2.webp', alt: 'SHLIL GROUP brand wall in the head office reception' },
-  { image: '/img/hero3.webp', alt: 'SHLIL GROUP reception and meeting area' },
+  { image: '/img/hero.webp', alt: 'Construction site with tower crane and city skyline at dusk' },
+  { image: '/img/hero2.webp', alt: 'Modern highway interchange with traffic and road signs' },
+  { image: '/img/hero3.webp', alt: 'Engineers in safety helmets reviewing construction plans at site' },
   { image: '/img/hero4.webp', alt: 'SHLIL GROUP promotional banner — Building a Greater Tomorrow' },
   { image: '/img/mmt-vehicle.webp', alt: 'SHLIL GROUP MMT mobile maintenance vehicle on site' },
-  { image: '/img/execution-site.webp', alt: 'SHLIL GROUP engineers on a construction site with a tower crane' },
-  { image: '/img/ind-infrastructure.webp', alt: 'SHLIL GROUP engineer inspecting infrastructure pipework' },
+  { image: '/img/execution-site.webp', alt: 'Construction site operations with equipment and crews' },
+  { image: '/img/ind-infrastructure.webp', alt: 'Infrastructure and highway interchange works' },
 ]
 
 const AUTOPLAY_MS = 5000
@@ -158,10 +158,10 @@ export default function HeroSlider() {
         <span className="pointer-events-none absolute inset-x-[-3rem] inset-y-[-2rem] bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.45)_45%,rgba(3,14,28,0)_76%)]" />
         <span
           className="logo-shimmer hero-logo relative inline-flex items-center"
-          style={{ ['--logo-mask' as string]: 'url(/img/logo-shlil-mark-light.webp)' } as CSSProperties}
+          style={{ ['--logo-mask' as string]: 'url(/img/logo-shlil-wide-light.webp)' } as CSSProperties}
         >
           <img
-            src="/img/logo-shlil-mark-light.webp"
+            src="/img/logo-shlil-wide-light.webp"
             alt=""
             width={256}
             height={128}
@@ -179,10 +179,10 @@ export default function HeroSlider() {
             <span className="pointer-events-none absolute inset-x-[-6rem] inset-y-[-2.5rem] bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.45)_45%,rgba(3,14,28,0)_76%)]" />
             <span
               className="logo-shimmer hero-logo relative mx-auto block w-fit"
-              style={{ ['--logo-mask' as string]: 'url(/img/logo-shlil-mark-light.webp)' } as CSSProperties}
+              style={{ ['--logo-mask' as string]: 'url(/img/logo-shlil-wide-light.webp)' } as CSSProperties}
             >
               <img
-                src="/img/logo-shlil-mark-light.webp"
+                src="/img/logo-shlil-wide-light.webp"
                 alt=""
                 width={256}
                 height={128}

@@ -78,7 +78,7 @@ export default function Contact() {
           {/* Map / location */}
           <div className="flex flex-col gap-6">
             <Reveal className="overflow-hidden rounded-2xl shadow-lift">
-              <img src="/img/hq-headquarters.webp" alt="SHLIL GROUP headquarters building at sunset" loading="lazy" className="h-[280px] w-full object-cover" />
+              <img src="/img/hq-office.webp" alt="Modern office lobby interior with corporate branding" loading="lazy" className="h-[280px] w-full object-cover" />
             </Reveal>
             <Reveal className="rounded-2xl border border-slate-100 bg-sand p-8">
               <h3 className="text-xl font-bold text-navy">{t('common.address')}</h3>

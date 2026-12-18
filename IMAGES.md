@@ -74,7 +74,7 @@ A:\shelil-group-website\public\img\
 | `chairman.jpg` | 35 KB | `index.html`, `src/components/Footer.tsx`, `src/pages/About.tsx`, `src/pages/Contact.tsx` |
 | `coordination.jpg` | 265 KB | `src/pages/Home.tsx` |
 | `diagnosis.jpg` | 158 KB | `src/pages/Home.tsx` |
-| `hq-headquarters.webp` | 142 KB | `src/pages/Contact.tsx`, `src/pages/Home.tsx` |
+| `hq-office.jpg` | 177 KB | `src/pages/Contact.tsx`, `src/pages/Home.tsx` |
 | `safety.jpg` | 208 KB | `src/pages/Home.tsx`, `src/pages/Quality.tsx` |
 
 ## المكتب الفني و MMT
@@ -109,7 +109,7 @@ A:\shelil-group-website\public\img\
 | `svc-fire.jpg` | 2 | src/data/projects.ts, src/data/services.ts |
 | `svc-mechanical.jpg` | 2 | src/data/projects.ts, src/data/services.ts |
 | `svc-electrical.jpg` | 2 | src/data/services.ts, src/pages/Services.tsx |
-| `hq-headquarters.webp` | 2 | src/pages/Contact.tsx, src/pages/Home.tsx |
+| `hq-office.jpg` | 2 | src/pages/Contact.tsx, src/pages/Home.tsx |
 | `office-design.jpg` | 2 | src/pages/Home.tsx, src/pages/TechnicalOffice.tsx |
 | `mmt-team.jpg` | 2 | src/pages/Home.tsx, src/pages/MMT.tsx |
 | `safety.jpg` | 2 | src/pages/Home.tsx, src/pages/Quality.tsx |

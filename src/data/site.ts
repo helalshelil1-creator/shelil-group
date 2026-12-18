@@ -56,9 +56,9 @@ export const company = {
   },
   logo: '/img/logo-shlil-wide-dark.webp',
   // Header lockup: SHLIL + ENGINEERING CONTRACTING (no BUILD·PLAN·DELIVER line), transparent PNG.
-  logoHeader: '/img/logo-shlil-mark.webp',
+  logoHeader: '/img/logo-shlil-wide-dark.webp',
   // Same lockup in white, for the transparent header over the hero photo and for the navy footer.
-  logoHeaderLight: '/img/logo-shlil-mark-light.webp',
+  logoHeaderLight: '/img/logo-shlil-wide-light.webp',
   // Figures confirmed by the owner (Eng. Helal Shelil), Dec 2 2026.
   statsVerified: true,
   stats: [
