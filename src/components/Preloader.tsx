@@ -28,7 +28,7 @@ export default function Preloader() {
         <div className="relative grid h-24 w-24 place-items-center">
           <span className="animate-pulse-ring absolute inset-0 rounded-2xl bg-gold/25" />
           <span className="absolute inset-0 rounded-2xl border border-gold/40" />
-          <img src="/img/logo-icon-shlil-v3.webp" alt="" className="h-16 w-auto object-contain" />
+          <img src="/img/logo-icon-shlil-v4.webp" alt="" className="h-16 w-auto object-contain" />
         </div>
 
         <div className="text-center">
