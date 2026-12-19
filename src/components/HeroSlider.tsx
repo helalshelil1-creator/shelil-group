@@ -147,7 +147,7 @@ export default function HeroSlider() {
   const headings: Heading[] = Array.isArray(hs) && hs.length ? (hs as Heading[]) : [{ title1: t('hero.title1'), title2: t('hero.title2') }]
 
   return (
-    <section className="on-dark relative overflow-hidden bg-navy hero-fill hero-sky">
+    <section className="on-dark relative overflow-hidden bg-black hero-fill hero-sky">
       {/* Background image with slow Ken-Burns drift */}
       <AnimatePresence initial={false}>
         <motion.div
@@ -174,7 +174,7 @@ export default function HeroSlider() {
             loading="eager"
             decoding="async"
             fetchPriority={i === 0 ? 'high' : 'auto'}
-            className="relative h-full w-full object-contain lg:object-cover"
+            className="relative h-full w-full object-contain lg:object-cover bg-black"
             initial={{ scale: 1.14 }}
             animate={{ scale: 1 }}
             transition={{ duration: 5, ease: [0.22, 1, 0.36, 1] }}
@@ -184,16 +184,16 @@ export default function HeroSlider() {
 
       {/* Overlays */}
       {/* Phones: the photo is shown whole (16:9, no crop) above the text panel */}
-      <div className="absolute inset-x-0 top-[calc(var(--hh)+var(--ih))] h-10 bg-gradient-to-b from-transparent to-navy max-lg:hidden" aria-hidden="true" />
-      <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-24 bg-gradient-to-b from-[#0b2545]/45 to-transparent lg:hidden" aria-hidden="true" />
+      <div className="absolute inset-x-0 top-[calc(var(--hh)+var(--ih))] h-10 bg-gradient-to-b from-transparent to-black max-lg:hidden" aria-hidden="true" />
+      <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-24 bg-gradient-to-b from-black/45 to-transparent lg:hidden" aria-hidden="true" />
       {/* Desktop: the photo is full-bleed; dark gradients keep the header and headline readable on top of it */}
-      <div className="pointer-events-none absolute inset-0 hidden bg-[linear-gradient(180deg,rgba(4,20,38,0.88)_0%,rgba(4,20,38,0.70)_30%,rgba(4,20,38,0.66)_62%,rgba(4,20,38,0.92)_100%)] lg:block" aria-hidden="true" />
-      <div className="pointer-events-none absolute inset-0 hidden bg-[radial-gradient(ellipse_at_50%_58%,rgba(3,14,28,0.66)_0%,rgba(3,14,28,0.34)_52%,rgba(3,14,28,0)_78%)] lg:block" aria-hidden="true" />
-      <div className="bg-grid-dark absolute inset-0 opacity-30" aria-hidden="true" />
+      <div className="pointer-events-none absolute inset-0 hidden bg-[linear-gradient(180deg,rgba(0,0,0,0.88)_0%,rgba(0,0,0,0.70)_30%,rgba(0,0,0,0.66)_62%,rgba(0,0,0,0.92)_100%)] lg:block" aria-hidden="true" />
+      <div className="pointer-events-none absolute inset-0 hidden bg-[radial-gradient(ellipse_at_50%_58%,rgba(0,0,0,0.66)_0%,rgba(0,0,0,0.34)_52%,rgba(0,0,0,0)_78%)] lg:block" aria-hidden="true" />
+      {/* Pure black hero background — no grid/texture overlay. */}
 
       {/* Phones: logo on top (above the photo) */}
       <div className="absolute inset-x-0 top-[calc(var(--hh)-var(--lh)*1.25+18px)] z-[6] flex h-[calc(var(--lh)*1.25+18px)] items-end justify-center pb-1 lg:hidden" aria-hidden="true">
-        <span className="pointer-events-none absolute inset-x-[-3rem] inset-y-[-2rem] bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.45)_45%,rgba(3,14,28,0)_76%)]" />
+        <span className="pointer-events-none absolute inset-x-[-3rem] inset-y-[-2rem] bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.92),rgba(0,0,0,0.45)_45%,rgba(0,0,0,0)_76%)]" />
         <span
           className="logo-shimmer hero-logo relative inline-flex items-center"
           style={{ ['--logo-mask' as string]: 'url(/img/logo-shlil-v11.webp)' } as CSSProperties}
@@ -210,11 +210,11 @@ export default function HeroSlider() {
 
       {/* Content */}
       <div className="container-x hero-fill relative z-[2] flex items-start justify-center lg:items-center pt-[calc(var(--hh)+var(--ih)+16px)] lg:pt-[72px]">
-        <div className="pointer-events-none absolute inset-y-0 start-0 w-6 bg-gradient-to-r from-navy/40 to-transparent hidden" aria-hidden="true" />
+        <div className="pointer-events-none absolute inset-y-0 start-0 w-6 bg-gradient-to-r from-black/40 to-transparent hidden" aria-hidden="true" />
         <div className="mx-auto mt-[80px] mb-10 flex w-full max-w-[21rem] flex-col items-center px-5 py-6 text-center sm:max-w-md sm:px-7 lg:mb-0 lg:max-w-5xl lg:mt-0 lg:translate-y-[76px] [@media(min-width:1024px)_and_(min-height:800px)_and_(max-height:899px)]:translate-y-[108px] [@media(min-width:1024px)_and_(min-height:900px)]:translate-y-[132px] lg:items-stretch lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:pb-6 lg:pt-4 lg:shadow-none xl:px-0">
           {/* Phones: the logo (smaller on short screens) pulses with a moving shine above the headline */}
           <div className="relative hidden lg:mb-2 lg:block" aria-hidden="true">
-            <span className="pointer-events-none absolute inset-x-[-6rem] inset-y-[-2.5rem] bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.45)_45%,rgba(3,14,28,0)_76%)]" />
+            <span className="pointer-events-none absolute inset-x-[-6rem] inset-y-[-2.5rem] bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.92),rgba(0,0,0,0.45)_45%,rgba(0,0,0,0)_76%)]" />
             <span
               className="logo-shimmer hero-logo relative mx-auto block w-fit"
               style={{ ['--logo-mask' as string]: 'url(/img/logo-shlil-v11.webp)' } as CSSProperties}
@@ -293,7 +293,7 @@ export default function HeroSlider() {
           resetAutoplay()
         }}
         aria-label={t('hero.prev')}
-        className="absolute start-4 top-[calc(var(--hh)+var(--ih)/2+40px)] z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/30 bg-navy/30 text-white backdrop-blur transition-all hover:scale-105 hover:border-gold hover:bg-gold hover:text-navy lg:grid"
+        className="absolute start-4 top-[calc(var(--hh)+var(--ih)/2+40px)] z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/30 bg-black/40 text-white backdrop-blur transition-all hover:scale-105 hover:border-gold hover:bg-gold hover:text-navy lg:grid"
       >
         <ChevronLeft size={22} />
       </button>
@@ -303,7 +303,7 @@ export default function HeroSlider() {
           resetAutoplay()
         }}
         aria-label={t('hero.next')}
-        className="absolute end-4 top-[calc(var(--hh)+var(--ih)/2+40px)] z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/30 bg-navy/30 text-white backdrop-blur transition-all hover:scale-105 hover:border-gold hover:bg-gold hover:text-navy lg:grid"
+        className="absolute end-4 top-[calc(var(--hh)+var(--ih)/2+40px)] z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/30 bg-black/40 text-white backdrop-blur transition-all hover:scale-105 hover:border-gold hover:bg-gold hover:text-navy lg:grid"
       >
         <ChevronRight size={22} />
       </button>
