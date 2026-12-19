@@ -37,7 +37,7 @@ export default function TechnicalOffice() {
       {/* Technical services */}
       <section className="bg-cream section">
         <div className="container-x">
-          <SectionHeading center title={t('office.itemsTitle')} subtitle={t('home.officeDesc')} />
+          <SectionHeading center title={t('office.itemsTitle')}  />
           <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {items.map((it, idx) => {
               const IconCmp = ITEM_ICONS[idx] ?? FileStack
