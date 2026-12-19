@@ -114,7 +114,7 @@ export default function HeroSlider() {
       <AnimatePresence initial={false}>
         <motion.div
           key={i}
-          className="absolute inset-x-0 top-[var(--hh)] h-[var(--ih)] lg:top-[30px] lg:h-[calc(100%+30px)] max-lg:inset-x-3 max-lg:overflow-hidden max-lg:rounded-2xl max-lg:border max-lg:border-gold/25 max-lg:shadow-[0_12px_32px_-14px_rgba(0,0,0,0.7)]"
+          className="absolute inset-x-0 top-[calc(var(--hh)+40px)] h-[var(--ih)] lg:top-[70px] lg:h-[calc(100%+30px)] max-lg:inset-x-3 max-lg:overflow-hidden max-lg:rounded-2xl max-lg:border max-lg:border-gold/25 max-lg:shadow-[0_12px_32px_-14px_rgba(0,0,0,0.7)]"
           initial={{ opacity: 0, x: dir > 0 ? 72 : -72 }}
           animate={{ opacity: 1, x: 0 }}
           exit={{ opacity: 0, x: dir > 0 ? -72 : 72 }}
@@ -146,7 +146,7 @@ export default function HeroSlider() {
 
       {/* Overlays */}
       {/* Phones: the photo is shown whole (16:9, no crop) above the text panel */}
-      <div className="absolute inset-x-0 top-[calc(var(--hh)+var(--ih)-40px)] h-10 bg-gradient-to-b from-transparent to-navy max-lg:hidden" aria-hidden="true" />
+      <div className="absolute inset-x-0 top-[calc(var(--hh)+var(--ih))] h-10 bg-gradient-to-b from-transparent to-navy max-lg:hidden" aria-hidden="true" />
       <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-24 bg-gradient-to-b from-[#0b2545]/45 to-transparent lg:hidden" aria-hidden="true" />
       {/* Desktop: the photo is full-bleed; dark gradients keep the header and headline readable on top of it */}
       <div className="pointer-events-none absolute inset-0 hidden bg-[linear-gradient(180deg,rgba(4,20,38,0.88)_0%,rgba(4,20,38,0.70)_30%,rgba(4,20,38,0.66)_62%,rgba(4,20,38,0.92)_100%)] lg:block" aria-hidden="true" />
@@ -154,7 +154,7 @@ export default function HeroSlider() {
       <div className="bg-grid-dark absolute inset-0 opacity-30" aria-hidden="true" />
 
       {/* Phones: logo on top (above the photo) */}
-      <div className="absolute inset-x-0 top-[var(--hd)] z-[6] flex h-[calc(var(--lh)+12px)] items-end justify-center pb-1 lg:hidden" aria-hidden="true">
+      <div className="absolute inset-x-0 top-[calc(var(--hd)+40px)] z-[6] flex h-[calc(var(--lh)+12px)] items-end justify-center pb-1 lg:hidden" aria-hidden="true">
         <span className="pointer-events-none absolute inset-x-[-3rem] inset-y-[-2rem] bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.45)_45%,rgba(3,14,28,0)_76%)]" />
         <span
           className="logo-shimmer hero-logo relative inline-flex items-center"
@@ -173,7 +173,7 @@ export default function HeroSlider() {
       {/* Content */}
       <div className="container-x hero-fill relative z-[2] flex items-start justify-center lg:items-center pt-[calc(var(--hh)+var(--ih)+16px)] lg:pt-[72px]">
         <div className="pointer-events-none absolute inset-y-0 start-0 w-6 bg-gradient-to-r from-navy/40 to-transparent hidden" aria-hidden="true" />
-        <div className="mx-auto mb-24 flex w-full max-w-[21rem] flex-col items-center px-5 py-6 text-center sm:max-w-md sm:px-7 lg:mb-0 lg:max-w-5xl lg:translate-y-[36px] lg:items-stretch lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:pb-10 lg:pt-4 lg:shadow-none xl:px-0">
+        <div className="mx-auto mt-10 mb-24 flex w-full max-w-[21rem] flex-col items-center px-5 py-6 text-center sm:max-w-md sm:px-7 lg:mb-0 lg:max-w-5xl lg:mt-0 lg:translate-y-[76px] lg:items-stretch lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:pb-10 lg:pt-4 lg:shadow-none xl:px-0">
           {/* Phones: the logo (smaller on short screens) pulses with a moving shine above the headline */}
           <div className="relative hidden lg:mb-4 lg:block" aria-hidden="true">
             <span className="pointer-events-none absolute inset-x-[-6rem] inset-y-[-2.5rem] bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.45)_45%,rgba(3,14,28,0)_76%)]" />
@@ -235,7 +235,7 @@ export default function HeroSlider() {
       </div>
 
       {/* Slide counter */}
-      <div className="absolute end-6 top-[calc(var(--hh)+var(--ih)/2)] z-10 hidden -translate-y-1/2 flex-col items-center gap-3 lg:flex">
+      <div className="absolute end-6 top-[calc(var(--hh)+var(--ih)/2+40px)] z-10 hidden -translate-y-1/2 flex-col items-center gap-3 lg:flex">
         {SLIDES.map((_, idx) => (
           <span
             key={idx}
@@ -255,7 +255,7 @@ export default function HeroSlider() {
           resetAutoplay()
         }}
         aria-label={t('hero.prev')}
-        className="absolute start-4 top-[calc(var(--hh)+var(--ih)/2)] z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/30 bg-navy/30 text-white backdrop-blur transition-all hover:scale-105 hover:border-gold hover:bg-gold hover:text-navy lg:grid"
+        className="absolute start-4 top-[calc(var(--hh)+var(--ih)/2+40px)] z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/30 bg-navy/30 text-white backdrop-blur transition-all hover:scale-105 hover:border-gold hover:bg-gold hover:text-navy lg:grid"
       >
         <ChevronLeft size={22} />
       </button>
@@ -265,13 +265,13 @@ export default function HeroSlider() {
           resetAutoplay()
         }}
         aria-label={t('hero.next')}
-        className="absolute end-4 top-[calc(var(--hh)+var(--ih)/2)] z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/30 bg-navy/30 text-white backdrop-blur transition-all hover:scale-105 hover:border-gold hover:bg-gold hover:text-navy lg:grid"
+        className="absolute end-4 top-[calc(var(--hh)+var(--ih)/2+40px)] z-10 hidden h-11 w-11 -translate-y-1/2 place-items-center rounded-full border border-white/30 bg-navy/30 text-white backdrop-blur transition-all hover:scale-105 hover:border-gold hover:bg-gold hover:text-navy lg:grid"
       >
         <ChevronRight size={22} />
       </button>
 
       {/* Dots / progress */}
-      <div className="absolute top-[calc(var(--hh)+var(--ih)-36px)] start-1/2 z-10  flex -translate-x-1/2 gap-2.5 rtl:translate-x-1/2">
+      <div className="absolute top-[calc(var(--hh)+var(--ih)+4px)] start-1/2 z-10  flex -translate-x-1/2 gap-2.5 rtl:translate-x-1/2">
         {SLIDES.map((_, idx) => (
           <button
             key={idx}
