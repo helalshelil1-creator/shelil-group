@@ -54,11 +54,11 @@ export const company = {
     name: { en: 'Eng. Helal Shelil', ar: 'المهندس / هلال شليل' },
     role: { en: 'Chairman of the Board of Directors', ar: 'رئيس مجلس الإدارة' },
   },
-  logo: '/img/logo-shlil-v5.webp',
+  logo: '/img/logo-shlil-v11.webp',
   // Header lockup: SHLIL + ENGINEERING CONTRACTING (no BUILD·PLAN·DELIVER line), transparent PNG.
-  logoHeader: '/img/logo-shlil-v5.webp',
+  logoHeader: '/img/logo-shlil-v11.webp',
   // Same lockup in white, for the transparent header over the hero photo and for the navy footer.
-  logoHeaderLight: '/img/logo-shlil-v5.webp',
+  logoHeaderLight: '/img/logo-shlil-v11.webp',
   // Figures confirmed by the owner (Eng. Helal Shelil), Dec 2 2026.
   statsVerified: true,
   stats: [
