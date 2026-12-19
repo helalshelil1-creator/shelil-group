@@ -22,7 +22,7 @@ export default function CtaBand({
 }) {
   const { t } = useTranslation()
   return (
-    <section className={`bg-white py-16 ${className}`}>
+    <section className={`bg-cream py-16 ${className}`}>
       <div className="container-x">
         <Reveal className="on-dark relative overflow-hidden rounded-2xl bg-gradient-to-br from-navy to-navy-800 px-8 py-10 text-center shadow-lift sm:px-12 sm:py-12">
           <div className="pointer-events-none absolute -end-16 -top-16 h-48 w-48 rounded-full bg-gold/20 blur-3xl" aria-hidden="true" />
