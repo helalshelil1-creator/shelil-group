@@ -7,6 +7,7 @@ export interface Service {
   image: string
   imageAlt?: string
   imageCaption?: string
+  gallery?: string[]
   title: Loc
   blurb: Loc
   description: Loc
@@ -174,6 +175,7 @@ export const services: Service[] = [
     slug: 'solar-energy',
     icon: 'Sun',
     image: '/img/svc-solar.webp',
+    gallery: ['/img/svc-solar-1.webp', '/img/svc-solar-2.webp', '/img/svc-solar-3.webp'],
     imageAlt: 'Photovoltaic solar panels',
     imageCaption: 'Photovoltaic solar panels',
     title: { en: 'Solar Energy', ar: 'الطاقة الشمسية' },
