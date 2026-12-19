@@ -21,8 +21,8 @@ export default {
         ink: '#1A1A1A',
         muted: '#4A5563',
         surface: '#0A1A2F',
-        cream: '#F6F2EA',
-        sand: '#EFE8DA',
+        cream: '#E4D3B6',
+        sand: '#D9C29E',
       },
       fontFamily: {
         sans: ['Inter', 'Cairo', 'system-ui', 'sans-serif'],
