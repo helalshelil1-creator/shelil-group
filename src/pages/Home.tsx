@@ -86,10 +86,10 @@ export default function Home() {
           />
           <p className="mx-auto mt-4 max-w-2xl text-center text-muted">{t('home.servicesIntro')}</p>
 
-          {/* Seven uniform portrait cards: one row on wide screens, snap-scroll strip below */}
-          <ul ref={stripRef} className="mt-12 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 lg:grid lg:snap-none lg:grid-cols-4 lg:overflow-visible lg:pb-0 xl:grid-cols-7">
+          {/* Eight uniform portrait cards: one row on wide screens, snap-scroll strip below */}
+          <ul ref={stripRef} className="mt-12 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 lg:grid lg:snap-none lg:grid-cols-4 lg:overflow-visible lg:pb-0 xl:grid-cols-8">
             {services.map((s, idx) => (
-              <ServiceCard key={s.slug} service={s} index={idx % 7} />
+              <ServiceCard key={s.slug} service={s} index={idx % 8} />
             ))}
           </ul>
 
