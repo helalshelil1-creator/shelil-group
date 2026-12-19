@@ -170,6 +170,28 @@ export const services: Service[] = [
     },
     related: ['electrical-works', 'hvac-systems', 'fire-fighting-fire-alarm'],
   },
+  {
+    slug: 'solar-energy',
+    icon: 'Sun',
+    image: '/img/svc-solar.webp',
+    imageAlt: 'Photovoltaic solar panels',
+    imageCaption: 'Photovoltaic solar panels',
+    title: { en: 'Solar Energy', ar: 'الطاقة الشمسية' },
+    blurb: { en: 'Photovoltaic solar power systems.', ar: 'أنظمة طاقة شمسية كهروضوئية.' },
+    description: {
+      en: 'Design and installation of photovoltaic solar power systems for rooftops and projects, from study and design to installation, commissioning and maintenance.',
+      ar: 'تصميم وتنفيذ محطات الطاقة الشمسية الكهروضوئية للأسطح والمشروعات، من الدراسة والتصميم حتى التركيب والتشغيل والصيانة.',
+    },
+    scope: {
+      en: ['Solar system study & design', 'Panel & inverter installation', 'On-Grid & Off-Grid systems', 'Commissioning & maintenance'],
+      ar: ['دراسة وتصميم الأنظمة الشمسية', 'تركيب الألواح والإنفرترات', 'أنظمة On-Grid وOff-Grid', 'التشغيل والصيانة'],
+    },
+    capabilities: {
+      en: ['Load study & system sizing', 'Mounting structures & cabling', 'Inverter & battery setup', 'Monitoring & performance follow-up'],
+      ar: ['دراسة الأحمال وتحديد قدرة النظام', 'هياكل التثبيت والتمديدات', 'ضبط الإنفرترات والبطاريات', 'المراقبة ومتابعة الأداء'],
+    },
+    related: ['electrical-works', 'control-panels', 'maintenance-testing'],
+  },
 ]
 
 export function getService(slug: string) {
