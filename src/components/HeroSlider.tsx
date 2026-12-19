@@ -173,7 +173,7 @@ export default function HeroSlider() {
       {/* Content */}
       <div className="container-x hero-fill relative z-[2] flex items-start justify-center lg:items-center pt-[calc(var(--hh)+var(--ih)+16px)] lg:pt-[72px]">
         <div className="pointer-events-none absolute inset-y-0 start-0 w-6 bg-gradient-to-r from-navy/40 to-transparent hidden" aria-hidden="true" />
-        <div className="mx-auto mt-[100px] mb-10 flex w-full max-w-[21rem] flex-col items-center px-5 py-6 text-center sm:max-w-md sm:px-7 lg:mb-0 lg:max-w-5xl lg:mt-0 lg:translate-y-[76px] [@media(min-width:1024px)_and_(min-height:800px)_and_(max-height:899px)]:translate-y-[108px] [@media(min-width:1024px)_and_(min-height:900px)]:translate-y-[132px] lg:items-stretch lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:pb-6 lg:pt-4 lg:shadow-none xl:px-0">
+        <div className="mx-auto mt-[80px] mb-10 flex w-full max-w-[21rem] flex-col items-center px-5 py-6 text-center sm:max-w-md sm:px-7 lg:mb-0 lg:max-w-5xl lg:mt-0 lg:translate-y-[76px] [@media(min-width:1024px)_and_(min-height:800px)_and_(max-height:899px)]:translate-y-[108px] [@media(min-width:1024px)_and_(min-height:900px)]:translate-y-[132px] lg:items-stretch lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:pb-6 lg:pt-4 lg:shadow-none xl:px-0">
           {/* Phones: the logo (smaller on short screens) pulses with a moving shine above the headline */}
           <div className="relative hidden lg:mb-2 lg:block" aria-hidden="true">
             <span className="pointer-events-none absolute inset-x-[-6rem] inset-y-[-2.5rem] bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.45)_45%,rgba(3,14,28,0)_76%)]" />
@@ -194,7 +194,7 @@ export default function HeroSlider() {
           <AnimatePresence mode="wait">
             <motion.div
               key={i}
-              className="flex flex-col justify-start gap-3 lg:block lg:flex-none"
+              className="flex flex-col justify-start gap-2 lg:block lg:flex-none"
               initial="hidden"
               animate="show"
               exit={{ opacity: 0, y: -18, transition: { duration: 0.3 } }}
