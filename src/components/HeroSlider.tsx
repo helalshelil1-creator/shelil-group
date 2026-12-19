@@ -154,7 +154,7 @@ export default function HeroSlider() {
       <div className="bg-grid-dark absolute inset-0 opacity-30" aria-hidden="true" />
 
       {/* Phones: logo on top (above the photo) */}
-      <div className="absolute inset-x-0 top-[calc(var(--hd)+40px)] z-[6] flex h-[calc(var(--lh)+12px)] items-end justify-center pb-1 lg:hidden" aria-hidden="true">
+      <div className="absolute inset-x-0 top-[calc(var(--hh)-var(--lh)*1.25+18px)] z-[6] flex h-[calc(var(--lh)*1.25+18px)] items-end justify-center pb-1 lg:hidden" aria-hidden="true">
         <span className="pointer-events-none absolute inset-x-[-3rem] inset-y-[-2rem] bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.45)_45%,rgba(3,14,28,0)_76%)]" />
         <span
           className="logo-shimmer hero-logo relative inline-flex items-center"
@@ -165,7 +165,7 @@ export default function HeroSlider() {
             alt=""
             width={256}
             height={128}
-            className="relative h-[calc(var(--lh)+18px)] w-auto object-contain"
+            className="relative h-[calc((var(--lh)+18px)*1.25)] w-auto object-contain"
           />
         </span>
       </div>
@@ -173,9 +173,9 @@ export default function HeroSlider() {
       {/* Content */}
       <div className="container-x hero-fill relative z-[2] flex items-start justify-center lg:items-center pt-[calc(var(--hh)+var(--ih)+16px)] lg:pt-[72px]">
         <div className="pointer-events-none absolute inset-y-0 start-0 w-6 bg-gradient-to-r from-navy/40 to-transparent hidden" aria-hidden="true" />
-        <div className="mx-auto mt-10 mb-24 flex w-full max-w-[21rem] flex-col items-center px-5 py-6 text-center sm:max-w-md sm:px-7 lg:mb-0 lg:max-w-5xl lg:mt-0 lg:translate-y-[76px] lg:items-stretch lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:pb-10 lg:pt-4 lg:shadow-none xl:px-0">
+        <div className="mx-auto mt-[100px] mb-10 flex w-full max-w-[21rem] flex-col items-center px-5 py-6 text-center sm:max-w-md sm:px-7 lg:mb-0 lg:max-w-5xl lg:mt-0 lg:translate-y-[76px] [@media(min-width:1024px)_and_(min-height:800px)_and_(max-height:899px)]:translate-y-[108px] [@media(min-width:1024px)_and_(min-height:900px)]:translate-y-[132px] lg:items-stretch lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:pb-6 lg:pt-4 lg:shadow-none xl:px-0">
           {/* Phones: the logo (smaller on short screens) pulses with a moving shine above the headline */}
-          <div className="relative hidden lg:mb-4 lg:block" aria-hidden="true">
+          <div className="relative hidden lg:mb-2 lg:block" aria-hidden="true">
             <span className="pointer-events-none absolute inset-x-[-6rem] inset-y-[-2.5rem] bg-[radial-gradient(ellipse_at_center,rgba(3,14,28,0.92),rgba(3,14,28,0.45)_45%,rgba(3,14,28,0)_76%)]" />
             <span
               className="logo-shimmer hero-logo relative mx-auto block w-fit"
@@ -186,7 +186,7 @@ export default function HeroSlider() {
                 alt=""
                 width={256}
                 height={128}
-                className="relative mx-auto h-[168px] w-auto object-contain [@media(min-height:900px)]:h-[196px]"
+                className="relative mx-auto h-[210px] w-auto object-contain [@media(min-height:900px)]:h-[245px]"
               />
             </span>
           </div>
@@ -194,7 +194,7 @@ export default function HeroSlider() {
           <AnimatePresence mode="wait">
             <motion.div
               key={i}
-              className="flex flex-col justify-start gap-5 lg:block lg:flex-none"
+              className="flex flex-col justify-start gap-3 lg:block lg:flex-none"
               initial="hidden"
               animate="show"
               exit={{ opacity: 0, y: -18, transition: { duration: 0.3 } }}
@@ -203,7 +203,7 @@ export default function HeroSlider() {
               <TypedH1 all={headings} active={i % headings.length} />
 
               <motion.div
-                className="flex flex-wrap items-center justify-center gap-3 lg:mt-8 sm:gap-4 max-sm:[&_a]:px-4 max-sm:[&_a]:py-2.5 max-sm:[&_a]:text-sm"
+                className="flex flex-wrap items-center justify-center gap-3 lg:mt-6 sm:gap-4 max-sm:[&_a]:px-4 max-sm:[&_a]:py-2 max-sm:[&_a]:text-sm"
                 variants={{ hidden: { opacity: 0, y: 24 }, show: { opacity: 1, y: 0 } }}
                 transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
               >
