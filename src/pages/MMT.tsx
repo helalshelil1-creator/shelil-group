@@ -41,7 +41,7 @@ export default function MMT() {
       {/* Services */}
       <section className="bg-cream section">
         <div className="container-x">
-          <SectionHeading center title={t('mmt.servicesTitle')} subtitle={t('mmt.desc')} />
+          <SectionHeading center title={t('mmt.servicesTitle')}  />
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {services.map((s, idx) => {
               const IconCmp = SERVICE_ICONS[idx] ?? Wrench
