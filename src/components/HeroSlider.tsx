@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState, type CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { ChevronLeft, ChevronRight, ArrowRight, Mouse } from 'lucide-react'
 
 const SLIDES = [
@@ -14,46 +14,84 @@ const SLIDES = [
   { image: '/img/ind-infrastructure.webp', alt: 'Infrastructure and highway interchange works' },
 ]
 
-const AUTOPLAY_MS = 5000
+const AUTOPLAY_MS = 6000
 
 /** 800px variant for phones (…-800.webp) next to the 1600px one. */
 const small = (src: string) => src.replace(/\.webp$/, '-800.webp')
 
-const WORD_MS = 240
+// Pause before the hero headline starts typing itself out.
+const TYPE_START_MS = 400
 
-/** Headline that writes itself word by word from zero. Mounted fresh on every slide change.
- *  Every word is laid out from the start (hidden), so nothing moves while it types. */
+/** Headline that types itself letter by letter. Mounted fresh on every slide change, so it
+ *  re-types per slide. The untyped rest stays laid out (invisible), so nothing moves while
+ *  it types, and the typed part is one plain substring, so Arabic letters keep joining. */
 type Heading = { title1: string; title2: string }
-const words = (x: string) => x.split(/\s+/).filter(Boolean)
+
+/** Blinking caret at the typing point. Zero width, so it never pushes the text around, and
+ *  inset-inline-start puts it on the side the next letter appears on (the left in RTL). */
+const caret = (
+  <span aria-hidden="true" className="relative inline-block h-[0.85em] w-0 align-[-0.08em]">
+    <span
+      className="animate-blink absolute inset-y-0 w-[3px] rounded-full bg-[#E3C567]"
+      style={{ insetInlineStart: '0.07em', animationDuration: '0.9s' }}
+    />
+  </span>
+)
 
 function TypedH1({ all, active }: { all: Heading[]; active: number }) {
   const cur = all[active]
-  const w1 = words(cur.title1)
-  const w2 = words(cur.title2)
-  const total = w1.length + w2.length
-  // The headline is shown whole from the first frame: a visitor never catches it half-typed.
-  const n = total
-  const word = (wd: string, k: number, gold: boolean) => (
-    <span key={k} className={`inline-block ${gold ? 'text-gradient-gold' : ''}`}>
-      {wd}
-    </span>
-  )
-  const line = (ws: string[], off: number, gold: boolean) =>
-    ws.map((wd, k) => (
-      <span key={k}>
-        {word(wd, off + k, gold)}
-        {k < ws.length - 1 ? ' ' : ''}
+  const reduceMotion = useReducedMotion()
+  const c1 = Array.from(cur.title1)
+  const c2 = Array.from(cur.title2)
+  const total = c1.length + c2.length
+  const [n, setN] = useState(0)
+  const shown = reduceMotion ? total : n
+
+  useEffect(() => {
+    if (reduceMotion) return
+    const a = Array.from(cur.title1)
+    const b = Array.from(cur.title2)
+    const tot = a.length + b.length
+    setN(0)
+    // Speed scales with length, so typing always finishes well before the slide changes.
+    const charMs = Math.max(26, Math.min(48, Math.round(2400 / Math.max(tot, 1))))
+    let count = 0
+    let timer = 0
+    const tick = () => {
+      count += 1
+      setN(count)
+      if (count >= tot) return
+      const justTyped = count <= a.length ? a[count - 1] : b[count - a.length - 1]
+      const pause = count === a.length ? charMs * 8 : justTyped === '.' || justTyped === ',' ? charMs * 6 : charMs
+      timer = window.setTimeout(tick, pause)
+    }
+    timer = window.setTimeout(tick, TYPE_START_MS)
+    return () => window.clearTimeout(timer)
+  }, [cur.title1, cur.title2, reduceMotion])
+
+  const line = (chars: string[], off: number, gold: boolean) => {
+    const count = Math.max(0, Math.min(shown - off, chars.length))
+    const caretHere =
+      !reduceMotion && shown >= off && (shown < off + chars.length || (gold && shown === total))
+    return (
+      <span>
+        <span className={gold ? 'text-gradient-gold' : undefined}>{chars.slice(0, count).join('')}</span>
+        {caretHere ? caret : null}
+        <span aria-hidden="true" className={gold ? 'invisible text-gradient-gold' : 'invisible'}>
+          {chars.slice(count).join('')}
+        </span>
       </span>
-    ))
+    )
+  }
   // All headlines share one grid cell, so the block is always as tall as the longest one and nothing moves between slides.
   return (
     <div className="grid lg:mt-5">
       {all.map((h, k) =>
         k === active ? (
-          <h1 key={k} className="hero-h1 text-[1.7rem] font-bold leading-[1.12] text-white sm:text-4xl xl:text-5xl [grid-area:1/1]">
-            {line(w1, 0, false)}
+          <h1 key={k} aria-label={cur.title1 + ' ' + cur.title2} className="hero-h1 text-[1.7rem] font-bold leading-[1.12] text-white sm:text-4xl xl:text-5xl [grid-area:1/1]">
+            {line(c1, 0, false)}
             <br />
-            {line(w2, w1.length, true)}
+            {line(c2, c1.length, true)}
           </h1>
         ) : (
           <div key={k} aria-hidden="true" className="hero-h1 invisible select-none text-[1.7rem] font-bold leading-[1.12] sm:text-4xl xl:text-5xl [grid-area:1/1]">
