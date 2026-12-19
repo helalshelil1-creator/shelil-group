@@ -114,7 +114,7 @@ export default function Quality() {
 
       {/* CTA */}
       <CtaBand title={t('quality.ctaTitle')} desc={t('quality.ctaDesc')} className="pb-8" />
-      <div className="bg-white pb-16">
+      <div className="bg-cream pb-16">
         <div className="container-x">
         </div>
       </div>
