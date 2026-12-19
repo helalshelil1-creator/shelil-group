@@ -648,3 +648,22 @@ a[href^="tel:"], a[href^="mailto:"] { display: inline-flex; }
   main li[class*="176px"] { width: 164px; }
   footer li, footer p, footer h3 { text-align: start; }
 }
+
+  
+/* Deep harmonization iteration — live re-check fixes */
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+html[lang="ar"] main p { line-height: 1.82; }
+html[lang="ar"] main h3 { line-height: 1.45; }
+main > section:first-of-type:not(.hero-fill) { padding-top: 5.75rem; }
+main > section:first-of-type p { text-wrap: balance; }
+main > section.bg-cream,
+main > section[class*="F6F2EA"],
+main > section[class*="f6f2ea"] { background-color: #f1e6cf; }
+main ul[class*="snap-x"] { scrollbar-width: none; }
+main ul[class*="snap-x"]::-webkit-scrollbar { display: none; }
+main div[class*="rounded-2xl"] { border-radius: 16px; }
+main div[class*="rounded-3xl"] { border-radius: 18px; }
+main .card h3 { margin-bottom: 0.5rem; }
+@media (max-width: 767px) {
+  html[lang="ar"] main p { font-size: 1.03rem; }
+}
