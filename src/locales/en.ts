@@ -305,7 +305,7 @@ export default {
     projectType: 'Project Type',
     budget: 'Estimated Budget (Optional)',
     projectDescription: 'Project Description',
-    fileNote: 'The file itself is not uploaded through this form, only its name is noted. The file has to be sent separately.',
+    fileNote: 'After submitting, please send the file itself via WhatsApp so our team can review it.',
     attachment: 'File Attachment (Optional)',
     submitQuote: 'Submit Request',
     submitApplication: 'Submit Application',
