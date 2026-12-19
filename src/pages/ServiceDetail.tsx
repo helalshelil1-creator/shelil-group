@@ -90,7 +90,7 @@ export default function ServiceDetail() {
             {[1, 2, 3].map((n) => (
               <li key={n} className="w-[82%] shrink-0 snap-center sm:w-auto">
                 <img
-                  src={`/img/svc-${service.slug}-${n}.webp`}
+                  src={service.gallery?.[n - 1] ?? `/img/svc-${service.slug}-${n}.webp`}
                   alt={`${service.title[lang]} ${n}`}
                   loading="lazy"
                   onError={(e) => { (e.currentTarget.closest('li') as HTMLElement | null)?.style.setProperty('display', 'none') }}
