@@ -1,5 +1,5 @@
 import {
-  Zap, Settings, Wind, Flame, Gauge, Cctv, Wrench,
+  Zap, Settings, Wind, Flame, Gauge, Cctv, Wrench, Sun,
   ShieldCheck, HardHat, Handshake, Lightbulb,
   Building2, Home, Factory, HeartPulse, GraduationCap, Hotel, Landmark, Construction,
   Building, Users, CalendarClock,
@@ -7,7 +7,7 @@ import {
 } from 'lucide-react'
 
 const registry: Record<string, LucideIcon> = {
-  Zap, Settings, Wind, Flame, Gauge, Cctv, Wrench,
+  Zap, Settings, Wind, Flame, Gauge, Cctv, Wrench, Sun,
   ShieldCheck, HardHat, Handshake, Lightbulb,
   Building2, Home, Factory, HeartPulse, GraduationCap, Hotel, Landmark, Construction,
   Building, Users, CalendarClock,
