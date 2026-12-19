@@ -51,7 +51,7 @@ export default function Contact() {
         <div className="container-x grid gap-12 lg:grid-cols-2">
           {/* Form */}
           <div>
-            <SectionHeading title={t('page.contactTitle')} subtitle={t('page.contactDesc')} />
+            <SectionHeading title={t('page.contactTitle')} />
             {isPersonal && <Note tone="amber" className="mb-5">{t('forms.demoBefore')}</Note>}
             <form onSubmit={form.onSubmit} className="mt-8 grid gap-5 sm:grid-cols-2" noValidate>
               <Field label={t('forms.fullName')} name="fullName" required value={form.values.fullName} onChange={(v) => form.setField('fullName', v)} error={form.errors.fullName} />
@@ -81,7 +81,7 @@ export default function Contact() {
               <img src="/img/hq-office.webp" alt="Modern office lobby interior with corporate branding" loading="lazy" className="h-[280px] w-full object-cover" />
             </Reveal>
             <Reveal className="rounded-2xl border border-slate-100 bg-sand p-8">
-              <h3 className="text-xl font-bold text-navy">{t('common.address')}</h3>
+              {contact.mapUrl && (<h3 className="text-xl font-bold text-navy">{t('common.address')}</h3>)}
               {contact.mapUrl ? (
                 <div className="mt-4 overflow-hidden rounded-2xl">
                   <iframe title="map" src={contact.mapUrl} className="h-64 w-full border-0" loading="lazy" />
