@@ -403,7 +403,7 @@ html[lang='en'] main p { line-height: 1.75; }
 html[lang='en'] h2, html[lang='en'] h3 { font-weight: 700; line-height: 1.2; }
 
 /* Hero logo: slow pulse + a gleam that sweeps across the logo shape only */
-.logo-pulse { filter: drop-shadow(0 6px 16px rgba(4,14,28,0.55)); }
+.logo-pulse { filter: drop-shadow(0 6px 16px rgba(0,0,0,0.55)); }
 .logo-shine { display: none; }
 .logo-shine {
   background: linear-gradient(105deg, transparent 38%, rgba(255,255,255,0.95) 50%, transparent 62%) no-repeat;
@@ -419,12 +419,12 @@ html[lang='en'] h2, html[lang='en'] h3 { font-weight: 700; line-height: 1.2; }
 
 @media (max-width: 1023px) {
   .hero-sky {
-    background: linear-gradient(180deg, #0A1524 0%, #101D30 42%, #0A1524 100%);
+    background: #000; /* Pure black hero background (Helal's request) */
   }
-  .hero-sky .bg-grid-dark { opacity: 0.06; }
+  .hero-sky .bg-grid-dark { opacity: 0; }
   .hero-sky .btn-outline { color: #fff; border-color: rgba(201,162,79,0.7); background: transparent; }
-  .hero-sky .btn-outline:hover { background: #C9A24F; color: #0A1524; }
-  .hero-sky .hero-h1 { color: #fff; text-shadow: 0 2px 12px rgba(4,14,28,0.55); }
+  .hero-sky .btn-outline:hover { background: #C9A24F; color: #000; }
+  .hero-sky .hero-h1 { color: #fff; text-shadow: 0 2px 12px rgba(0,0,0,0.55); }
   .hero-sky .hero-h1 .text-gradient-gold { background: linear-gradient(120deg, #E2C27E 0%, #C9A24F 50%, #E2C27E 100%); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; }
 }
 
