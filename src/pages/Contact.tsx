@@ -32,7 +32,7 @@ export default function Contact() {
         description={t('page.contactDesc')} crumb="Home" image="/img/about.webp" />
 
       {cards.length > 0 && <section className="bg-cream section">
-        <div className="container-x grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className={`container-x grid gap-4 ${cards.length === 1 ? 'mx-auto max-w-md' : 'sm:grid-cols-2 lg:grid-cols-3'}`}>
           {cards.map((c, idx) => (
             <Reveal key={idx} delay={idx} className="rounded-2xl bg-white p-6 text-center shadow-card">
               <span className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-navy text-gold"><c.icon size={24} /></span>
