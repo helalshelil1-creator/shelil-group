@@ -193,7 +193,7 @@ export default function Home() {
       {/* MMT teaser band */}
       <section className="on-dark relative overflow-hidden bg-navy section">
         <div className="absolute inset-0 opacity-25">
-          <img src="/img/mmt-vehicle.webp" alt="SHLIL GROUP MMT mobile maintenance vehicle on construction site" className="h-full w-full object-cover" loading="lazy" />
+          <img src="/img/mmt-vehicle.webp" alt={lang === 'ar' ? 'مركبة الصيانة المتنقلة MMT من شليل جروب في موقع الإنشاء' : 'SHLIL GROUP MMT mobile maintenance vehicle on construction site'} className="h-full w-full object-cover" loading="lazy" />
         </div>
         <div className="container-x relative">
           <div className="grid items-center gap-12 lg:grid-cols-2">
