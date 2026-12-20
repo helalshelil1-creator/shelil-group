@@ -106,7 +106,7 @@ function TypedH1({ all, active }: { all: Heading[]; active: number }) {
 }
 
 export default function HeroSlider() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const [i, setI] = useState(0)
   const [dir, setDir] = useState<1 | -1>(1)
   const timer = useRef<number | null>(null)
@@ -317,7 +317,7 @@ export default function HeroSlider() {
               go(idx, idx > i ? 1 : -1)
               resetAutoplay()
             }}
-            aria-label={`Slide ${idx + 1}`}
+            aria-label={i18n.language === 'ar' ? `الشريحة ${idx + 1}` : `Slide ${idx + 1}`}
             className={`h-2.5 rounded-full transition-all duration-300 ${
               idx === i ? 'w-8 bg-gold' : 'w-2.5 bg-white/40 hover:bg-white/70 max-lg:bg-white/70'
             }`}
