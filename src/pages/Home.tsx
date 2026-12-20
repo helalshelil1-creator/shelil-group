@@ -242,8 +242,8 @@ export default function Home() {
         <div className="container-x">
           <div className="grid gap-5 sm:grid-cols-2">
             {[
-              { src: '/img/execution2.webp', alt: 'Construction machinery and equipment on site' },
-              { src: '/img/execution3.webp', alt: 'Engineering coordination and quality inspections at site' },
+              { src: '/img/execution2.webp', alt: lang === 'ar' ? 'معدات وآليات الإنشاء في الموقع' : 'Construction machinery and equipment on site' },
+              { src: '/img/execution3.webp', alt: lang === 'ar' ? 'التنسيق الهندسي وفحوصات الجودة في الموقع' : 'Engineering coordination and quality inspections at site' },
             ].map((g, i) => (
               <Reveal key={g.src} delay={i}>
                 <div className="overflow-hidden rounded-2xl shadow-card">
