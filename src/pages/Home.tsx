@@ -184,7 +184,7 @@ export default function Home() {
         title={t('home.officeTitle')}
         desc={t('home.officeDesc')}
         image="/img/office-design.webp"
-        alt="Design and technical office with modern workstations and project models"
+        alt={t('home.officeTitle')}
         items={officeItems.slice(0, 8)}
         linkTo="/technical-office"
         linkLabel={t('office.learnMore')}
@@ -234,7 +234,7 @@ export default function Home() {
         title={t('home.execTitle')}
         desc={t('home.execDesc')}
         image="/img/execution-site.webp"
-        alt="Construction site with engineers and machinery at work"
+        alt={t('home.execTitle')}
         items={execItems}
         reverse
       />
@@ -261,7 +261,7 @@ export default function Home() {
         title={t('home.diagTitle')}
         desc={t('home.diagDesc')}
         image="/img/diagnosis.webp"
-        alt="Maintenance technician with diagnostic tools on industrial site"
+        alt={t('home.diagTitle')}
         items={diagItems}
         dark
         linkTo="/mmt"
@@ -274,7 +274,7 @@ export default function Home() {
         title={t('home.coordTitle')}
         desc={t('home.coordDesc')}
         image="/img/coordination.webp"
-        alt="Project management team in meeting discussing construction plans"
+        alt={t('home.coordTitle')}
         items={coordItems}
         reverse
         linkTo="/projects"
@@ -320,10 +320,10 @@ export default function Home() {
               <Reveal key={img.src} delay={i}>
                 <figure className="group overflow-hidden rounded-2xl bg-white shadow-card transition-shadow hover:shadow-lift">
                   <div className="overflow-hidden">
-                    <img src={img.src} alt={img.alt} loading="lazy" className="aspect-[16/9] w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                    <img src={img.src} alt={hqCaptions[i] ?? img.alt} loading="lazy" className="aspect-[16/9] w-full object-cover transition-transform duration-500 group-hover:scale-105" />
                   </div>
                   <figcaption className="border-t border-navy/5 px-5 py-4 text-sm font-bold text-navy">
-                    {img.alt}
+                    {hqCaptions[i] ?? img.alt}
                   </figcaption>
                 </figure>
               </Reveal>
