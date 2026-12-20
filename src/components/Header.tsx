@@ -97,7 +97,7 @@ export default function Header() {
           </Link>
 
           {/* Desktop nav */}
-          <nav className="hidden items-center gap-3 xl:flex 2xl:gap-6" aria-label="Primary">
+          <nav className="hidden items-center gap-3 xl:flex 2xl:gap-6" aria-label={lang === 'ar' ? 'التنقل الرئيسي' : 'Primary'}>
             {NAV.map((item) =>
               item.key === 'services' ? (
                 <div key={item.key} className="relative" ref={svcRef}
@@ -160,8 +160,8 @@ export default function Header() {
             </button>
             <button
               onClick={toggleLang}
-              className={`hidden items-center gap-1.5 rounded-full border px-3 py-2 text-sm font-semibold transition-colors sm:inline-flex ${over ? 'border-white/70 text-white [text-shadow:0_1px_6px_rgba(0,0,0,0.5)] hover:bg-white/15' : 'border-slate-200 text-navy hover:border-navy hover:bg-sand'}`}
-              aria-label="Switch language"
+              className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-2 text-sm font-semibold transition-colors sm:px-3 ${over ? 'border-white/70 text-white [text-shadow:0_1px_6px_rgba(0,0,0,0.5)] hover:bg-white/15' : 'border-slate-200 text-navy hover:border-navy hover:bg-sand'}`}
+              aria-label={lang === 'ar' ? 'التبديل إلى الإنجليزية' : 'Switch to Arabic'}
             >
               <Globe size={16} />
               {lang === 'en' ? 'العربية' : 'EN'}
@@ -172,7 +172,7 @@ export default function Header() {
             <button
               className="grid h-11 w-11 place-items-center rounded-xl bg-navy text-white xl:hidden"
               onClick={() => setMobileOpen(true)}
-              aria-label="Open menu"
+              aria-label={lang === 'ar' ? 'فتح القائمة' : 'Open menu'}
             >
               <Menu size={22} />
             </button>
@@ -202,7 +202,7 @@ export default function Header() {
                 <div className="relative flex items-center justify-between">
                   <img src={company.logoHeader} alt={company.name} className="h-10 w-auto rounded-lg bg-cream px-2 py-1" />
                   <button className="grid h-10 w-10 place-items-center rounded-lg bg-white/10 text-white transition-colors hover:bg-gold hover:text-navy"
-                    onClick={() => setMobileOpen(false)} aria-label="Close menu">
+                    onClick={() => setMobileOpen(false)} aria-label={lang === 'ar' ? 'إغلاق القائمة' : 'Close menu'}>
                     <X size={20} />
                   </button>
                 </div>
