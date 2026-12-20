@@ -17,7 +17,7 @@ export default function AboutSection() {
           <div className="overflow-hidden rounded-2xl shadow-lift">
             <img
               src="/img/about.webp"
-              alt="SHLIL GROUP engineers reviewing drawings on site at sunset"
+              alt={lang === 'ar' ? 'مهندسو شليل جروب يراجعون الرسومات في الموقع' : 'SHLIL GROUP engineers reviewing drawings on site at sunset'}
               loading="lazy"
               className="h-[380px] w-full object-cover sm:h-[460px]"
             />
@@ -38,10 +38,10 @@ export default function AboutSection() {
             <p className="mt-5 text-lg leading-relaxed text-muted">{t('home.aboutDesc')}</p>
           </Reveal>
 
-          <div className="mt-8 grid grid-cols-2 gap-5">
+          <div className="mt-8 grid grid-cols-1 gap-5 min-[480px]:grid-cols-2">
             {values.map((v, idx) => (
               <Reveal key={v.title.en} delay={idx} className="flex items-start gap-3">
-                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-navy/5 text-navy">
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-navy text-gold">
                   <Icon name={v.icon} size={22} />
                 </span>
                 <div>
