@@ -23,7 +23,7 @@ export default function Preloader() {
   }, [])
 
   return (
-    <div className={`preloader ${hidden ? 'is-done' : ''}`} aria-hidden={hidden} role="status" aria-label="Loading">
+    <div className={`preloader ${hidden ? 'is-done' : ''}`} aria-hidden={hidden} role="status" aria-label={localStorage.getItem('shlil-lang') === 'ar' ? 'جارٍ التحميل' : 'Loading'}>
       <div className="flex flex-col items-center gap-7">
         <div className="relative grid h-24 w-24 place-items-center">
           <span className="animate-pulse-ring absolute inset-0 rounded-2xl bg-gold/25" />
