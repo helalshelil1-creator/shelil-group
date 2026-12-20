@@ -9,7 +9,7 @@ import { contact, isPersonal } from '../data/site'
  * (call / WhatsApp / quote) reachable without scrolling.
  */
 export default function MobileCta() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const wa = contact.whatsapp.replace(/[^0-9]/g, '')
 
   return (
@@ -19,7 +19,7 @@ export default function MobileCta() {
           href={`https://wa.me/${wa}`}
           target="_blank"
           rel="noreferrer"
-          aria-label="WhatsApp"
+          aria-label={i18n.language === 'ar' ? 'واتساب' : 'WhatsApp'}
           className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[#25D366] text-white transition-transform active:scale-95"
         >
           <WhatsAppIcon size={22} />
