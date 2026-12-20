@@ -23,7 +23,7 @@ export default function Contact() {
   )
 
   const cards = isPersonal ? [] : [
-    { icon: MessageCircle, label: 'WhatsApp', value: contact.whatsapp, href: `https://wa.me/${contact.whatsapp.replace(/\D/g, '')}` },
+    { icon: MessageCircle, label: lang === 'ar' ? 'واتساب' : 'WhatsApp', value: contact.whatsapp, href: `https://wa.me/${contact.whatsapp.replace(/\D/g, '')}` },
   ]
 
   return (
@@ -84,7 +84,7 @@ export default function Contact() {
               {contact.mapUrl && (<h3 className="text-xl font-bold text-navy">{t('common.address')}</h3>)}
               {contact.mapUrl ? (
                 <div className="mt-4 overflow-hidden rounded-2xl">
-                  <iframe title="map" src={contact.mapUrl} className="h-64 w-full border-0" loading="lazy" />
+                  <iframe title={lang === 'ar' ? 'الخريطة' : 'Map'} src={contact.mapUrl} className="h-64 w-full border-0" loading="lazy" />
                 </div>
               ) : null}
               <div className="mt-6 border-t border-slate-200 pt-5">
