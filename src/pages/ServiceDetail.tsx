@@ -74,7 +74,7 @@ export default function ServiceDetail() {
             <ul className="mt-6 space-y-3">
               {service.capabilities[lang].map((item, idx) => (
                 <Reveal as="li" key={idx} delay={idx} className="flex items-start gap-3 rounded-xl border border-slate-100 bg-sand p-4">
-                  <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold text-navy"><Check size={14} /></span>
+                  <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-navy text-gold"><Check size={14} /></span>
                   <span className="font-medium text-ink">{item}</span>
                 </Reveal>
               ))}
