@@ -151,7 +151,7 @@ export default function Planner() {
         <div className="container-x">
           <div className="mx-auto max-w-4xl rounded-2xl bg-white p-5 shadow-lift sm:p-9">
             {/* progress */}
-            <ol className="mb-8 flex items-center gap-2" aria-label="Progress">
+            <ol className="mb-8 flex items-center gap-2" aria-label={ar ? 'التقدم' : 'Progress'}>
               {titles.map((_, i) => (
                 <li key={i} className="flex flex-1 items-center gap-2">
                   <span className={`grid h-8 w-8 shrink-0 place-items-center rounded-full text-xs font-bold ${i < step ? 'bg-gold text-navy' : i === step ? 'bg-navy text-white' : 'bg-slate-100 text-muted'}`}>
