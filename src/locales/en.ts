@@ -135,7 +135,7 @@ export default {
     aboutDesc: 'About SHLIL GROUP — a contracting company in 6th of October City, Egypt. Our story, our leadership under Eng. Helal Shelil, and our integrated delivery model.',
     servicesEyebrow: 'What We Do',
     servicesTitle: 'Our Engineering Services',
-    servicesDesc: 'Engineering services in Egypt: electrical works, mechanical works, HVAC systems, fire fighting & fire alarm, control panels, ELV & smart systems, and maintenance & testing.',
+    servicesDesc: 'Engineering services in Egypt: electrical works, mechanical works, HVAC systems, fire fighting & fire alarm, control panels, ELV & smart systems, maintenance & testing, and solar energy.',
     projectsEyebrow: 'Our Work',
     projectsTitle: 'Projects Portfolio',
     projectsDesc: 'Engineering projects portfolio: commercial, residential, industrial and infrastructure projects delivered by SHLIL GROUP across Egypt.',
