@@ -238,7 +238,7 @@ export default {
   },
   industries: {
     solutionsTitle: 'Related Engineering Solutions',
-    learnMore: 'Explore this sector',
+    learnMore: 'Request a quote for this sector',
   },
   quality: {
     ctaTitle: 'Start your quality & safety journey',
