@@ -7,7 +7,7 @@ import FloatingActions from './FloatingActions'
 import Preloader from './Preloader'
 import ScrollProgress from './ScrollProgress'
 import MobileCta from './MobileCta'
-import SearchPalette from './SearchPalette'
+import SearchPalette from './SearchPalette'; import CtaBand from './CtaBand'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -18,7 +18,7 @@ function ScrollToTop() {
 }
 
 export default function Layout() {
-  const location = useLocation()
+  const location = useLocation(); const showCta = ['/about', '/projects', '/industries'].includes(location.pathname) || location.pathname.startsWith('/services/') || location.pathname.startsWith('/projects/')
   return (
     <div className="flex min-h-screen flex-col pb-[88px] sm:pb-0">
       <Preloader />
@@ -30,7 +30,7 @@ export default function Layout() {
         <div key={location.pathname} className="page-enter">
           <Suspense fallback={<div className="min-h-[60vh]" aria-hidden="true" />}><Outlet /></Suspense>
         </div>
-      </main>
+      {showCta && <CtaBand />}</main>
       <Footer />
       <FloatingActions />
       <MobileCta />
