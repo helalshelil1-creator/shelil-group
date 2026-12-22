@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { ArrowRight } from 'lucide-react'
 import Reveal from './Reveal'
@@ -20,7 +20,7 @@ export default function CtaBand({
   secondaryTo?: string
   className?: string
 }) {
-  const { t } = useTranslation()
+  const { t } = useTranslation(); const { pathname } = useLocation(); const secondary = secondaryTo === pathname ? '/projects' : secondaryTo; const secondaryLabel = secondaryTo === pathname ? t('nav.projects') : t('service.allServices')
   return (
     <section className={`bg-cream py-16 ${className}`}>
       <div className="container-x">
@@ -39,8 +39,8 @@ export default function CtaBand({
                 {t('nav.quote')}
                 <ArrowRight size={18} className="rtl:rotate-180" />
               </Link>
-              <Link to={secondaryTo} className="btn-outline">
-                {t('service.allServices')}
+              <Link to={secondary} className="btn-outline">
+                {secondaryLabel}
               </Link>
             </div>
           </div>
