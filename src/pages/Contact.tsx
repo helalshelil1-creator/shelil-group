@@ -23,7 +23,7 @@ export default function Contact() {
   )
 
   const cards = isPersonal ? [] : [
-    { icon: MessageCircle, label: lang === 'ar' ? 'واتساب' : 'WhatsApp', value: contact.whatsapp, href: `https://wa.me/${contact.whatsapp.replace(/\D/g, '')}` },
+    { icon: MessageCircle, label: lang === 'ar' ? 'واتساب' : 'WhatsApp', value: '+20 155 140 5418', href: `https://wa.me/${contact.whatsapp.replace(/\D/g, '')}` },
   ]
 
   return (
