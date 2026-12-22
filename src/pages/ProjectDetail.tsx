@@ -38,7 +38,7 @@ export default function ProjectDetail() {
         </div>
         <div className="container-x relative py-16 sm:py-24">
           <div className="flex items-center gap-2 text-sm text-white/60">
-            <Link to="/" className="hover:text-gold">Home</Link><ChevronRight size={14} className="rtl:rotate-180" />
+            <Link to="/" className="hover:text-gold">{t('nav.home')}</Link><ChevronRight size={14} className="rtl:rotate-180" />
             <Link to="/projects" className="hover:text-gold">{t('nav.projects')}</Link>
           </div>
           <Reveal>
