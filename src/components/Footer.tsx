@@ -150,7 +150,7 @@ export default function Footer() {
 
           {/* Contact */}
           <div className="lg:col-span-3">
-            <h3 className="text-sm font-bold uppercase tracking-wider text-gold">{t('footer.contactHeading')}</h3>
+            <h3 className="text-sm font-bold uppercase tracking-wider text-gold">{t('footer.contactHeading')}</h3><a href={`https://wa.me/${contact.whatsappDigits}`} target="_blank" rel="noreferrer" className="mt-5 flex items-center gap-2 text-sm text-white/80 transition hover:text-gold"><Phone className="h-4 w-4 shrink-0 text-gold" /><span dir="ltr">+20 155 140 5418</span></a>
 
             <Link
               to="/quote"
@@ -164,7 +164,7 @@ export default function Footer() {
 
         {/* Helal Shelil links */}
         <div className="mt-12 flex flex-col items-center gap-3 border-t border-white/10 pt-7 text-center">
-          <h3 className="text-sm font-bold text-gold">روابط هلال شليل</h3>
+          <h3 className="text-sm font-bold text-gold">{lang === 'ar' ? 'روابط هلال شليل' : 'Helal Shelil Links'}</h3>
           <ul className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm">
             {[
               { href: 'https://hiilal.vercel.app', label: 'هلال شليل | Hiilal' },
