@@ -150,7 +150,7 @@ export default function Footer() {
 
           {/* Contact */}
           <div className="lg:col-span-3">
-            <h3 className="text-sm font-bold uppercase tracking-wider text-gold">{t('footer.contactHeading')}</h3><a href={`https://wa.me/${contact.whatsappDigits}`} target="_blank" rel="noreferrer" className="mt-5 flex items-center gap-2 text-sm text-white/80 transition hover:text-gold"><Phone className="h-4 w-4 shrink-0 text-gold" /><span dir="ltr">+20 155 140 5418</span></a>
+            <h3 className="text-sm font-bold uppercase tracking-wider text-gold">{t('footer.contactHeading')}</h3><a href="https://wa.me/201551405418" target="_blank" rel="noreferrer" className="mt-5 flex items-center gap-2 text-sm text-white/80 transition hover:text-gold"><Phone className="h-4 w-4 shrink-0 text-gold" /><span dir="ltr">+20 155 140 5418</span></a>
 
             <Link
               to="/quote"
