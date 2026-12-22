@@ -238,7 +238,7 @@ export default {
   },
   industries: {
     solutionsTitle: 'الحلول الهندسية ذات الصلة',
-    learnMore: 'استكشف هذا القطاع',
+    learnMore: 'اطلب عرض سعر لهذا القطاع',
   },
   quality: {
     ctaTitle: 'ابدأ رحلة الجودة والسلامة',
