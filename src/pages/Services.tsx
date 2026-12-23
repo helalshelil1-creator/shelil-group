@@ -1,4 +1,4 @@
-import { useState } from 'react'import { useTranslation } from 'react-i18next'
+import { useState } from 'react';import { useTranslation } from 'react-i18next'
 import { ShieldCheck, Award, Truck, RefreshCcw } from 'lucide-react'
 import PageHero from '../components/PageHero'
 import ServiceCard from '../components/ServiceCard'
