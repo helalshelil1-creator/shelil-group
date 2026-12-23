@@ -1,4 +1,4 @@
-import { useState } from 'react';import { useTranslation } from 'react-i18next'
+import { useState } from 'react';import { useTranslation } from 'react-i18next';
 import { ShieldCheck, Award, Truck, RefreshCcw } from 'lucide-react'
 import PageHero from '../components/PageHero'
 import ServiceCard from '../components/ServiceCard'
@@ -9,7 +9,7 @@ import usePageMeta from '../lib/usePageMeta'
 import { services } from '../data/services'
 
 export default function Services() {
-  const { t, i18n } = useTranslation()   const [q, setQ] = useState('')   const kw: Record<string,string> = { electrical:'كهرباء كهربائية electrical', mechanical:'ميكانيكا ميكانيكية mechanical', hvac:'تكييف hvac', 'fire-fighting':'حريق مكافحة إنذار fire', 'control-panels':'لوحات تحكم control panels', 'smart-low-voltage':'ذكية منخفضة الجهد smart low voltage', 'maintenance-testing':'صيانة اختبار maintenance testing', 'solar-energy':'طاقة شمسية solar energy' }   const list = services.filter((s) => (s.slug + ' ' + (kw[s.slug] || '')).toLowerCase().includes(q.trim().toLowerCase()))
+  const { t, i18n } = useTranslation(); const [q, setQ] = useState(''); const kw: Record<string,string> = { electrical:'كهرباء كهربائية electrical', mechanical:'ميكانيكا ميكانيكية mechanical', hvac:'تكييف hvac', 'fire-fighting':'حريق مكافحة إنذار fire', 'control-panels':'لوحات تحكم control panels', 'smart-low-voltage':'ذكية منخفضة الجهد smart low voltage', 'maintenance-testing':'صيانة اختبار maintenance testing', 'solar-energy':'طاقة شمسية solar energy' }   const list = services.filter((s) => (s.slug + ' ' + (kw[s.slug] || '')).toLowerCase().includes(q.trim().toLowerCase()))
   usePageMeta(t('page.servicesTitle'), t('page.servicesDesc'))
 
   return (
