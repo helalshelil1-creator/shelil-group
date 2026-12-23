@@ -12,11 +12,11 @@ export default function Projects() {
   const { t, i18n } = useTranslation()
   const lang = i18n.language === 'ar' ? 'ar' : 'en'
   usePageMeta(t('page.projectsTitle'), t('page.projectsDesc'))
-  const [filter, setFilter] = useState<string>('all')
+  const [filter, setFilter] = useState<string>('all'); const [q, setQ] = useState('')
 
   const filtered = useMemo(
-    () => (filter === 'all' ? projects : projects.filter((p) => p.category === filter)),
-    [filter],
+    () => projects.filter((p) => (filter === 'all' || p.category === filter) && (p.title.en + ' ' + p.title.ar + ' ' + p.summary.en + ' ' + p.summary.ar).toLowerCase().includes(q.trim().toLowerCase())),
+    [filter, q],
   )
 
   return (
@@ -27,7 +27,7 @@ export default function Projects() {
       <section className="bg-cream section">
         <div className="container-x">
           <h2 className="sr-only">{t('page.projectsTitle')}</h2>
-          <p className="mb-6 text-sm font-semibold text-muted">{t('projects.filterTitle')}</p>
+          <div className="mx-auto mb-8 max-w-xl"><input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={lang === 'ar' ? 'ابحث في المشاريع…' : 'Search projects…'} className="min-h-[52px] w-full rounded-full border border-gold/60 bg-white/90 px-6 text-navy shadow-lg outline-none focus:border-gold" /></div><p className="mb-6 text-sm font-semibold text-muted">{t('projects.filterTitle')}</p>
           <div className="flex flex-wrap gap-2.5">
             <FilterChip active={filter === 'all'} onClick={() => setFilter('all')} label={t('common.all')} />
             {projectCategories.map((c) => (
