@@ -24,25 +24,25 @@ export default function Preloader() {
 
   return (
     <div className={`preloader ${hidden ? 'is-done' : ''}`} aria-hidden={hidden} role="status" aria-label={localStorage.getItem('shelil.lang') === 'ar' ? 'جارٍ التحميل' : 'Loading'}>
-      <div className="flex flex-col items-center gap-7">
-        <div className="relative grid h-24 w-24 place-items-center">
-          <span className="animate-pulse-ring absolute inset-0 rounded-2xl bg-gold/25" />
-          <span className="absolute inset-0 rounded-2xl border border-gold/40" />
-          <img src="/img/logo-icon-shlil-v11.webp" alt="" className="h-16 w-auto object-contain" />
+      <div className="relative flex flex-col items-center gap-6 px-6">
+        <div className="relative grid place-items-center">
+          <span aria-hidden className="absolute h-60 w-60 rounded-full bg-gold/20 blur-3xl motion-safe:animate-pulse" />
+          <span aria-hidden className="absolute h-52 w-52 rounded-full border border-gold/20" />
+          <img src="/img/logo-shlil-v11.webp" alt="" className="relative h-auto w-56 max-w-[72vw] object-contain drop-shadow-[0_18px_45px_rgba(201,162,39,0.35)]" />
         </div>
 
         <div className="text-center">
-          <p className="text-lg font-extrabold uppercase tracking-[0.32em] text-white">
+          <p className="text-xl font-extrabold uppercase tracking-[0.5em] text-white [text-indent:0.5em]">
             SHLIL
           </p>
-          <p className="mt-1 text-[11px] font-bold uppercase tracking-[0.42em] text-gold">
+          <p className="mt-2 text-xs font-bold uppercase tracking-[0.7em] text-gold [text-indent:0.7em]">
             GROUP
           </p>
         </div>
 
-        <div className="h-0.5 w-44 overflow-hidden rounded-full bg-white/15">
+        <div className="h-[3px] w-52 overflow-hidden rounded-full bg-white/10">
           <div
-            className="h-full rounded-full bg-gold"
+            className="h-full rounded-full bg-gradient-to-r from-gold-700 via-gold to-[#E3C567] shadow-[0_0_18px_rgba(201,162,39,0.65)]"
             style={{ width: `${Math.round(progress * 100)}%` }}
           />
         </div>
