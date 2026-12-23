@@ -85,7 +85,7 @@ function TypedH1({ all, active }: { all: Heading[]; active: number }) {
   }
   // All headlines share one grid cell, so the block is always as tall as the longest one and nothing moves between slides.
   return (
-    <div className="grid lg:mt-5">
+    <div className="grid lg:mt-[70px]">
       {all.map((h, k) =>
         k === active ? (
           <h1 key={k} aria-label={cur.title1 + ' ' + cur.title2} className="hero-h1 text-[1.7rem] font-bold leading-[1.12] text-white sm:text-4xl xl:text-5xl [grid-area:1/1]">
@@ -152,7 +152,7 @@ export default function HeroSlider() {
       <AnimatePresence initial={false}>
         <motion.div
           key={i}
-          className="absolute inset-x-0 top-[calc(var(--hh)+100px)] h-[var(--ih)] lg:top-[70px] lg:h-[calc(100%+30px)] max-lg:inset-x-3 max-lg:overflow-hidden max-lg:rounded-2xl max-lg:shadow-none"
+          className="absolute inset-x-0 top-[calc(var(--hh)+100px)] h-[var(--ih)] lg:top-[170px] lg:h-[calc(100%+30px)] max-lg:inset-x-3 max-lg:overflow-hidden max-lg:rounded-2xl max-lg:shadow-none"
           initial={{ opacity: 0, x: dir > 0 ? 72 : -72 }}
           animate={{ opacity: 1, x: 0 }}
           exit={{ opacity: 0, x: dir > 0 ? -72 : 72 }}
@@ -182,7 +182,7 @@ export default function HeroSlider() {
         </motion.div>
       </AnimatePresence>
 
-      {/* Feathered photo edges: melt into the black hero (strongest at the bottom) */}       <div aria-hidden="true" className="pointer-events-none absolute inset-x-3 top-[calc(var(--hh)+100px)] h-[var(--ih)] max-lg:rounded-2xl lg:inset-x-0 lg:top-[70px] lg:h-[calc(100%+30px)]" style={{ background: 'linear-gradient(to bottom, #000 0%, transparent 16%, transparent 62%, #000 100%), linear-gradient(to right, #000 0%, transparent 8%, transparent 92%, #000 100%)' }} />        {/* Overlays */}
+      {/* Feathered photo edges: melt into the black hero (strongest at the bottom) */}       <div aria-hidden="true" className="pointer-events-none absolute inset-x-3 top-[calc(var(--hh)+100px)] h-[var(--ih)] max-lg:rounded-2xl lg:inset-x-0 lg:top-[170px] lg:h-[calc(100%+30px)]" style={{ background: 'linear-gradient(to bottom, #000 0%, transparent 16%, transparent 62%, #000 100%), linear-gradient(to right, #000 0%, transparent 8%, transparent 92%, #000 100%)' }} />        {/* Overlays */}
       {/* Phones: the photo is shown whole (16:9, no crop) above the text panel */}
       <div className="absolute inset-x-0 top-[calc(var(--hh)+var(--ih))] h-10 bg-gradient-to-b from-transparent to-black max-lg:hidden" aria-hidden="true" />
       <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-24 bg-gradient-to-b from-black/45 to-transparent lg:hidden" aria-hidden="true" />
@@ -209,11 +209,11 @@ export default function HeroSlider() {
       </div>
 
       {/* Content */}
-      <div className="container-x hero-fill relative z-[2] flex items-start justify-center lg:items-center pt-[calc(var(--hh)+var(--ih)+56px)] lg:pt-[72px]">
+      <div className="container-x hero-fill relative z-[2] flex items-start justify-center lg:items-end pt-[calc(var(--hh)+var(--ih)+56px)] lg:pt-[72px]">
         <div className="pointer-events-none absolute inset-y-0 start-0 w-6 bg-gradient-to-r from-black/40 to-transparent hidden" aria-hidden="true" />
-        <div className="mx-auto mt-[96px] mb-10 flex w-full max-w-[21rem] flex-col items-center px-5 py-6 text-center sm:max-w-md sm:px-7 lg:mb-0 lg:max-w-5xl lg:mt-0 lg:translate-y-[76px] [@media(min-width:1024px)_and_(min-height:800px)_and_(max-height:899px)]:translate-y-[108px] [@media(min-width:1024px)_and_(min-height:900px)]:translate-y-[132px] lg:items-stretch lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:pb-6 lg:pt-4 lg:shadow-none xl:px-0">
+        <div className="mx-auto mt-[96px] mb-10 flex w-full max-w-[21rem] flex-col items-center px-5 py-6 text-center sm:max-w-md sm:px-7 lg:mb-0 lg:max-w-5xl lg:mt-0 lg:pb-[110px] [@media(min-width:1024px)_and_(min-height:800px)_and_(max-height:899px)]:translate-y-[108px] [@media(min-width:1024px)_and_(min-height:900px)]:translate-y-[132px] lg:items-stretch lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:pb-6 lg:pt-4 lg:shadow-none xl:px-0">
           {/* Phones: the logo (smaller on short screens) pulses with a moving shine above the headline */}
-          <div className="relative hidden lg:mb-2 lg:block" aria-hidden="true">
+          <div className="relative hidden lg:mt-[140px] lg:mb-2 lg:block" aria-hidden="true">
             <span className="pointer-events-none absolute inset-x-[-6rem] inset-y-[-2.5rem] bg-[radial-gradient(ellipse_at_center,rgba(0,0,0,0.92),rgba(0,0,0,0.45)_45%,rgba(0,0,0,0)_76%)]" />
             <span
               className="logo-shimmer hero-logo relative mx-auto block w-fit"
@@ -241,7 +241,7 @@ export default function HeroSlider() {
               <TypedH1 all={headings} active={i % headings.length} />
 
               <motion.div
-                className="flex flex-wrap items-center justify-center gap-3 lg:mt-6 sm:gap-4 max-sm:[&_a]:px-4 max-sm:[&_a]:py-2 max-sm:[&_a]:text-sm"
+                className="flex flex-wrap items-center justify-center gap-3 lg:mt-[64px] sm:gap-4 max-sm:[&_a]:px-4 max-sm:[&_a]:py-2 max-sm:[&_a]:text-sm"
                 variants={{ hidden: { opacity: 0, y: 24 }, show: { opacity: 1, y: 0 } }}
                 transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
               >
