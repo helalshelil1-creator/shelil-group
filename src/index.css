@@ -708,3 +708,76 @@ main img {
     color: var(--gold) !important;
   }
 }
+
+
+/* Accessibility, print and modern-typography polish layer (appended; existing rules unchanged) */
+/* 1) Modern typography */
+h1, h2, h3, h4, h5, h6 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+/* 2) Layout stability (overscroll intentionally left to the browser) */
+html { scrollbar-gutter: stable; }
+/* 3) Keyboard accessibility: clear gold ring when tabbing into card links.
+   The existing :focus-visible outline above is left as-is. */
+main .card:focus-within, main .card-surface:focus-within,
+main .grid > a:focus-within, main .grid > article:focus-within,
+main .grid > li:focus-within, main article:focus-within {
+  box-shadow: 0 0 0 3px var(--gold), 0 18px 40px -18px rgba(10, 26, 47, .28);
+}
+/* 4) Reduced transparency: near-opaque glass, no backdrop blur */
+@media (prefers-reduced-transparency: reduce) {
+  .glass, main > section:not(.hero-fill):not(.bg-navy):not(.on-dark) {
+    background-color: #f6eedd !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  main .card, main .card-surface,
+  main .grid > a:not(.on-dark), main .grid > article, main .grid > li {
+    background-color: #fffdf7 !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  header, .preloader {
+    background-color: rgba(5, 5, 5, .97) !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  main div.group:has(> span[class*="text-5xl"]) {
+    background: #0a1a2f !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}
+/* 5) Forced colors (Windows High Contrast): keep boundaries visible */
+@media (forced-colors: active) {
+  main .card, main .card-surface, main article, .glass { border: 1px solid CanvasText; }
+  .btn, .btn-gold, .btn-outline, .btn-navy, button { border: 1px solid ButtonText; }
+  a { text-decoration: underline; }
+  :focus-visible { outline: 3px solid Highlight; outline-offset: 3px; }
+}
+/* 6) Print: clean service/project pages for paper or PDF */
+@media print {
+  header, footer, .preloader, div.fixed.bottom-0,
+  a[href*="wa.me"], button[aria-label="Back to top" i],
+  [aria-label*="share" i], [class*="share" i],
+  input[type="search"], [class*="cta" i], .cursor-glow { display: none !important; }
+  html, body, main, main > section, main .card, main .card-surface, main article {
+    background: #fff !important;
+    color: #1a1a1a !important;
+    box-shadow: none !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  *, *::before, *::after { animation: none !important; transition: none !important; text-shadow: none !important; }
+  main img { max-width: 100% !important; height: auto !important; }
+  h1, h2, h3, h4, h5, h6 { break-after: avoid; page-break-after: avoid; }
+  main .card, main .card-surface, main article, main li { break-inside: avoid; page-break-inside: avoid; }
+  a { color: #1a1a1a !important; text-decoration: underline; }
+}
+/* 7) Form polish: readable autofill and placeholders */
+input:-webkit-autofill, textarea:-webkit-autofill, select:-webkit-autofill {
+  -webkit-text-fill-color: var(--ink);
+  caret-color: var(--ink);
+  box-shadow: inset 0 0 0 1000px #fffdf7;
+  transition: background-color 9999s ease-out;
+}
+input::placeholder, textarea::placeholder { color: var(--muted); opacity: 1; }
