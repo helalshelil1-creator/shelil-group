@@ -152,7 +152,7 @@ export default function HeroSlider() {
       <AnimatePresence initial={false}>
         <motion.div
           key={i}
-          className="absolute inset-x-0 top-[calc(var(--hh)+100px)] h-[var(--ih)] lg:top-[170px] lg:h-[calc(100%+30px)] max-lg:inset-x-3 max-lg:overflow-hidden max-lg:rounded-2xl max-lg:shadow-none"
+          className="absolute inset-x-0 top-[calc(var(--hh)+100px)] h-[var(--ih)] lg:top-[360px] lg:h-[calc(100%+30px)] max-lg:inset-x-3 max-lg:overflow-hidden max-lg:rounded-2xl max-lg:shadow-none"
           initial={{ opacity: 0, x: dir > 0 ? 72 : -72 }}
           animate={{ opacity: 1, x: 0 }}
           exit={{ opacity: 0, x: dir > 0 ? -72 : 72 }}
@@ -182,7 +182,7 @@ export default function HeroSlider() {
         </motion.div>
       </AnimatePresence>
 
-      {/* Feathered photo edges: melt into the black hero (strongest at the bottom) */}       <div aria-hidden="true" className="pointer-events-none absolute inset-x-3 top-[calc(var(--hh)+100px)] h-[var(--ih)] max-lg:rounded-2xl lg:inset-x-0 lg:top-[170px] lg:h-[calc(100%+30px)]" style={{ background: 'linear-gradient(to bottom, #000 0%, transparent 16%, transparent 62%, #000 100%), linear-gradient(to right, #000 0%, transparent 8%, transparent 92%, #000 100%)' }} />        {/* Overlays */}
+      {/* Feathered photo edges: melt into the black hero (strongest at the bottom) */}       <div aria-hidden="true" className="pointer-events-none absolute inset-x-3 top-[calc(var(--hh)+100px)] h-[var(--ih)] max-lg:rounded-2xl lg:inset-x-0 lg:top-[360px] lg:h-[calc(100%+30px)]" style={{ background: 'linear-gradient(to bottom, #000 0%, transparent 16%, transparent 62%, #000 100%), linear-gradient(to right, #000 0%, transparent 8%, transparent 92%, #000 100%)' }} />        {/* Overlays */}
       {/* Phones: the photo is shown whole (16:9, no crop) above the text panel */}
       <div className="absolute inset-x-0 top-[calc(var(--hh)+var(--ih))] h-10 bg-gradient-to-b from-transparent to-black max-lg:hidden" aria-hidden="true" />
       <div className="pointer-events-none absolute inset-x-0 top-0 z-[5] h-24 bg-gradient-to-b from-black/45 to-transparent lg:hidden" aria-hidden="true" />
