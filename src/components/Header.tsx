@@ -97,7 +97,7 @@ export default function Header() {
           </Link>
 
           {/* Desktop nav */}
-          <nav className="hidden items-center gap-3 xl:flex 2xl:gap-6 max-xl:!hidden" aria-label={lang === 'ar' ? 'التنقل الرئيسي' : 'Primary'}>
+          <nav className="hidden items-center gap-3 xl:flex 2xl:gap-6" aria-label={lang === 'ar' ? 'التنقل الرئيسي' : 'Primary'}>
             {NAV.map((item) =>
               item.key === 'services' ? (
                 <div key={item.key} className="relative" ref={svcRef}

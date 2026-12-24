@@ -815,21 +815,3 @@ a { text-underline-offset: 0.18em; text-decoration-thickness: 0.08em; }
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.78em; word-break: break-all; }
   a[href^="tel"]::after, a[href^="https://wa.me"]::after { content: ""; }
 }
-
-/* ---------- Mobile corrections (24 Dec): keep the phone layout clean ----------
-   Later layers force a 72px logo, a taller hero and a 52px hero-logo margin;
-   on phones that pushed the big logo into the photo and left a large empty band. */
-@media (max-width: 1023px) {
-  header img[src*="logo"] { height: 40px !important; }
-  .hero-fill { min-height: 100svh !important; padding-bottom: 0 !important; }
-  .hero-logo { margin-top: 0 !important; width: min(230px, 54vw) !important; max-width: 54vw; }
-  .hero-h1 { margin-top: 0 !important; }
-  .hero-desc { margin-top: 12px !important; }
-  main img[src*="logo-shlil"] { min-width: 0 !important; }
-}
-@media (min-width: 1024px) and (max-width: 1279px) {
-  header img[src*="logo"] { height: 56px !important; }
-}
-@media (min-width: 1280px) {
-  header img[src*="logo"] { height: 64px !important; }
-}
