@@ -152,7 +152,7 @@ function done(){btn.dataset.busy='1';btn.textContent=ar()?'تم النسخ ✓':
 function fallback(){var t=document.createElement('textarea');t.value=PHONE;t.style.cssText='position:fixed;opacity:0';document.body.appendChild(t);t.select();try{document.execCommand('copy');}catch(e){}t.remove();done();}
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(PHONE).then(done,fallback);}else fallback();}
 function scan(){
-document.querySelectorAll('footer a[href^="tel:"]').forEach(function(link){
+document.querySelectorAll('footer a[href^="tel:"], footer a[href*="wa.me/201551405418"]').forEach(function(link){
 if(link.href.replace(/[^0-9]/g,'').indexOf('201551405418')<0)return;
 if(link.dataset.shlilContact)return;link.dataset.shlilContact='1';
 var wrap=document.createElement('span');wrap.className='shlil-contact-actions';
