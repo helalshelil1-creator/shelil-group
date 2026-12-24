@@ -165,7 +165,7 @@ b.addEventListener('click',function(){if(pair[0]==='save')save();else copy(b);})
 wrap.appendChild(b);});
 link.insertAdjacentElement('afterend',wrap);});
 labels();}
-var timer;function queue(){clearTimeout(timer);timer=setTimeout(scan,250);}
+var timer;function queue(){if(timer)return;timer=setTimeout(function(){timer=0;scan();},0);}
 scan();
 new MutationObserver(queue).observe(document.body,{childList:true,subtree:true});
 new MutationObserver(queue).observe(document.documentElement,{attributes:true,attributeFilter:['lang','dir']});
