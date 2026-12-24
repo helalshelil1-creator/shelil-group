@@ -833,10 +833,3 @@ a { text-underline-offset: 0.18em; text-decoration-thickness: 0.08em; }
 @media (min-width: 1280px) {
   header img[src*="logo"] { height: 64px !important; }
 }
-
-/* Slider dots: the global `a, button { min-height: 44px }` rule stretched the
-   10px dots into 44px bars that sat on top of the hero photo on phones. */
-@media (max-width: 1023px) {
-  section button[aria-label^="Slide"],
-  section button[aria-label^="الشريحة"] { min-height: 0 !important; height: 10px !important; }
-}
