@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="UTF-8" /><meta name="google-site-verification" content="LFSy2Ol9BYEGeX_XbGm4zGbySXUlzR_A4w_r9YOcWOI" />
-    <meta name="viewport" content="width=1280" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 
     <!-- ===================== PRIMARY SEO ===================== -->
     <title>شليل جروب | SHLIL GROUP | مقاولات هندسية وكهروميكانيكية</title>
@@ -107,6 +107,21 @@
       #root > #prerendered-content { display: none; }
       /* Show it only if React hasn't loaded (no-js fallback) */
       #root:not(:has(*)) > #prerendered-content { display: block; }
+    </style>
+    <style id="mobile-fix">
+      /* Last-word overrides for phones. */
+      @media (max-width: 1023px) {
+        header nav[aria-label] { display: none !important; }
+        header img[src*="logo"] { height: 40px !important; width: auto !important; }
+        main img[src*="logo-shlil"] { min-width: 0 !important; }
+      }
+      @media (min-width: 1024px) and (max-width: 1279px) {
+        header img[src*="logo"] { height: 56px !important; }
+      }
+      @media (min-width: 1280px) {
+        header img[src*="logo"] { height: 64px !important; }
+      }
+      header aside nav, header [role="dialog"] nav { display: flex !important; }
     </style>
 </head>
   <body>
