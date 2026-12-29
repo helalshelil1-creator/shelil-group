@@ -1058,3 +1058,12 @@ main ul:has(>li:first-child:nth-last-child(8)){display:grid!important;grid-templ
 .hero-fill div:has(>.btn-gold){width:auto!important;max-width:640px!important;margin:22px auto 0!important;justify-content:center!important;gap:14px!important}
 .hero-fill .btn-gold,.hero-fill .btn-outline{flex:0 1 auto!important;width:auto!important;min-width:210px!important;max-width:270px!important;padding:13px 26px!important;justify-content:center!important;text-align:center!important}
 }
+
+@media (min-width:1024px){
+main div.grid:has(>:nth-child(4)):not(:has(>:nth-child(5))){grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:20px!important}
+main div.grid:has(>:nth-child(4)):not(:has(>:nth-child(5)))>*{grid-column:auto!important;min-width:0!important}
+main section h2{text-align:inherit!important;margin-inline:0!important}
+main section .text-center h2,main section h2.text-center{text-align:center!important;margin-inline:auto!important}
+main svg{overflow:visible!important}
+.hero-logo{padding:8px 16px!important;background:rgba(8,20,38,.28)!important}
+}
