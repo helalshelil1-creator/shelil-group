@@ -834,3 +834,18 @@ a { text-underline-offset: 0.18em; text-decoration-thickness: 0.08em; }
   header nav a { font-size: 13.5px; white-space: nowrap; }
   .container-x { padding-inline: clamp(20px, 3vw, 40px); }
 }
+
+/* Laptop hero centering: drop the 320px logo margin + panel translate that pushed
+   headline/buttons off short laptop screens; center logo/headline/buttons in one
+   full screen over the full-height photo. Desktop only (>=1024px). */
+@media (min-width: 1024px) {
+  section:has(> .hero-fill) > div[aria-hidden="true"] { opacity: 0.62; }
+  .hero-fill { align-items: center !important; padding-top: clamp(84px, 11svh, 112px) !important; padding-bottom: clamp(28px, 4svh, 48px) !important; }
+  .hero-fill > div:not([aria-hidden="true"]) { transform: none !important; margin: 0 auto !important; padding: 0 !important; max-width: 1024px; }
+  .hero-fill div:has(> .hero-logo) { margin-top: 0 !important; margin-bottom: 4px !important; }
+  .hero-logo { width: auto !important; }
+  .hero-logo img { height: clamp(170px, 32svh, 260px) !important; width: auto !important; }
+  .hero-h1 { text-align: center !important; }
+  .hero-fill div:has(> .btn-gold) { margin-top: clamp(18px, 3.5svh, 32px) !important; }
+  .hero-fill .btn { margin-top: 0; }
+}
