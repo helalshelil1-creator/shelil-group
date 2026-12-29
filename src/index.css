@@ -1033,3 +1033,9 @@ footer .grid{max-width:1280px;margin-inline:auto!important;gap:32px!important;al
 main .grid:has(>:first-child:nth-last-child(8)),main .grid:has(>article:first-child:nth-last-child(4)){grid-template-columns:repeat(4,minmax(0,1fr))!important}
 main .grid:has(>:first-child:nth-last-child(8))>*,main .grid:has(>article:first-child:nth-last-child(4))>*{grid-column:auto!important;grid-row:auto!important;min-width:0}
 }
+
+@media (min-width:1024px){
+section.on-dark.bg-navy>.container-x>div:first-child{width:100%!important;display:flex!important;justify-content:center!important}
+section.on-dark nav[aria-label="Breadcrumb"]{display:inline-flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:center!important;gap:8px!important;width:auto!important;min-width:max-content!important;max-width:none!important;margin-inline:auto!important}
+section.on-dark nav[aria-label="Breadcrumb"]>*{display:inline-flex!important;align-items:center!important;flex:none!important;white-space:nowrap!important}
+}
