@@ -815,3 +815,22 @@ a { text-underline-offset: 0.18em; text-decoration-thickness: 0.08em; }
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.78em; word-break: break-all; }
   a[href^="tel"]::after, a[href^="https://wa.me"]::after { content: ""; }
 }
+
+
+/* Laptop/desktop shape (1024px+): hero fits one full screen, organized like mobile.
+   Height-scaled (svh) so 1024-1440 laptops with short screens show logo, headline,
+   text and buttons together. Phones (incl. width=980 viewport) are below 1024 and untouched. */
+@media (min-width: 1024px) {
+  .hero-fill { min-height: 100svh !important; padding-bottom: clamp(40px, 6svh, 64px) !important; }
+  .hero-fill .container-x { padding-top: clamp(84px, 11svh, 112px) !important; }
+  .hero-logo { width: min(380px, 42svh, 40vw) !important; margin-top: 0 !important; }
+  .hero-h1 { font-size: clamp(2.1rem, 5.6svh, 3.4rem) !important; line-height: 1.15 !important; margin-top: clamp(16px, 3svh, 30px) !important; }
+  .hero-desc { margin-top: 14px !important; margin-inline: auto; max-width: 780px; font-size: 1rem !important; line-height: 1.65 !important; }
+  .hero-fill .btn { margin-top: 18px; }
+  .section-y { padding-block: clamp(56px, 7vw, 88px); }
+}
+@media (min-width: 1024px) and (max-width: 1440px) {
+  header .container-x { max-width: 1360px; padding-inline: 20px; }
+  header nav a { font-size: 13.5px; white-space: nowrap; }
+  .container-x { padding-inline: clamp(20px, 3vw, 40px); }
+}
