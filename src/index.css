@@ -953,3 +953,10 @@ a { text-underline-offset: 0.18em; text-decoration-thickness: 0.08em; }
   header nav a { font-size: 13px !important; }
   header .container-x { padding-inline: 16px !important; }
 }
+
+@media (min-width: 1024px) {
+  main > section:first-of-type:not(.hero-fill) { padding-top: 36px !important; padding-bottom: 40px !important; }
+  main > section:first-of-type:not(.hero-fill) nav,
+  main > section:first-of-type:not(.hero-fill) ol { display: flex !important; flex-direction: row !important; flex-wrap: nowrap !important; align-items: center !important; gap: 8px !important; }
+  main > section:first-of-type:not(.hero-fill) li { display: inline-flex !important; align-items: center !important; white-space: nowrap !important; }
+}
