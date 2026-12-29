@@ -1039,3 +1039,5 @@ section.on-dark.bg-navy>.container-x>div:first-child{width:100%!important;displa
 section.on-dark nav[aria-label="Breadcrumb"]{display:inline-flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:center!important;gap:8px!important;width:auto!important;min-width:max-content!important;max-width:none!important;margin-inline:auto!important}
 section.on-dark nav[aria-label="Breadcrumb"]>*{display:inline-flex!important;align-items:center!important;flex:none!important;white-space:nowrap!important}
 }
+
+@media (min-width:1024px){section.on-dark.bg-navy>.container-x>div:first-child{display:block!important;width:100%!important;text-align:center!important}}
