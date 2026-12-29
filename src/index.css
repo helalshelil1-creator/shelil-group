@@ -912,3 +912,12 @@ a { text-underline-offset: 0.18em; text-decoration-thickness: 0.08em; }
   .hero-h1 { font-size: clamp(1.8rem, 4.2svh, 2.7rem) !important; }
   .hero-fill div:has(> .btn-gold) { margin-top: 16px !important; }
 }
+
+@media (min-width: 1024px) {
+  section.hero-fill .container-x > div:not([aria-hidden="true"]) { width: min(920px, 92vw) !important; max-height: calc(100svh - 150px) !important; }
+  .hero-fill div:has(> .hero-logo) > span:not(.hero-logo) { display: none !important; }
+  .hero-logo img { height: clamp(120px, 20svh, 170px) !important; }
+  .hero-fill div:has(> .btn-gold) { opacity: 1 !important; transform: none !important; visibility: visible !important; margin-top: 16px !important; display: flex !important; justify-content: center !important; }
+  .hero-fill .btn-gold, .hero-fill .btn-outline { opacity: 1 !important; visibility: visible !important; }
+  .container-x.hero-fill > div > div:last-child { margin-top: 12px !important; }
+}
