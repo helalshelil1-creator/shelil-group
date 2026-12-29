@@ -1041,3 +1041,12 @@ section.on-dark nav[aria-label="Breadcrumb"]>*{display:inline-flex!important;ali
 }
 
 @media (min-width:1024px){section.on-dark.bg-navy>.container-x>div:first-child{display:block!important;width:100%!important;text-align:center!important}}
+
+@media (min-width:1024px){
+main .grid.md\:grid-cols-3:has(>:first-child:nth-last-child(4)){grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:20px!important}
+main .grid.md\:grid-cols-3:has(>:first-child:nth-last-child(4))>*{grid-column:auto!important;min-width:0!important;height:100%}
+main .grid:has(>:first-child:nth-last-child(6)){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media (min-width:1024px) and (max-width:1440px){
+main ul:has(>li:first-child:nth-last-child(8)){display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:20px!important;overflow:visible!important}
+}
