@@ -849,3 +849,11 @@ a { text-underline-offset: 0.18em; text-decoration-thickness: 0.08em; }
   .hero-fill div:has(> .btn-gold) { margin-top: clamp(18px, 3.5svh, 32px) !important; }
   .hero-fill .btn { margin-top: 0; }
 }
+
+/* Laptop hero photo full-bleed: slides + overlays cover the whole hero (was a
+   short card starting 360px down). Desktop only; mobile card shape untouched. */
+@media (min-width: 1024px) {
+  section.hero-fill > div:has(> img) { top: 0 !important; height: 100% !important; left: 0 !important; right: 0 !important; max-width: none !important; margin: 0 !important; }
+  section.hero-fill > div[aria-hidden="true"] { top: 0 !important; height: 100% !important; }
+  .hero-h1, .hero-h1 * { text-align: center !important; }
+}
