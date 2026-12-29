@@ -1067,3 +1067,8 @@ main section .text-center h2,main section h2.text-center{text-align:center!impor
 main svg{overflow:visible!important}
 .hero-logo{padding:8px 16px!important;background:rgba(8,20,38,.28)!important}
 }
+
+@media (min-width:1024px){
+main span:has(>svg.lucide){display:grid!important;place-items:center!important}
+main span>svg.lucide{margin:0!important;transform:none!important;place-self:center!important}
+}
