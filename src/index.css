@@ -870,3 +870,7 @@ a { text-underline-offset: 0.18em; text-decoration-thickness: 0.08em; }
   .container-x.hero-fill > div:not([aria-hidden="true"])::after { display: none !important; background: none !important; backdrop-filter: none !important; }
   .container-x.hero-fill div[aria-hidden="true"] { display: none !important; }
 }
+
+@media (min-width: 1024px) {
+  .container-x.hero-fill div[aria-hidden="true"] { display: block !important; }
+}
