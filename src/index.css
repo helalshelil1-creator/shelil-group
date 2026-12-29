@@ -903,3 +903,12 @@ a { text-underline-offset: 0.18em; text-decoration-thickness: 0.08em; }
   .hero-h1 { width: auto !important; max-width: 820px !important; margin: 10px auto 0 !important; text-align: center !important; transform: none !important; }
   .hero-h1 *, .hero-h1 span { margin-inline: 0 !important; text-align: center !important; }
 }
+
+@media (min-width: 1024px) {
+  section.hero-fill > div[aria-hidden="true"]:has(> .hero-logo) { display: none !important; }
+  .container-x.hero-fill { align-items: center !important; padding-top: 88px !important; padding-bottom: 56px !important; }
+  .container-x.hero-fill > div:not([aria-hidden="true"]) { justify-content: center !important; }
+  .hero-logo img { height: clamp(130px, 22svh, 190px) !important; }
+  .hero-h1 { font-size: clamp(1.8rem, 4.2svh, 2.7rem) !important; }
+  .hero-fill div:has(> .btn-gold) { margin-top: 16px !important; }
+}
