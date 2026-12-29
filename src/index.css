@@ -927,3 +927,29 @@ a { text-underline-offset: 0.18em; text-decoration-thickness: 0.08em; }
   .hero-fill div:has(> .hero-h1) { height: auto !important; min-height: 0 !important; max-height: 280px !important; }
   section.hero-fill .container-x > div:not([aria-hidden="true"]) { height: auto !important; max-height: none !important; }
 }
+
+/* Desktop QA fixes (>=1024px only; mobile/width=980 and images preserved):
+   inner-page hero height, breadcrumb wrap, narrow/unbalanced card grids,
+   nav crowding at 1024-1280, horizontal overflow, footer float overlap. */
+@media (min-width: 1024px) {
+  html, body { overflow-x: clip !important; }
+  main > section:first-of-type:not(.hero-fill) { padding-top: clamp(44px, 7svh, 68px) !important; padding-bottom: clamp(44px, 7svh, 68px) !important; min-height: 0 !important; }
+  main > section:first-of-type:not(.hero-fill) h1 { font-size: clamp(2.2rem, 4.5vw, 3.4rem) !important; line-height: 1.1 !important; }
+  nav[aria-label="breadcrumb"], nav[aria-label="Breadcrumb"] { display: flex !important; flex-wrap: nowrap !important; align-items: center !important; gap: 8px; }
+  nav[aria-label="breadcrumb"] ol, nav[aria-label="Breadcrumb"] ol { display: flex !important; flex-wrap: nowrap !important; align-items: center !important; gap: 8px; }
+  nav[aria-label="breadcrumb"] li, nav[aria-label="Breadcrumb"] li { display: inline-flex !important; align-items: center !important; white-space: nowrap; }
+  main .grid > * { min-width: 0 !important; }
+  main img { max-width: 100% !important; }
+  footer { padding-bottom: 96px !important; }
+  .hero-fill div:has(> .hero-logo) { margin-bottom: 14px !important; }
+  .hero-h1 { margin-top: 0 !important; }
+}
+@media (min-width: 1024px) and (max-width: 1600px) {
+  main .grid:has(> :nth-child(8)):not(:has(> :nth-child(9))) { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; gap: 20px !important; }
+  main .grid:has(> article:nth-child(4)):not(:has(> article:nth-child(5))) { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; gap: 20px !important; }
+}
+@media (min-width: 1024px) and (max-width: 1280px) {
+  header nav { gap: 14px !important; }
+  header nav a { font-size: 13px !important; }
+  header .container-x { padding-inline: 16px !important; }
+}
